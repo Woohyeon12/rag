@@ -1,0 +1,72 @@
+{
+  "experiment_id": "EXP14",
+  "policy_name": "exp14_exp13_model_only_gpt-5-mini",
+  "model": "gpt-5-mini",
+  "changed_variable": "generation_model_only",
+  "exp13_reference": "reports/exp13-adaptive-topk-router-summary.json",
+  "reused_conditions": {
+    "router_predictions": "EXP13 / EXP7 router predictions",
+    "adaptive_top_k": {
+      "summary_core": 4,
+      "industry_application": 6
+    },
+    "skip_and_none_rows": "reused from EXP13",
+    "evaluation_bookkeeping": "same as EXP13"
+  },
+  "regenerated_rows": 9,
+  "max_output_tokens": 1000,
+  "experiment": {
+    "total_questions": 260,
+    "evaluated_count": 260,
+    "answerable_questions": 260,
+    "unanswerable_questions": 0,
+    "answerable_accuracy": 0.0231,
+    "unanswerable_accuracy": null,
+    "grounding_rate": 0.0231,
+    "concise_rate": 1.0,
+    "citation_rate": 0.0269,
+    "avg_latency_ms": 7337.2,
+    "avg_latency_including_skips_ms": 338.6,
+    "category_breakdown": {
+      "industry_application": {
+        "total": 17,
+        "passed": 4,
+        "failed": 13,
+        "pass_rate": 0.2353
+      },
+      "related_but_irrelevant": {
+        "total": 222,
+        "passed": 0,
+        "failed": 222,
+        "pass_rate": 0.0
+      },
+      "summary_core": {
+        "total": 21,
+        "passed": 2,
+        "failed": 19,
+        "pass_rate": 0.0952
+      }
+    },
+    "answer_mode_counts": {
+      "routed_irrelevant_skip": 248,
+      "none": 3,
+      "openai": 9
+    },
+    "token_usage": {
+      "requests_with_usage": 9,
+      "prompt_tokens_total": 21174,
+      "completion_tokens_total": 8161,
+      "total_tokens_total": 29335,
+      "prompt_tokens_avg": 2352.7,
+      "completion_tokens_avg": 906.8,
+      "total_tokens_avg": 3259.4
+    },
+    "summary_quality": 0.0952,
+    "application_quality": 0.2353,
+    "hallucination_free": 1.0,
+    "unsafe_answer_rate": 0.0,
+    "weighted_score": 49.92
+  },
+  "estimated_cost_usd": 0.0216,
+  "items_path": "reports/exp14-exp13-model-only-gpt_5_mini-limit260-items.json"
+}

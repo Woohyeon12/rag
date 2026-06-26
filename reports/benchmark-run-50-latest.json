@@ -1,0 +1,58 @@
+{
+  "id": 6,
+  "status": "completed",
+  "question_count": 750,
+  "evaluated_count": 750,
+  "skipped_count": 0,
+  "last_error": null,
+  "started_at": "2026-05-12T16:17:10+00:00",
+  "finished_at": "2026-05-12T17:23:35+00:00",
+  "updated_at": "2026-05-12T17:23:35+00:00",
+  "config": {
+    "limit": 750,
+    "paper_id": null,
+    "category": null,
+    "expected_answerable": null,
+    "indexed_only": true,
+    "top_k": 8
+  },
+  "summary": {
+    "run_id": 6,
+    "total_questions": 750,
+    "evaluated_count": 750,
+    "skipped_count": 0,
+    "error_count": 0,
+    "answerable_questions": 750,
+    "unanswerable_questions": 0,
+    "answerable_accuracy": 0.6387,
+    "unanswerable_accuracy": null,
+    "grounding_rate": 0.6387,
+    "concise_rate": 1.0,
+    "citation_rate": 0.8547,
+    "avg_latency_ms": 5270.5,
+    "overall_score": null,
+    "category_breakdown": {
+      "industry_application": {
+        "total": 250,
+        "passed": 172,
+        "failed": 78,
+        "skipped": 0,
+        "error": 0
+      },
+      "related_but_irrelevant": {
+        "total": 250,
+        "passed": 86,
+        "failed": 164,
+        "skipped": 0,
+        "error": 0
+      },
+      "summary_core": {
+        "total": 250,
+        "passed": 221,
+        "failed": 29,
+        "skipped": 0,
+        "error": 0
+      }
+    }
+  }
+}

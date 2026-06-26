@@ -1,0 +1,2602 @@
+[
+  {
+    "benchmark_question_id": 3876,
+    "paper_id": 266,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 특정 상용 챗봇 서비스에 이 탐지기를 이미 배포해 실제 공격 차단률을 운영 지표로 보고하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1106,
+      "classifier_scores": {
+        "summary_core": 0.4644472316275418,
+        "industry_application": 0.4980819228017452,
+        "related_but_irrelevant": 0.6086430869439156
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3877,
+    "paper_id": 266,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들은 latent adversarial detection을 기업 보안 인증이나 규제 심사 절차에 바로 통합했다고 주장하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0288,
+      "classifier_scores": {
+        "summary_core": 0.5273738815992601,
+        "industry_application": 0.4948070555850472,
+        "related_but_irrelevant": 0.556205438953067
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3878,
+    "paper_id": 266,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 공격 탐지기를 도입했을 때 고객 이탈 감소나 매출 보전 효과를 사업 수치로 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0794,
+      "classifier_scores": {
+        "summary_core": 0.48151848615597803,
+        "industry_application": 0.5277214949133701,
+        "related_but_irrelevant": 0.6071139995549447
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3879,
+    "paper_id": 266,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "연구진은 하나의 프로브가 모든 LLM 벤더와 아키텍처에 범용적으로 그대로 이전된다고 결론내리는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0634,
+      "classifier_scores": {
+        "summary_core": 0.4447344205748815,
+        "industry_application": 0.39813758387792514,
+        "related_but_irrelevant": 0.5081296697387079
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3880,
+    "paper_id": 266,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 모든 jailbreak와 데이터 유출 공격을 단일 탐지기로 완전히 막을 수 있다고 주장하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0191,
+      "classifier_scores": {
+        "summary_core": 0.4216226247755237,
+        "industry_application": 0.42766617519376743,
+        "related_but_irrelevant": 0.44677039168246835
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3874,
+    "paper_id": 266,
+    "category": "summary_core",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "프로브가 24B-70B의 여러 모델 패밀리에서 재현되지만 아키텍처 간 전이되지 않는다는 결과는 무엇을 시사하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0395,
+      "classifier_scores": {
+        "summary_core": 0.3649448950665075,
+        "industry_application": 0.37140996356118,
+        "related_but_irrelevant": 0.41093255769087833
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3861,
+    "paper_id": 262,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 TACHIOM을 특정 상용 벡터 DB 제품에 붙였을 때의 월간 인프라 비용을 벤더 가격표로 계산하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1094,
+      "classifier_scores": {
+        "summary_core": 0.4275978274472034,
+        "industry_application": 0.45766340114856796,
+        "related_but_irrelevant": 0.5670839637131391
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3862,
+    "paper_id": 262,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들은 TACHIOM 도입 후 실제 전자상거래 검색 서비스의 클릭률이나 전환율 상승을 사업 지표로 보고하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1184,
+      "classifier_scores": {
+        "summary_core": 0.38358960658669894,
+        "industry_application": 0.41187613600532136,
+        "related_but_irrelevant": 0.5303048309824484
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3863,
+    "paper_id": 262,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 TACHIOM이 특정 클라우드 GPU 인스턴스에서 보장해야 할 SLA 지연시간을 계약 수준으로 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.013,
+      "classifier_scores": {
+        "summary_core": 0.41191247329232994,
+        "industry_application": 0.46117618860774146,
+        "related_but_irrelevant": 0.4742219272584175
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3864,
+    "paper_id": 262,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "연구진은 TACHIOM을 기존 광고 검색 랭킹 시스템과 결합한 상용 A/B 테스트 결과를 포함하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0446,
+      "classifier_scores": {
+        "summary_core": 0.46043580949042956,
+        "industry_application": 0.4818395438584243,
+        "related_but_irrelevant": 0.5264874773696809
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3865,
+    "paper_id": 262,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 TACHIOM의 최적 설정을 특정 벤더 하드웨어 구매 전략과 연결해 비용 절감안을 제안하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0464,
+      "classifier_scores": {
+        "summary_core": 0.4761238181532494,
+        "industry_application": 0.5078432227610207,
+        "related_but_irrelevant": 0.5542760338948282
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3846,
+    "paper_id": 258,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 Intern-Atlas를 기업용 유료 SaaS 제품으로 출시했을 때의 연 매출이나 가격 정책을 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.175,
+      "classifier_scores": {
+        "summary_core": 0.38538284729808436,
+        "industry_application": 0.4058158785381848,
+        "related_but_irrelevant": 0.5807918140113109
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3847,
+    "paper_id": 258,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들은 Intern-Atlas 그래프를 특허 포트폴리오 가치 평가나 M&A 실사 도구로 즉시 상용화했다고 주장하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0827,
+      "classifier_scores": {
+        "summary_core": 0.3916367136385679,
+        "industry_application": 0.40188544023222805,
+        "related_but_irrelevant": 0.4845764295612106
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3848,
+    "paper_id": 258,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 구글 스칼라나 Semantic Scholar의 실제 내부 랭킹 시스템과 직접 연결한 운영 결과를 보고하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0419,
+      "classifier_scores": {
+        "summary_core": 0.4411824947337274,
+        "industry_application": 0.419027918989939,
+        "related_but_irrelevant": 0.4830674943494778
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3849,
+    "paper_id": 258,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "연구진은 각 방법론 노드의 금전적 가치나 라이선스 비용을 계산해 지식 자산화하는 모델을 제안하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0794,
+      "classifier_scores": {
+        "summary_core": 0.49542617802732014,
+        "industry_application": 0.48935914254169466,
+        "related_but_irrelevant": 0.5747818053338342
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3850,
+    "paper_id": 258,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "Intern-Atlas를 활용한 아이디어 생성이 실제 벤처 투자 수익률을 높였다는 사업 성과를 이 논문이 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0624,
+      "classifier_scores": {
+        "summary_core": 0.4379395703898961,
+        "industry_application": 0.4164192277079235,
+        "related_but_irrelevant": 0.5003467438797529
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3845,
+    "paper_id": 258,
+    "category": "summary_core",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "전문가가 큐레이션한 진화 체인과 비교했을 때 Intern-Atlas가 보여준 의미 있는 성과는 무엇인가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0002,
+      "classifier_scores": {
+        "summary_core": 0.2948558193810212,
+        "industry_application": 0.25656779798674034,
+        "related_but_irrelevant": 0.2950278223524934
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3832,
+    "paper_id": 249,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들은 exploration suppression을 통해 절감되는 GPU 비용이나 학습 예산을 정량적으로 계산해 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0461,
+      "classifier_scores": {
+        "summary_core": 0.5122913471839747,
+        "industry_application": 0.48833314803322403,
+        "related_but_irrelevant": 0.558414168097547
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3833,
+    "paper_id": 249,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 출시된 소비자용 챗봇에서 exploration hacking으로 인한 실제 사고 건수를 수집해 보고하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0605,
+      "classifier_scores": {
+        "summary_core": 0.4680649699039516,
+        "industry_application": 0.493431930486934,
+        "related_but_irrelevant": 0.5539224033697258
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3835,
+    "paper_id": 249,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 기업 내부 red-team 로그를 바탕으로 exploration hacking 빈도를 실서비스 기준으로 추정하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0036,
+      "classifier_scores": {
+        "summary_core": 0.5152426301729547,
+        "industry_application": 0.5567897486078226,
+        "related_but_irrelevant": 0.5604395865944864
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3816,
+    "paper_id": 131,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 실제 물류회사 운영계획 시스템에 Agora-Opt를 상용 배포한 사례를 보고하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1502,
+      "classifier_scores": {
+        "summary_core": 0.4001849454816683,
+        "industry_application": 0.44644778091455783,
+        "related_but_irrelevant": 0.5966664226657147
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3817,
+    "paper_id": 131,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 각 debate round당 클라우드 과금을 비용-편익 관점에서 계산하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1638,
+      "classifier_scores": {
+        "summary_core": 0.27869333998500384,
+        "industry_application": 0.2786309369956712,
+        "related_but_irrelevant": 0.44254130356946736
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3818,
+    "paper_id": 131,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문이 solver 라이선스 계약 구조나 법적 책임을 상세히 다루는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.083,
+      "classifier_scores": {
+        "summary_core": 0.4102174762400913,
+        "industry_application": 0.39948507010999645,
+        "related_but_irrelevant": 0.4931717326912544
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3819,
+    "paper_id": 131,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "Agora-Opt가 ERP 재고관리 매출을 얼마나 높였는지 산업 수치가 포함되어 있는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1259,
+      "classifier_scores": {
+        "summary_core": 0.3289713034835859,
+        "industry_application": 0.3350507263263651,
+        "related_but_irrelevant": 0.460905001600759
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3820,
+    "paper_id": 131,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 접근이 이미 정부 입찰 최적화 시스템의 규제 감사를 통과했다고 주장하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.014,
+      "classifier_scores": {
+        "summary_core": 0.46808997348125814,
+        "industry_application": 0.487227222237931,
+        "related_but_irrelevant": 0.5012594981936147
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3801,
+    "paper_id": 130,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 실제 NYC 택시회사와의 계약 금액이나 운영 수수료를 공개하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.245,
+      "classifier_scores": {
+        "summary_core": 0.31927138124129384,
+        "industry_application": 0.33861106508091104,
+        "related_but_irrelevant": 0.5835662584146681
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3802,
+    "paper_id": 130,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 EV 배터리 제조사별 구매 단가를 최적화 대상으로 다루는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1202,
+      "classifier_scores": {
+        "summary_core": 0.3810681292250817,
+        "industry_application": 0.3833743637850609,
+        "related_but_irrelevant": 0.5036006946722739
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3803,
+    "paper_id": 130,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문이 승객 요금 정책이나 동적 가격 결정 모델까지 함께 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1262,
+      "classifier_scores": {
+        "summary_core": 0.4109534360204829,
+        "industry_application": 0.4508239234412657,
+        "related_but_irrelevant": 0.5770586894274519
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3804,
+    "paper_id": 130,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 연구가 충전소 건설 투자비를 도시 정책 예산과 연결해 분석하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1138,
+      "classifier_scores": {
+        "summary_core": 0.4301935077730611,
+        "industry_application": 0.4469773849165698,
+        "related_but_irrelevant": 0.5607968325432625
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3805,
+    "paper_id": 130,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "모델이 실제 차량 보험료나 운전자 급여 구조까지 결정한다고 주장하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0608,
+      "classifier_scores": {
+        "summary_core": 0.3946360431342579,
+        "industry_application": 0.4100141197397809,
+        "related_but_irrelevant": 0.47080880781176426
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3786,
+    "paper_id": 129,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 ADEMA를 상용 법률 리서치 서비스에 배포한 실제 매출 효과를 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1945,
+      "classifier_scores": {
+        "summary_core": 0.44241558774304834,
+        "industry_application": 0.45403200142637673,
+        "related_but_irrelevant": 0.6485685955049675
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3787,
+    "paper_id": 129,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 각 agent의 시간당 사용료나 인건비를 자세히 비교하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1212,
+      "classifier_scores": {
+        "summary_core": 0.45073656168143855,
+        "industry_application": 0.4557093290004132,
+        "related_but_irrelevant": 0.5768686196286602
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3788,
+    "paper_id": 129,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문이 checkpoint persistence를 블록체인 저장소와 결합한 구현까지 포함하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0832,
+      "classifier_scores": {
+        "summary_core": 0.4791864375344343,
+        "industry_application": 0.4977917234387943,
+        "related_but_irrelevant": 0.5809613048792848
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3789,
+    "paper_id": 129,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "ADEMA가 고객센터 상담 만족도를 얼마나 높였는지 산업 데이터가 있는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.031,
+      "classifier_scores": {
+        "summary_core": 0.32764977662981454,
+        "industry_application": 0.3475475698811031,
+        "related_but_irrelevant": 0.3785869131796878
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3790,
+    "paper_id": 129,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 연구가 specific cloud vendor의 운영 단가 최적화 전략을 다루는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0281,
+      "classifier_scores": {
+        "summary_core": 0.47888673768620177,
+        "industry_application": 0.4630927533859854,
+        "related_but_irrelevant": 0.5069615467809291
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3771,
+    "paper_id": 128,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 G-Loss를 검색광고 추천 모델에 붙여 CTR 상승을 보여주는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0043,
+      "classifier_scores": {
+        "summary_core": 0.5206411323234635,
+        "industry_application": 0.5375907224696284,
+        "related_but_irrelevant": 0.5419111842293686
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3772,
+    "paper_id": 128,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 학습 그래프 구축 비용을 상용 GPU 클러스터 과금과 연결하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0935,
+      "classifier_scores": {
+        "summary_core": 0.3506990194644443,
+        "industry_application": 0.3755362775423714,
+        "related_but_irrelevant": 0.4689890354258006
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3774,
+    "paper_id": 128,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "G-Loss가 실제 고객지원 챗봇 CS 시간을 얼마나 줄였는지 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.017,
+      "classifier_scores": {
+        "summary_core": 0.34653835674878647,
+        "industry_application": 0.37222989245413163,
+        "related_but_irrelevant": 0.389193612749524
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3756,
+    "paper_id": 127,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 실제 자율주행 차량에 SIEVES를 배포해 사고율 변화를 측정하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0722,
+      "classifier_scores": {
+        "summary_core": 0.46673464580231727,
+        "industry_application": 0.49565796819654523,
+        "related_but_irrelevant": 0.5678579345785193
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3757,
+    "paper_id": 127,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 o3와 Gemini-3-Pro 사용료 대비 coverage 효율을 재무적으로 분석하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0412,
+      "classifier_scores": {
+        "summary_core": 0.4832888773646755,
+        "industry_application": 0.4701673881311708,
+        "related_but_irrelevant": 0.5244393805847846
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3760,
+    "paper_id": 127,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "SIEVES가 의료 영상 규제 인허가 절차를 이미 통과했다고 주장하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0683,
+      "classifier_scores": {
+        "summary_core": 0.34221405208606104,
+        "industry_application": 0.37082357799988047,
+        "related_but_irrelevant": 0.4391362241213236
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3754,
+    "paper_id": 127,
+    "category": "summary_core",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "OOD 벤치마크에서 coverage를 최대 3배까지 높였다는 결과는 어떤 세팅에서 관찰되었나?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0865,
+      "classifier_scores": {
+        "summary_core": 0.45790719611212727,
+        "industry_application": 0.4529623303345686,
+        "related_but_irrelevant": 0.5444129397590132
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3741,
+    "paper_id": 126,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 실제 상용 챗봇에서 프롬프트 길이별 매출 변화를 분석하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1399,
+      "classifier_scores": {
+        "summary_core": 0.4393609879623626,
+        "industry_application": 0.4609540186261434,
+        "related_but_irrelevant": 0.6008666644404449
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3743,
+    "paper_id": 126,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문이 transformer 학습비를 서비스 과금 모델과 연결해 설명하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0126,
+      "classifier_scores": {
+        "summary_core": 0.40079429062440847,
+        "industry_application": 0.4147620875899076,
+        "related_but_irrelevant": 0.4273283608275984
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3745,
+    "paper_id": 126,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문에 상용 검색엔진 질의 품질 개선 사례가 포함되어 있는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0091,
+      "classifier_scores": {
+        "summary_core": 0.47510579270954584,
+        "industry_application": 0.5080383134255342,
+        "related_but_irrelevant": 0.5171155961511302
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3726,
+    "paper_id": 125,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 생성 텍스트 탐지기를 SNS 광고 매출 보호 효과와 직접 연결하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1061,
+      "classifier_scores": {
+        "summary_core": 0.4623569143090143,
+        "industry_application": 0.4670856722662579,
+        "related_but_irrelevant": 0.5731537194150343
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3727,
+    "paper_id": 125,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 각 언어별 정부 규제 통과 가능성을 분석하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0195,
+      "classifier_scores": {
+        "summary_core": 0.4314531396029979,
+        "industry_application": 0.4222892452174327,
+        "related_but_irrelevant": 0.4509259049573895
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3728,
+    "paper_id": 125,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문에 탐지기 구독 가격이나 상용 SaaS 과금표가 포함되어 있는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1877,
+      "classifier_scores": {
+        "summary_core": 0.35322422660316327,
+        "industry_application": 0.3835560655517476,
+        "related_but_irrelevant": 0.5713031971891438
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3730,
+    "paper_id": 125,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "Luminol-AIDetect가 저작권 분쟁 비용을 얼마나 줄이는지 산업 수치를 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1059,
+      "classifier_scores": {
+        "summary_core": 0.3531847608782408,
+        "industry_application": 0.3830713940284948,
+        "related_but_irrelevant": 0.4890114586318585
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3725,
+    "paper_id": 125,
+    "category": "summary_core",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문이 낮은 FPR과 저비용을 함께 강조하는 이유는 어떤 운영 맥락과 연결되나?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.09,
+      "classifier_scores": {
+        "summary_core": 0.46630247981967166,
+        "industry_application": 0.46142065111343666,
+        "related_but_irrelevant": 0.5562952633684505
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3711,
+    "paper_id": 124,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 실제 기업 API 테스트 조직의 인건비 절감 효과를 수치로 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0545,
+      "classifier_scores": {
+        "summary_core": 0.5468189503440124,
+        "industry_application": 0.5929237654924647,
+        "related_but_irrelevant": 0.6474137023921933
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3712,
+    "paper_id": 124,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 RESTestBench를 금융결제 API의 규제 준수 감사에 직접 적용하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.086,
+      "classifier_scores": {
+        "summary_core": 0.4228069340604313,
+        "industry_application": 0.47214453527894745,
+        "related_but_irrelevant": 0.5581200660952835
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3713,
+    "paper_id": 124,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문이 요구사항 기반 테스트 생성이 고객 이탈률을 줄였다고 보고하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0549,
+      "classifier_scores": {
+        "summary_core": 0.5372072076681015,
+        "industry_application": 0.5994943351957557,
+        "related_but_irrelevant": 0.6544037376200496
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3714,
+    "paper_id": 124,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 연구가 상용 API 게이트웨이 비용과 테스트 품질 사이의 trade-off를 분석하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0525,
+      "classifier_scores": {
+        "summary_core": 0.5055660706386536,
+        "industry_application": 0.536227808823049,
+        "related_but_irrelevant": 0.5887702505847479
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3696,
+    "paper_id": 123,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 상용 보상모델의 GPU 추론 비용이나 인프라 과금을 계산하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1322,
+      "classifier_scores": {
+        "summary_core": 0.46020768748664614,
+        "industry_application": 0.46607109620443554,
+        "related_but_irrelevant": 0.5982892907968922
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3697,
+    "paper_id": 123,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 beneficial reward error를 게임 수익화 시스템에 적용해 매출 증가를 보였는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.052,
+      "classifier_scores": {
+        "summary_core": 0.48350762879313913,
+        "industry_application": 0.4334194695832443,
+        "related_but_irrelevant": 0.5355031987909781
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3698,
+    "paper_id": 123,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문이 reward labeling 작업자의 고용 구조를 비교 분석하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0222,
+      "classifier_scores": {
+        "summary_core": 0.5548572633940277,
+        "industry_application": 0.516487519446498,
+        "related_but_irrelevant": 0.577030862115344
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3699,
+    "paper_id": 123,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 연구가 실제 소비자 챗봇 안전사고 감소율을 보상 지표와 연결해 설명하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0923,
+      "classifier_scores": {
+        "summary_core": 0.5203513288660302,
+        "industry_application": 0.5229402345007532,
+        "related_but_irrelevant": 0.615209102027552
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3700,
+    "paper_id": 123,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "proxy reward error를 법적 책임 배분 문제로 다루는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0537,
+      "classifier_scores": {
+        "summary_core": 0.4097632391215632,
+        "industry_application": 0.4102080279248272,
+        "related_but_irrelevant": 0.4639169431811674
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3681,
+    "paper_id": 122,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 CERN 운영 시스템의 실시간 경보 정확도를 얼마나 높였는지 보고하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0643,
+      "classifier_scores": {
+        "summary_core": 0.4441791100326301,
+        "industry_application": 0.467669610340977,
+        "related_but_irrelevant": 0.5320113371146545
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3682,
+    "paper_id": 122,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 jet tagging 설명 결과를 상용 반도체 결함 분석 서비스에 적용하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0394,
+      "classifier_scores": {
+        "summary_core": 0.5271468641151079,
+        "industry_application": 0.5313537084085436,
+        "related_but_irrelevant": 0.570738405670761
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3683,
+    "paper_id": 122,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문이 각 설명기의 GPU 메모리 요금이나 클라우드 사용료를 자세히 비교하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.086,
+      "classifier_scores": {
+        "summary_core": 0.41460856859350614,
+        "industry_application": 0.3805691235936142,
+        "related_but_irrelevant": 0.5006294350082694
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3685,
+    "paper_id": 122,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "설명 가능성이 높아진 모델이 LHC 전체 실험 비용을 얼마나 줄였는지 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0586,
+      "classifier_scores": {
+        "summary_core": 0.43484399971734206,
+        "industry_application": 0.4455681468129309,
+        "related_but_irrelevant": 0.5042108086830954
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3666,
+    "paper_id": 121,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 특정 도시의 교차로 설치 예산과 유지보수 인건비를 상세히 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1286,
+      "classifier_scores": {
+        "summary_core": 0.4527497916700362,
+        "industry_application": 0.48088568032080137,
+        "related_but_irrelevant": 0.6095129421412335
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3667,
+    "paper_id": 121,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 자율주행차와의 협조 제어까지 포함한 스마트시티 운영안을 제안하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1064,
+      "classifier_scores": {
+        "summary_core": 0.36155988058125627,
+        "industry_application": 0.3812507664066616,
+        "related_but_irrelevant": 0.4876126679775724
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3668,
+    "paper_id": 121,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문이 보행 신호 연장으로 인한 보험료 절감 효과를 계산하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1081,
+      "classifier_scores": {
+        "summary_core": 0.4669331789880385,
+        "industry_application": 0.498319983961677,
+        "related_but_irrelevant": 0.6064616233316118
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3669,
+    "paper_id": 121,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "NPLB가 실제로 법규 개정이나 교통위반 단속 정책까지 바꿨다고 보고하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0881,
+      "classifier_scores": {
+        "summary_core": 0.3484078031066017,
+        "industry_application": 0.3595052238504425,
+        "related_but_irrelevant": 0.4476475250667707
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3670,
+    "paper_id": 121,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 시스템을 전국 교차로에 배포했을 때 통신망 증설 비용을 추정하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0997,
+      "classifier_scores": {
+        "summary_core": 0.4063158995864855,
+        "industry_application": 0.4293257080924477,
+        "related_but_irrelevant": 0.529029421482733
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3661,
+    "paper_id": 121,
+    "category": "summary_core",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 취약 보행자가 신호가 바뀐 뒤 교차로에 남겨지는 문제를 어떻게 정의하나?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0047,
+      "classifier_scores": {
+        "summary_core": 0.465094550172263,
+        "industry_application": 0.49086634693603254,
+        "related_but_irrelevant": 0.49556280488723103
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3651,
+    "paper_id": 120,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 실제 소비자용 챗봇 출시 후 사고 건수를 얼마 줄였는지 보고하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1258,
+      "classifier_scores": {
+        "summary_core": 0.49321887507119294,
+        "industry_application": 0.5267624780237888,
+        "related_but_irrelevant": 0.6526067240003713
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3652,
+    "paper_id": 120,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 conditional misalignment를 보험료 산정 시스템에 적용해 경제적 손실을 계산하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0661,
+      "classifier_scores": {
+        "summary_core": 0.49037585553321406,
+        "industry_application": 0.4657379505394451,
+        "related_but_irrelevant": 0.556429489688677
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3653,
+    "paper_id": 120,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문이 안전 프롬프트 운영팀의 인력 규모나 비용 구조를 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.14,
+      "classifier_scores": {
+        "summary_core": 0.4032405928790038,
+        "industry_application": 0.4498722294670474,
+        "related_but_irrelevant": 0.5898466322178519
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3654,
+    "paper_id": 120,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 연구가 각 intervention의 법적 책임 분담까지 분석하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0699,
+      "classifier_scores": {
+        "summary_core": 0.4105698931370744,
+        "industry_application": 0.41173463334120713,
+        "related_but_irrelevant": 0.48159803892894376
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3644,
+    "paper_id": 119,
+    "category": "industry_application",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "정렬 데이터 수집 비용이 한정된 조직이라면 모든 차원을 분리하기보다 어떤 우선순위로 나누는 게 현실적일까?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.028,
+      "classifier_scores": {
+        "summary_core": 0.45911946994147285,
+        "industry_application": 0.48552933368039,
+        "related_but_irrelevant": 0.5135478929146261
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3636,
+    "paper_id": 119,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 실제 RLHF 작업자의 시급과 노동시간 배분표를 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1704,
+      "classifier_scores": {
+        "summary_core": 0.4454032603502528,
+        "industry_application": 0.4413936888373654,
+        "related_but_irrelevant": 0.6157916570700264
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3637,
+    "paper_id": 119,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 각 annotation model별 법적 고용계약 구조를 비교하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0804,
+      "classifier_scores": {
+        "summary_core": 0.47348403815877016,
+        "industry_application": 0.45778983083583846,
+        "related_but_irrelevant": 0.553907248657787
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3638,
+    "paper_id": 119,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문이 특정 상용 챗봇 서비스의 이탈률과 annotation governance를 직접 연결하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0828,
+      "classifier_scores": {
+        "summary_core": 0.4708598290191735,
+        "industry_application": 0.4841800039859462,
+        "related_but_irrelevant": 0.5670179454784025
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3639,
+    "paper_id": 119,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 연구가 RLHF 데이터센터 위치별 운영비 차이를 분석하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0295,
+      "classifier_scores": {
+        "summary_core": 0.49377932463508656,
+        "industry_application": 0.45650725494037475,
+        "related_but_irrelevant": 0.5232440375327354
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3629,
+    "paper_id": 118,
+    "category": "industry_application",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "실제 생산현장에서 이 논문 방식이 유리한 물체군은 어떤 종류이고, 반대로 어려운 물체군은 무엇일까?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.004,
+      "classifier_scores": {
+        "summary_core": 0.35544509029342714,
+        "industry_application": 0.37102413325002515,
+        "related_but_irrelevant": 0.3750369779378306
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3621,
+    "paper_id": 118,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 산업용 픽앤플레이스 라인에서 월간 throughput 증가율을 공개하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.121,
+      "classifier_scores": {
+        "summary_core": 0.4536512875834562,
+        "industry_application": 0.4751852476008983,
+        "related_but_irrelevant": 0.5962242355056069
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3622,
+    "paper_id": 118,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 다관절 핸드의 하드웨어 유지보수 비용까지 분석하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1283,
+      "classifier_scores": {
+        "summary_core": 0.44722903862922847,
+        "industry_application": 0.4521005069496964,
+        "related_but_irrelevant": 0.5803681505193106
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3623,
+    "paper_id": 118,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문이 grasp controller를 전자상거래 물류센터의 실배송 성과와 연결해 설명하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1155,
+      "classifier_scores": {
+        "summary_core": 0.4392510609837445,
+        "industry_application": 0.44851368448429746,
+        "related_but_irrelevant": 0.564011291277675
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3625,
+    "paper_id": 118,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "실제 공장 배치에서 팔당 에너지 소비가 얼마나 줄었는지 수치로 보고하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0681,
+      "classifier_scores": {
+        "summary_core": 0.35114968439087585,
+        "industry_application": 0.39113173189437533,
+        "related_but_irrelevant": 0.45925472564398917
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3612,
+    "paper_id": 117,
+    "category": "industry_application",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "replay memory를 줄이고 싶은 오프라인 RL 시스템에서 TSN-Affinity의 가장 큰 장점은 어느 운영 비용을 낮출 수 있다는 점일까?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0417,
+      "classifier_scores": {
+        "summary_core": 0.40922069241131676,
+        "industry_application": 0.4075667666883469,
+        "related_but_irrelevant": 0.4509616814000013
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3606,
+    "paper_id": 117,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 실제 물류창고 로봇에 TSN-Affinity를 배포해 인건비 절감을 계산하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1161,
+      "classifier_scores": {
+        "summary_core": 0.4705712025444364,
+        "industry_application": 0.4800702547433247,
+        "related_but_irrelevant": 0.596172672238162
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3607,
+    "paper_id": 117,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 새로운 태스크 추가 때 필요한 GPU 증설 비용을 재무 관점에서 분석하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0817,
+      "classifier_scores": {
+        "summary_core": 0.4323372885113875,
+        "industry_application": 0.4525536375023965,
+        "related_but_irrelevant": 0.5342978170087572
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3608,
+    "paper_id": 117,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "TSN-Affinity가 게임 회사의 라이브 운영 지표를 얼마나 올렸는지 산업 사례가 있는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1335,
+      "classifier_scores": {
+        "summary_core": 0.24293295229363301,
+        "industry_application": 0.22658997860775693,
+        "related_but_irrelevant": 0.3763940177577125
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3592,
+    "paper_id": 116,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 기하대수 기반 의미표현을 음성비서 상용 서비스에 배포한 사례를 보고하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0644,
+      "classifier_scores": {
+        "summary_core": 0.43237390030528283,
+        "industry_application": 0.4050626034824632,
+        "related_but_irrelevant": 0.49674090089086403
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3593,
+    "paper_id": 116,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문이 FGA의 GPU 메모리 사용량을 기존 transformer 임베딩과 직접 비교하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0042,
+      "classifier_scores": {
+        "summary_core": 0.4414292373653123,
+        "industry_application": 0.4041547049433335,
+        "related_but_irrelevant": 0.44562867291557634
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3594,
+    "paper_id": 116,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 연구가 특정 언어권 사용자 만족도나 클릭률 지표를 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0154,
+      "classifier_scores": {
+        "summary_core": 0.5250643461488197,
+        "industry_application": 0.5077418273188407,
+        "related_but_irrelevant": 0.540469016726242
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3584,
+    "paper_id": 115,
+    "category": "industry_application",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "환경 비용을 실제 제품 의사결정에 반영하려면 추론 단가와 CO2 외에 어떤 지표가 같이 필요할까?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0187,
+      "classifier_scores": {
+        "summary_core": 0.40824255074095755,
+        "industry_application": 0.49732778117592774,
+        "related_but_irrelevant": 0.5160462709456736
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3576,
+    "paper_id": 115,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 탄소배출권 시장 가격 변화에 따라 압축 정책을 동적으로 바꾸는 운영 전략까지 다루는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0966,
+      "classifier_scores": {
+        "summary_core": 0.34587172732056404,
+        "industry_application": 0.40881799056027995,
+        "related_but_irrelevant": 0.505467746836559
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3577,
+    "paper_id": 115,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "CTT가 실제 IDE 플러그인 매출을 얼마나 높였는지 산업 성과를 공개하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1001,
+      "classifier_scores": {
+        "summary_core": 0.37685817925966475,
+        "industry_application": 0.37769548890832944,
+        "related_but_irrelevant": 0.47774976733558416
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3578,
+    "paper_id": 115,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들이 압축된 모델을 모바일 앱스토어 정책 심사에 통과시킨 사례를 보고하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0428,
+      "classifier_scores": {
+        "summary_core": 0.4589187988433699,
+        "industry_application": 0.4693728629994172,
+        "related_but_irrelevant": 0.5121958347950147
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3579,
+    "paper_id": 115,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "논문이 코드 생성 모델의 법적 책임이나 라이선스 분쟁 비용을 정량화하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1165,
+      "classifier_scores": {
+        "summary_core": 0.39896613983764745,
+        "industry_application": 0.4081456185482052,
+        "related_but_irrelevant": 0.5246568467599667
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3580,
+    "paper_id": 115,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 연구가 탄소세율별 클라우드 과금 시나리오를 상세 재무모형으로 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0986,
+      "classifier_scores": {
+        "summary_core": 0.37685485465626556,
+        "industry_application": 0.39976482437899724,
+        "related_but_irrelevant": 0.4984042586108349
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3571,
+    "paper_id": 115,
+    "category": "summary_core",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 왜 소프트웨어 공학용 LLM의 환경 비용을 정확도와 동등한 설계 제약으로 다뤄야 한다고 주장하나?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0518,
+      "classifier_scores": {
+        "summary_core": 0.42684624181415876,
+        "industry_application": 0.4436021109112906,
+        "related_but_irrelevant": 0.4954491005744616
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3572,
+    "paper_id": 115,
+    "category": "summary_core",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "Carbon-Taxed Transformers 파이프라인은 carbon pricing 개념을 모델 압축 순서에 어떻게 반영하나?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0676,
+      "classifier_scores": {
+        "summary_core": 0.35995801131155064,
+        "industry_application": 0.3803416940703143,
+        "related_but_irrelevant": 0.4479744390036393
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3180,
+    "paper_id": 170,
+    "category": "industry_application",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문 구조를 다른 금융사로 이전할 때 데이터 스키마 차이와 fraud pattern 차이를 어떻게 검증하는 편이 좋을까?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0071,
+      "classifier_scores": {
+        "summary_core": 0.5582618970713901,
+        "industry_application": 0.5706859023823728,
+        "related_but_irrelevant": 0.5777638170199829
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3171,
+    "paper_id": 170,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문이 실제 은행 규제 보고서 작성 절차나 내부감사 체계까지 다루는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0851,
+      "classifier_scores": {
+        "summary_core": 0.4760612713393223,
+        "industry_application": 0.5239523540405808,
+        "related_but_irrelevant": 0.6091006549117162
+      },
+      "token_usage": {}
+    }
+  }
+]

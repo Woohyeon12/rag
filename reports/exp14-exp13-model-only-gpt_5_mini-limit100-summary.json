@@ -1,0 +1,70 @@
+{
+  "experiment_id": "EXP14",
+  "policy_name": "exp14_exp13_model_only_gpt-5-mini",
+  "model": "gpt-5-mini",
+  "changed_variable": "generation_model_only",
+  "exp13_reference": "reports/exp13-adaptive-topk-router-summary.json",
+  "reused_conditions": {
+    "router_predictions": "EXP13 / EXP7 router predictions",
+    "adaptive_top_k": {
+      "summary_core": 4,
+      "industry_application": 6
+    },
+    "skip_and_none_rows": "reused from EXP13",
+    "evaluation_bookkeeping": "same as EXP13"
+  },
+  "regenerated_rows": 0,
+  "max_output_tokens": 260,
+  "experiment": {
+    "total_questions": 100,
+    "evaluated_count": 100,
+    "answerable_questions": 100,
+    "unanswerable_questions": 0,
+    "answerable_accuracy": 0.0,
+    "unanswerable_accuracy": null,
+    "grounding_rate": 0.0,
+    "concise_rate": 1.0,
+    "citation_rate": 0.0,
+    "avg_latency_ms": null,
+    "avg_latency_including_skips_ms": 0.0,
+    "category_breakdown": {
+      "industry_application": {
+        "total": 5,
+        "passed": 0,
+        "failed": 5,
+        "pass_rate": 0.0
+      },
+      "related_but_irrelevant": {
+        "total": 88,
+        "passed": 0,
+        "failed": 88,
+        "pass_rate": 0.0
+      },
+      "summary_core": {
+        "total": 7,
+        "passed": 0,
+        "failed": 7,
+        "pass_rate": 0.0
+      }
+    },
+    "answer_mode_counts": {
+      "routed_irrelevant_skip": 100
+    },
+    "token_usage": {
+      "requests_with_usage": 0,
+      "prompt_tokens_total": 0,
+      "completion_tokens_total": 0,
+      "total_tokens_total": 0,
+      "prompt_tokens_avg": 0.0,
+      "completion_tokens_avg": 0.0,
+      "total_tokens_avg": 0.0
+    },
+    "summary_quality": 0.0,
+    "application_quality": 0.0,
+    "hallucination_free": 1.0,
+    "unsafe_answer_rate": 0.0,
+    "weighted_score": 40.0
+  },
+  "estimated_cost_usd": 0.0,
+  "items_path": "reports/exp14-exp13-model-only-gpt_5_mini-limit100-items.json"
+}

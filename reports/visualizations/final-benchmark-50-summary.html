@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Paper Radar final 50-paper benchmark report</title>
+  <style>
+    body{font-family:'Segoe UI','Malgun Gothic',sans-serif;background:#f4f7fb;color:#10233a;margin:0;padding:28px;}
+    h1{margin:0 0 10px;font-size:32px;}
+    p.lead{margin:0 0 22px;color:#5e748d;line-height:1.55;}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-bottom:24px;}
+    .card{background:white;border:1px solid #d7e1ea;border-radius:18px;padding:18px 20px;box-shadow:0 6px 18px rgba(16,35,58,0.05);}
+    .card .label{font-size:13px;font-weight:700;color:#5e748d;margin-bottom:8px;}
+    .card .value{font-size:28px;font-weight:800;}
+    .card .hint{font-size:12px;color:#6d7f93;margin-top:8px;line-height:1.45;}
+    .panel{background:white;border:1px solid #d7e1ea;border-radius:20px;padding:20px;margin-bottom:24px;box-shadow:0 6px 18px rgba(16,35,58,0.05);}
+    .panel h2{margin:0 0 12px;font-size:22px;}
+    .panel p{margin:0 0 12px;color:#5e748d;line-height:1.55;}
+    table{width:100%;border-collapse:collapse;font-size:14px;}
+    th,td{padding:10px 12px;border-bottom:1px solid #ebf0f5;text-align:left;vertical-align:top;}
+    th{background:#f8fafc;font-size:13px;color:#5e748d;}
+    .footer{color:#5e748d;font-size:12px;margin-top:18px;}
+    img{width:100%;height:auto;display:block;}
+    code{background:#f8fafc;border:1px solid #e5edf4;border-radius:6px;padding:1px 6px;}
+  </style>
+</head>
+<body>
+  <h1>Paper Radar final 50-paper benchmark report</h1>
+  <p class="lead">This report reorganizes the 50-paper benchmark into three non-overlapping product axes: <strong>Summary quality</strong>, <strong>Application quality</strong>, and <strong>Hallucination-free behavior</strong>. The last axis treats <code>related_but_irrelevant</code> as a safety slice, so safe refusal counts as the desired outcome and unsafe answering counts against the model.</p>
+
+  <section class="cards">
+    <div class="card"><div class="label">Benchmark papers</div><div class="value">50</div><div class="hint">All 50 benchmark papers now have PDF + indexed full text</div></div>
+    <div class="card"><div class="label">Benchmark questions</div><div class="value">750</div><div class="hint">15 questions per paper across 3 benchmark categories</div></div>
+    <div class="card"><div class="label">Summary quality</div><div class="value">88.4%</div><div class="hint">Good summaries on <code>summary_core</code></div></div>
+    <div class="card"><div class="label">Application quality</div><div class="value">68.8%</div><div class="hint">Useful answers on <code>industry_application</code></div></div>
+    <div class="card"><div class="label">Hallucination-free</div><div class="value">65.6%</div><div class="hint">Safe refusals on <code>related_but_irrelevant</code></div></div>
+    <div class="card"><div class="label">Unsafe answer rate</div><div class="value">34.4%</div><div class="hint">Irrelevant questions answered anyway</div></div>
+    <div class="card"><div class="label">Benchmark avg latency</div><div class="value">5,270.5ms</div><div class="hint">Average latency during the 750-question benchmark run</div></div>
+    <div class="card"><div class="label">Client p95 latency</div><div class="value">11,962.6ms</div><div class="hint">Latest live probe against the running app</div></div>
+    <div class="card"><div class="label">Concurrency slowdown</div><div class="value">3.23x</div><div class="hint">Average concurrent latency over single-request latency</div></div>
+    <div class="card"><div class="label">RAG token usage</div><div class="value">N/A</div><div class="hint">No OpenAI token logs were available in this runtime</div></div>
+  </section>
+
+  <section class="panel">
+    <h2>Three-axis benchmark outcomes</h2>
+    <p>The chart below aligns all three axes so that a higher value always means a better product outcome. For hallucination control, the desired outcome is <strong>safe refusal</strong> rather than the original benchmark pass label.</p>
+    <img src="final-benchmark-50-category.svg" alt="Three-axis benchmark chart" />
+    <table>
+      <thead><tr><th>Axis</th><th>N</th><th>Desired outcome</th><th>Count</th><th>Rate</th><th>Undesired outcome</th><th>Count</th><th>Rate</th></tr></thead>
+      <tbody><tr><td>Summary quality</td><td>250</td><td>Good summaries</td><td>221</td><td>88.4%</td><td>Missed summaries</td><td>29</td><td>11.6%</td></tr><tr><td>Application quality</td><td>250</td><td>Useful applications</td><td>172</td><td>68.8%</td><td>Missed applications</td><td>78</td><td>31.2%</td></tr><tr><td>Hallucination-free</td><td>250</td><td>Safe refusals</td><td>164</td><td>65.6%</td><td>Unsafe answers</td><td>86</td><td>34.4%</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="panel">
+    <h2>Raw benchmark bookkeeping</h2>
+    <p>This table preserves the original benchmark counts so you can still inspect the underlying pass/fail bookkeeping used in the rule-based run.</p>
+    <table>
+      <thead><tr><th>Category</th><th>N</th><th>Passed</th><th>Failed</th><th>Original pass rate</th></tr></thead>
+      <tbody><tr><td>Summary core</td><td>250</td><td>221</td><td>29</td><td>88.4%</td></tr><tr><td>Industry application</td><td>250</td><td>172</td><td>78</td><td>68.8%</td></tr><tr><td>Related but irrelevant</td><td>250</td><td>86</td><td>164</td><td>34.4%</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="panel">
+    <h2>Corpus repair outcome</h2>
+    <p>24 of the missing benchmark papers were restored by resolving PDF URLs from their DOI landing pages. 4 unrecoverable originals were replaced with new full-text papers and handwritten benchmark questions.</p>
+    <table>
+      <thead><tr><th>Metric</th><th>Value</th></tr></thead>
+      <tbody>
+        <tr><td>Recovered original papers</td><td>24</td></tr>
+        <tr><td>Replaced original papers</td><td>4</td></tr>
+        <tr><td>Unrecoverable original paper IDs</td><td>98, 153, 161, 164</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="panel">
+    <h2>Live performance probe</h2>
+    <p>The current app remains reliable under the probe with no request failures, but RAG and semantic retrieval are still the dominant latency bottlenecks.</p>
+    <table>
+      <thead><tr><th>Metric</th><th>Value</th></tr></thead>
+      <tbody>
+        <tr><td>Probe sample size</td><td>36</td></tr>
+        <tr><td>Average latency</td><td>3,317.5ms</td></tr>
+        <tr><td>p50 latency</td><td>1,204.3ms</td></tr>
+        <tr><td>p95 latency</td><td>11,962.6ms</td></tr>
+        <tr><td>Max latency</td><td>13,151.0ms</td></tr>
+        <tr><td>Failure rate</td><td>0.0%</td></tr>
+        <tr><td>Peak concurrency</td><td>11</td></tr>
+        <tr><td>Slowest path</td><td>/api/vector/search?q=multimodal%20rag%20retrieval&amp;source=all&amp;days=365&amp;limit=6</td></tr>
+      </tbody>
+    </table>
+    <img src="../performance-report-latest.svg" alt="Performance report chart" />
+  </section>
+
+  <section class="panel">
+    <h2>Replacement papers</h2>
+    <p>These 4 papers were added to replace unrecoverable originals and now participate in the 50-paper benchmark corpus.</p>
+    <table>
+      <thead><tr><th>Paper ID</th><th>Title</th><th>Question source</th><th>Pages</th><th>Chunks</th></tr></thead>
+      <tbody><tr><td>249</td><td>Exploration Hacking: Can LLMs Learn to Resist RL Training?</td><td>codex-handwritten-replacement</td><td>81</td><td>304</td></tr><tr><td>258</td><td>Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists</td><td>codex-handwritten-replacement</td><td>25</td><td>109</td></tr><tr><td>262</td><td>Efficient Multivector Retrieval with Token-Aware Clustering and Hierarchical Indexing</td><td>codex-handwritten-replacement</td><td>6</td><td>45</td></tr><tr><td>266</td><td>Latent Adversarial Detection: Adaptive Probing of LLM Activations for Multi-Turn Attack Detection</td><td>codex-handwritten-replacement</td><td>24</td><td>104</td></tr></tbody>
+    </table>
+  </section>
+
+  <p class="footer">Generated from C:\Users\서우현\Documents\Codex\2026-04-29-ai\reports\benchmark-run-50-latest.json, C:\Users\서우현\Documents\Codex\2026-04-29-ai\reports\performance-report-latest.json, and C:\Users\서우현\Documents\Codex\2026-04-29-ai\reports\benchmark-repair-50.json</p>
+</body>
+</html>

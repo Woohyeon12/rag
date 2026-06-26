@@ -1,0 +1,33 @@
+{
+  "started_at": "2026-05-28T03:27:24+00:00",
+  "finished_at": "2026-05-28T03:27:30+00:00",
+  "db_path": "C:\\Users\\서우현\\AppData\\Local\\PaperRadar\\papers.db",
+  "target_count": 3,
+  "indexed": 2,
+  "failed": 1,
+  "dry_run": false,
+  "concurrency": 1,
+  "only_new": false,
+  "items": [
+    {
+      "paper_id": 689,
+      "title": "Towards Interpretable Radiology Report Generation via Concept Bottlenecks using a Multi-Agentic RAG",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 31
+    },
+    {
+      "paper_id": 699,
+      "title": "A New Species of the Pachydactylus weberi Complex (Reptilia: Squamata: Gekkonidae) from the Namibrand Reserve, Southern Namibia",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.biodiversitylibrary.org/partpdf/79349'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 713,
+      "title": "Towards Efficient Visual-Language Alignment of the Q-Former for Visual Reasoning Tasks",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 34
+    }
+  ]
+}

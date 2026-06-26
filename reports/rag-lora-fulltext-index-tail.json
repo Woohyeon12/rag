@@ -1,0 +1,159 @@
+{
+  "started_at": "2026-05-28T03:53:52+00:00",
+  "finished_at": "2026-05-28T03:54:35+00:00",
+  "db_path": "C:\\Users\\서우현\\AppData\\Local\\PaperRadar\\papers.db",
+  "target_count": 21,
+  "indexed": 20,
+  "failed": 1,
+  "dry_run": false,
+  "concurrency": 3,
+  "only_new": false,
+  "items": [
+    {
+      "paper_id": 1957,
+      "title": "Beyond Inference-Only Deployment: Comparing Weight-Based Consolidation Against Cascading Compaction",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 58
+    },
+    {
+      "paper_id": 2473,
+      "title": "Evaluating Retrieval-Augmented Generation Variants for Natural Language-Based SQL and API Call Generation",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 60
+    },
+    {
+      "paper_id": 1503,
+      "title": "Selective Memory for Artificial Intelligence: Write-Time Gating with Hierarchical Archiving",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 77
+    },
+    {
+      "paper_id": 2475,
+      "title": "FVA-RAG: Falsification-Verification Alignment for Mitigating Sycophantic Hallucinations",
+      "status": "indexed",
+      "page_count": 6,
+      "chunk_count": 28
+    },
+    {
+      "paper_id": 2474,
+      "title": "Replace, Don't Expand: Mitigating Context Dilution in Multi-Hop RAG via Fixed-Budget Evidence Assembly",
+      "status": "indexed",
+      "page_count": 24,
+      "chunk_count": 76
+    },
+    {
+      "paper_id": 2477,
+      "title": "CORE: Contrastive Reflection Enables Rapid Improvements in Reasoning",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 57
+    },
+    {
+      "paper_id": 2476,
+      "title": "RaCoT: Plug-and-Play Contrastive Example Generation Mechanism for Enhanced LLM Reasoning Reliability",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 75
+    },
+    {
+      "paper_id": 2479,
+      "title": "GraphSteal: Structural Knowledge Stealing from Graph RAG via Traversal Reconstruction",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 71
+    },
+    {
+      "paper_id": 2480,
+      "title": "Adaptive Multimodal Agents-Based Framework for Automatic Workflow Execution",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 54
+    },
+    {
+      "paper_id": 2482,
+      "title": "LLM Zeroth-Order Fine-Tuning is an Inference Workload",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 33
+    },
+    {
+      "paper_id": 2478,
+      "title": "MemTrace: Tracing and Attributing Errors in Large Language Model Memory Systems",
+      "status": "indexed",
+      "page_count": 33,
+      "chunk_count": 171
+    },
+    {
+      "paper_id": 2481,
+      "title": "SARAD: LLM-Based Safety-Aware Hybrid Reinforcement Learning with Collision Prediction for Autonomous Driving",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 42
+    },
+    {
+      "paper_id": 2483,
+      "title": "Janus-LoRA: A Balanced Low-Rank Adaptation for Continual Learning",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 85
+    },
+    {
+      "paper_id": 2486,
+      "title": "PromptEmbedder:: Efficient and Transferable Text Embedding via Dual-LLM Soft Prompting",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 69
+    },
+    {
+      "paper_id": 2485,
+      "title": "Analyzing Quality-Latency-Resource Trade-offs in a Technical Documentation RAG Assistant Using LoRA Adaptation",
+      "status": "indexed",
+      "page_count": 69,
+      "chunk_count": 173
+    },
+    {
+      "paper_id": 2487,
+      "title": "CAREF: Calibration-Aware Regularization for Explanation Faithfulness Without Rationale Supervision",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 46
+    },
+    {
+      "paper_id": 2488,
+      "title": "GRADE: Generalizable Reasoning-Aware Dialogue Evaluation for AI Tutors",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 71
+    },
+    {
+      "paper_id": 2489,
+      "title": "Unsupervised Identification and Removal of Spurious Correlations During Fine-Tuning",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 63
+    },
+    {
+      "paper_id": 2490,
+      "title": "Reliable Extraction of Clinical Follow-Up Instructions: A Hybrid Neural-Symbolic Pipeline",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 66
+    },
+    {
+      "paper_id": 2491,
+      "title": "Efficient One-Step Diffusion Restoration Model with Compact Token Compression and Linear Attention",
+      "status": "failed",
+      "error": "'utf-8' codec can't encode characters in position 580-584: surrogates not allowed"
+    },
+    {
+      "paper_id": 2484,
+      "title": "Mag-VLA: Vision-Language-Action Model for Bimanual Magnetically Actuated Microrobot Manipulation",
+      "status": "indexed",
+      "page_count": 6,
+      "chunk_count": 40
+    }
+  ]
+}

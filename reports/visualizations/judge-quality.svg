@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="460" viewBox="0 0 860 460">
+<style>
+.title{font:700 24px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.subtitle{font:600 15px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.label{font:600 13px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.small{font:12px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.value{font:700 28px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.axis{font:11px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+</style>
+<text x="28" y="38" class="title">Judge-based quality evaluation</text>
+<text x="28" y="62" class="subtitle">330 questions: summary quality, unsupported claims, citation usage, topic fit, and pass rate</text>
+<rect x="80" y="100" width="740" height="310" rx="18" fill="white" stroke="#d7e1ea"/>
+<line x1="136" y1="410.0" x2="792" y2="410.0" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="94" y="414.0" class="axis">0.0</text>
+<line x1="136" y1="348.0" x2="792" y2="348.0" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="94" y="352.0" class="axis">0.2</text>
+<line x1="136" y1="286.0" x2="792" y2="286.0" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="94" y="290.0" class="axis">0.4</text>
+<line x1="136" y1="224.0" x2="792" y2="224.0" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="94" y="228.0" class="axis">0.6</text>
+<line x1="136" y1="162.0" x2="792" y2="162.0" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="94" y="166.0" class="axis">0.8</text>
+<line x1="136" y1="100.0" x2="792" y2="100.0" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="94" y="104.0" class="axis">1.0</text>
+<rect x="160.0" y="161.6" width="18.6" height="224.4" rx="8" fill="#2563eb"/>
+<rect x="184.6" y="357.9" width="18.6" height="28.1" rx="8" fill="#dc2626"/>
+<rect x="209.2" y="172.6" width="18.6" height="213.4" rx="8" fill="#7c3aed"/>
+<rect x="233.8" y="128.4" width="18.6" height="257.6" rx="8" fill="#16a34a"/>
+<rect x="258.4" y="164.0" width="18.6" height="222.0" rx="8" fill="#d97706"/>
+<text x="226.8" y="412" text-anchor="middle" class="label">Overall</text>
+<rect x="317.5" y="135.0" width="18.6" height="251.0" rx="8" fill="#2563eb"/>
+<rect x="342.1" y="368.4" width="18.6" height="17.6" rx="8" fill="#dc2626"/>
+<rect x="366.7" y="142.1" width="18.6" height="243.9" rx="8" fill="#7c3aed"/>
+<rect x="391.3" y="129.2" width="18.6" height="256.8" rx="8" fill="#16a34a"/>
+<rect x="415.9" y="142.1" width="18.6" height="243.9" rx="8" fill="#d97706"/>
+<text x="384.2" y="412" text-anchor="middle" class="label">Summary core</text>
+<rect x="475.0" y="151.5" width="18.6" height="234.5" rx="8" fill="#2563eb"/>
+<rect x="499.6" y="349.6" width="18.6" height="36.4" rx="8" fill="#dc2626"/>
+<rect x="524.2" y="174.9" width="18.6" height="211.1" rx="8" fill="#7c3aed"/>
+<rect x="548.8" y="128.0" width="18.6" height="258.0" rx="8" fill="#16a34a"/>
+<rect x="573.4" y="160.8" width="18.6" height="225.2" rx="8" fill="#d97706"/>
+<text x="541.8" y="412" text-anchor="middle" class="label">Industry application</text>
+<rect x="632.5" y="198.4" width="18.6" height="187.6" rx="8" fill="#2563eb"/>
+<rect x="657.1" y="355.5" width="18.6" height="30.5" rx="8" fill="#dc2626"/>
+<rect x="681.7" y="200.7" width="18.6" height="185.3" rx="8" fill="#7c3aed"/>
+<rect x="706.3" y="128.0" width="18.6" height="258.0" rx="8" fill="#16a34a"/>
+<rect x="730.9" y="189.0" width="18.6" height="197.0" rx="8" fill="#d97706"/>
+<text x="699.2" y="412" text-anchor="middle" class="label">Scope-check</text>
+<rect x="570" y="64" width="14" height="14" rx="4" fill="#2563eb"/>
+<text x="590" y="76" class="small">Summary quality</text>
+<rect x="688" y="64" width="14" height="14" rx="4" fill="#dc2626"/>
+<text x="708" y="76" class="small">Unsupported claim rate</text>
+<rect x="570" y="86" width="14" height="14" rx="4" fill="#7c3aed"/>
+<text x="590" y="98" class="small">Citation usage</text>
+<rect x="688" y="86" width="14" height="14" rx="4" fill="#16a34a"/>
+<text x="708" y="98" class="small">Topic fit</text>
+<rect x="570" y="108" width="14" height="14" rx="4" fill="#d97706"/>
+<text x="590" y="120" class="small">Pass rate</text>
+</svg>

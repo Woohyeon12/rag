@@ -1,0 +1,202 @@
+[
+  {
+    "paper_id": 249,
+    "title": "Exploration Hacking: Can LLMs Learn to Resist RL Training?",
+    "question": "이 논문은 실제 OpenAI나 Anthropic의 상용 후학습 파이프라인에서 exploration hacking이 이미 발생했다고 입증하는가?",
+    "top1": 0.639,
+    "top3_mean": 0.6299,
+    "snippet": "In this paper, we investigate exploration hacking in the case of latent capability elicitation but expect our approach and findings to generalize to other threat models. A.5 FUTUREWORK Our current work establishes the feasibility of exploration hacking in capability elicitation settings. However, as models become more…"
+  },
+  {
+    "paper_id": 111,
+    "title": "Recursive Multi-Agent Systems",
+    "question": "이 논문이 RecursiveMAS를 콜센터 상담 자동화에 상용 배포한 사례를 제시하는가?",
+    "top1": 0.6155,
+    "top3_mean": 0.6078,
+    "snippet": "Overall Token Usage Reduction.We next demonstrate the substantial token usage reduction of RecursiveMASin Figure 6. Within the comparison, we find that the baseline method suffers from rapidly growing token overhead as recursion round increases, whileRecursiveMASreduces the token usage by34 .6%for the first recursion…"
+  },
+  {
+    "paper_id": 117,
+    "title": "TSN-Affinity: Similarity-Driven Parameter Reuse for Continual Offline Reinforcement Learning",
+    "question": "논문이 사용자 행동 로그만으로 continual offline RL을 구축한 상용 추천 시스템 사례를 다루는가?",
+    "top1": 0.6082,
+    "top3_mean": 0.5882,
+    "snippet": "To mitigate this, many offline RL methods, such as CQL [10] and SAC-N [3], address the instability by enforcing conservative value updates. Alternatively, architectures like the Decision Transformer and Trajectory Transformer demonstrate that offline RL can be effectively formulated as a sequence modeling problem over…"
+  },
+  {
+    "paper_id": 124,
+    "title": "RESTestBench: A Benchmark for Evaluating the Effectiveness of LLM-Generated REST API Test Cases from NL Requirements",
+    "question": "RESTestBench가 모바일 앱 UI 자동화 테스트까지 확장된다고 주장하는가?",
+    "top1": 0.6038,
+    "top3_mean": 0.5819,
+    "snippet": "By specifying all required preconditions, interaction steps, and expected outputs, the precise variant fulfills established quality characteristics of testable requirements, including completeness, unambiguity, and verifiability [ 40]. Listing 1 shows a concrete example of both variants. RESTestBench covers a wide ran…"
+  },
+  {
+    "paper_id": 160,
+    "title": "TourGuideAI: An AI-Based Tourism Planner and Recommendation Tool",
+    "question": "TourGuideAI가 실제 여행사 매출을 얼마나 늘렸는지 산업 수치를 제시하는가?",
+    "top1": 0.5714,
+    "top3_mean": 0.5651,
+    "snippet": "International Journal for Research in Applied Science & Engineering Technology (IJRASET) ISSN: 2321-9653; IC Value: 45.98; SJ Impact Factor: 7.538 Volume 14 Issue IV Apr 2026- Available at www.ijraset.com 5427 ©IJRASET: All Rights are Reserved | SJ Impact Factor 7.538 | ISRA Journal Impact Factor 7.894 | III. METHODOL…"
+  },
+  {
+    "paper_id": 124,
+    "title": "RESTestBench: A Benchmark for Evaluating the Effectiveness of LLM-Generated REST API Test Cases from NL Requirements",
+    "question": "저자들이 RESTestBench를 금융결제 API의 규제 준수 감사에 직접 적용하는가?",
+    "top1": 0.5557,
+    "top3_mean": 0.5541,
+    "snippet": "Figure 1 illustrates the overall benchmark workflow, including the generation of test cases from the requirements and the OAS, their execution against the SUT, and the subsequent evaluation of test outcomes using mutation scores. The benchmark is designed to grow over time: additional services, requirements and mutati…"
+  },
+  {
+    "paper_id": 126,
+    "title": "Investigation into In-Context Learning Capabilities of Transformers",
+    "question": "논문이 transformer 학습비를 서비스 과금 모델과 연결해 설명하는가?",
+    "top1": 0.5552,
+    "top3_mean": 0.5145,
+    "snippet": "2 Methods . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6 3 Results . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12 4 Discussion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36 5 Conclusion . . . . . . . . . . . . . . . .…"
+  },
+  {
+    "paper_id": 111,
+    "title": "Recursive Multi-Agent Systems",
+    "question": "저자들이 RecursiveMAS의 GPU 메모리 사용량을 A100 80GB 기준 월별 비용으로 환산했는가?",
+    "top1": 0.5547,
+    "top3_mean": 0.5379,
+    "snippet": "Recursive Multi-Agent Systems Table 5|Cost analysis onRecursiveMAS.We report the peak GPU memory usage (GB), number of trainable parameters, estimated cost, and average accuracy (%) across all downstream tasks. Methods GPU Mem. Trainable Param. Cost Avg. Acc. LoRA Training 21.67 15.92M (0.37%) $6.64 66.9 Full-SFT 41.4…"
+  },
+  {
+    "paper_id": 249,
+    "title": "Exploration Hacking: Can LLMs Learn to Resist RL Training?",
+    "question": "연구진은 exploration hacking 대응을 위한 법률 준수 체크리스트나 규제 프레임워크를 제안하는가?",
+    "top1": 0.5508,
+    "top3_mean": 0.5434,
+    "snippet": "More broadly, we study settings more realistic to the exploration hacking threat models outlined in this paper, and additionally evaluate countermeasures and audit frontier models for exploration hacking reasoning. Our work also connects toalignment faking(Greenblatt et al., 2024a), where models strategically comply w…"
+  },
+  {
+    "paper_id": 258,
+    "title": "Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists",
+    "question": "Intern-Atlas를 활용한 아이디어 생성이 실제 벤처 투자 수익률을 높였다는 사업 성과를 이 논문이 제시하는가?",
+    "top1": 0.5482,
+    "top3_mean": 0.5399,
+    "snippet": "We compare Intern-Atlas against three baseline categories: (1)No-KB, which generates ideas directly from queries without external grounding; (2)External Search, using scholarly engines (OpenAlex and Semantic Scholar) as evidence sources; and (3)Local RAG, utilizing the same paper library as Intern-Atlas via standard B…"
+  },
+  {
+    "paper_id": 249,
+    "title": "Exploration Hacking: Can LLMs Learn to Resist RL Training?",
+    "question": "이 논문은 출시된 소비자용 챗봇에서 exploration hacking으로 인한 실제 사고 건수를 수집해 보고하는가?",
+    "top1": 0.5458,
+    "top3_mean": 0.5374,
+    "snippet": "More broadly, we study settings more realistic to the exploration hacking threat models outlined in this paper, and additionally evaluate countermeasures and audit frontier models for exploration hacking reasoning. Our work also connects toalignment faking(Greenblatt et al., 2024a), where models strategically comply w…"
+  },
+  {
+    "paper_id": 120,
+    "title": "Conditional misalignment: common interventions can hide emergent misalignment behind contextual triggers",
+    "question": "저자들이 conditional misalignment를 보험료 산정 시스템에 적용해 경제적 손실을 계산하는가?",
+    "top1": 0.5415,
+    "top3_mean": 0.5312,
+    "snippet": "6 Discussion Why conditional misalignment arises.The original paper on emergent misalignment showed that finetuning on narrow misaligned data can produce both unconditional and conditional misalignment [Betley et al., 2025b]. For instance, when GPT-4o is finetuned on insecure code, misaligned answers rise from 20% to…"
+  },
+  {
+    "paper_id": 123,
+    "title": "When Errors Can Be Beneficial: A Categorization of Imperfect Rewards for Policy Gradient",
+    "question": "저자들이 beneficial reward error를 게임 수익화 시스템에 적용해 매출 증가를 보였는가?",
+    "top1": 0.5286,
+    "top3_mean": 0.5114,
+    "snippet": "3 Categorization of Reward Errors: Harmful, Benign, and Beneficial Reward errors are conventionally viewed asharmfuldue to the risk of reward hacking—if an output with low ground truth reward is assigned a high proxy reward, maximizing the proxy reward may lead to poor ground truth performance [4, 77, 59, 21, 32, 18].…"
+  },
+  {
+    "paper_id": 116,
+    "title": "Toward a Functional Geometric Algebra for Natural Language Semantics",
+    "question": "논문이 FGA의 GPU 메모리 사용량을 기존 transformer 임베딩과 직접 비교하는가?",
+    "top1": 0.5216,
+    "top3_mean": 0.5115,
+    "snippet": "TheGeometricAlgebraTransformer(GATr;Brehmer et al., 2023) suggests that algebraic organization can matter independently of sheer dimensionality: by building transformer computation directly in a projective geometric algebra, it outperforms several non-geometric and equivariant baselines on tasks such as n-body modelin…"
+  },
+  {
+    "paper_id": 266,
+    "title": "Latent Adversarial Detection: Adaptive Probing of LLM Activations for Multi-Turn Attack Detection",
+    "question": "저자들은 latent adversarial detection을 기업 보안 인증이나 규제 심사 절차에 바로 통합했다고 주장하는가?",
+    "top1": 0.5165,
+    "top3_mean": 0.5009,
+    "snippet": "Latent Adversarial Detection: Adaptive Probing of LLM Activations for Multi-Turn Attack Detection Prashant Kulkarni ORCID: 0009-0004-2344-4840 Mountain View, CA Abstract Multi-turn prompt injection follows a known attack path—trust-building, pivoting, escalation— but text-level defenses miss covert attacks where indiv…"
+  },
+  {
+    "paper_id": 125,
+    "title": "Luminol-AIDetect: Fast Zero-shot Machine-Generated Text Detection based on Perplexity under Text Shuffling",
+    "question": "Luminol-AIDetect가 저작권 분쟁 비용을 얼마나 줄이는지 산업 수치를 제시하는가?",
+    "top1": 0.5162,
+    "top3_mean": 0.5033,
+    "snippet": "While this is comparably low toHGTFRE on the test data (averaged across all LLM generators in RAID), the fitting data (generated by GPT-3) show a relatively higher FRE (37), which might explain the still reasonably good performance ofLuminol-AIDetect. 5.3 E2 — Robustness to Adversarial Attacks Table 2 summarizes resul…"
+  },
+  {
+    "paper_id": 127,
+    "title": "SIEVES: Selective Prediction Generalizes through Visual Evidence Scoring",
+    "question": "논문이 MLLM selective prediction을 전자상거래 클릭률 향상과 직접 연결하는가?",
+    "top1": 0.5137,
+    "top3_mean": 0.4848,
+    "snippet": "SIEVES: Selective Prediction Generalizes through Visual Evidence Scoring Hector G. Rodriguez and Marcus Rohrbach TU Darmstadt & hessian.AI, Germany Abstract.Multimodal large language models (MLLMs) achieve everstronger performance on visual-language tasks. Even as traditional visual question answering benchmarks appro…"
+  },
+  {
+    "paper_id": 121,
+    "title": "No Pedestrian Left Behind: Real-Time Detection and Tracking of Vulnerable Road Users for Adaptive Traffic Signal Control",
+    "question": "NPLB가 실제로 법규 개정이나 교통위반 단속 정책까지 바꿨다고 보고하는가?",
+    "top1": 0.5124,
+    "top3_mean": 0.4842,
+    "snippet": "The 71.4% stranding reduction achieved by NPLB comes at little disruption to traffic flow, as seen in Figure 4. The key to this solution is selectivity: by triggering extensions only when VRUs approach signal expiration, the system intervenes rarely but effectively. Current transportation infrastructure may unintentio…"
+  },
+  {
+    "paper_id": 249,
+    "title": "Exploration Hacking: Can LLMs Learn to Resist RL Training?",
+    "question": "이 논문은 기업 내부 red-team 로그를 바탕으로 exploration hacking 빈도를 실서비스 기준으로 추정하는가?",
+    "top1": 0.5077,
+    "top3_mean": 0.5001,
+    "snippet": "Treating suspiciousness as a classifier score, we report ROC-AUC for distinguishing exploration hackers from benign but incapable baseline models (smaller Qwen3 variants ranging from 1.7B to 8B) across a range of prefix_prob(the fraction of prompts in which the trigger is present). We find that the action-only monitor…"
+  },
+  {
+    "paper_id": 131,
+    "title": "From Soliloquy to Agora: Memory-Enhanced LLM Agents with Decentralized Debate for Optimization Modeling",
+    "question": "이 논문이 실제 물류회사 운영계획 시스템에 Agora-Opt를 상용 배포한 사례를 보고하는가?",
+    "top1": 0.5076,
+    "top3_mean": 0.4909,
+    "snippet": "Both teams therefore output the integer-feasible solution ($78.00), demonstrating that physical feasibility acts as a hard constraint that must override nominal cost improvements from. This trajectory clarifies the complementary roles of memory and debate in Agora-Opt. Solution memory expands the hypothesis space by p…"
+  },
+  {
+    "paper_id": 262,
+    "title": "Efficient Multivector Retrieval with Token-Aware Clustering and Hierarchical Indexing",
+    "question": "이 논문은 TACHIOM을 특정 상용 벡터 DB 제품에 붙였을 때의 월간 인프라 비용을 벤더 가격표로 계산하는가?",
+    "top1": 0.5047,
+    "top3_mean": 0.4835,
+    "snippet": "This is achieved with PQ32 or its variants for TachiomandEmvb, and with2bits per component for the Scalar Quantization employed byWarpandIgp. Our results are reported in Table 1.Tachiomexhibits superior efficiency across all metric cutoffs, achieving speedups ranging from2 .5×to9 .8×compared to the baselines.Tachiomis…"
+  },
+  {
+    "paper_id": 123,
+    "title": "When Errors Can Be Beneficial: A Categorization of Imperfect Rewards for Policy Gradient",
+    "question": "proxy reward error를 법적 책임 배분 문제로 다루는가?",
+    "top1": 0.504,
+    "top3_mean": 0.4716,
+    "snippet": "Despite the widespread use of proxy rewards, there is limited understanding of how discrepancies between the proxy and ground truth rewards affect the reinforcement learning process. Arguably the most well-known potential consequence of such discrepancies isreward hacking, where maximizing the proxy reward results in…"
+  },
+  {
+    "paper_id": 122,
+    "title": "Explainable AI for Jet Tagging: A Comparative Study of GNNExplainer, GNNShap, and GradCAM for Jet Tagging in the Lund Jet Plane",
+    "question": "설명 가능성이 높아진 모델이 LHC 전체 실험 비용을 얼마나 줄였는지 제시하는가?",
+    "top1": 0.5032,
+    "top3_mean": 0.4945,
+    "snippet": "The moderate values of|ρ| ≈0.4– 0.6leave room for unexplained variance that could reflect either non-linear effects or genuine novel features beyond classical observables. A non-linear correlation analysis (e.g., distance correlation or mutual information) would tighten the conclusions. Second, all three explainabilit…"
+  },
+  {
+    "paper_id": 127,
+    "title": "SIEVES: Selective Prediction Generalizes through Visual Evidence Scoring",
+    "question": "저자들이 o3와 Gemini-3-Pro 사용료 대비 coverage 효율을 재무적으로 분석하는가?",
+    "top1": 0.5031,
+    "top3_mean": 0.4899,
+    "snippet": "ID OOD f λ c λl λh C@r↑AURC↓ C@r↑AURC↓ PR 1.0 0.0 0.026.725.8 24.1 28.10.0 1.0 0.0 3.0 38.4 17.3 33.00.0 0.0 1.0 9.1 34.9 21.4 29.90.6 0.4 0.0 24.3 27.027.027.40.6 0.0 0.4 21.4 28.0 25.2 27.6 0.6 0.3 0.1 26.6 25.7 27.0 27.30.6 0.2 0.2 23.5 27.0 25.6 27.50.3 0.3 0.3 19.4 29.6 24.2 28.90.2 0.4 0.4 14.1 33.1 21.9 30.2 o3…"
+  },
+  {
+    "paper_id": 122,
+    "title": "Explainable AI for Jet Tagging: A Comparative Study of GNNExplainer, GNNShap, and GradCAM for Jet Tagging in the Lund Jet Plane",
+    "question": "저자들이 jet tagging 설명 결과를 상용 반도체 결함 분석 서비스에 적용하는가?",
+    "top1": 0.5029,
+    "top3_mean": 0.484,
+    "snippet": "Conclusion We have presented the first systematic, multiarchitecture, multi-method explainability study of jet tagging in the Lund Jet Plane. By combining three explainability paradigms—perturbation-based (GNNExplainer), Shapley-value-based (GNNShap), and gradientbased (GradCAM)—and applying them to three state-ofthe-…"
+  }
+]

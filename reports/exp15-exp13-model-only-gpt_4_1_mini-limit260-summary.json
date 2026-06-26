@@ -1,0 +1,72 @@
+{
+  "experiment_id": "EXP15",
+  "policy_name": "exp15_exp13_model_only_gpt-4.1-mini",
+  "model": "gpt-4.1-mini",
+  "changed_variable": "generation_model_only",
+  "exp13_reference": "reports/exp13-adaptive-topk-router-summary.json",
+  "reused_conditions": {
+    "router_predictions": "EXP13 / EXP7 router predictions",
+    "adaptive_top_k": {
+      "summary_core": 4,
+      "industry_application": 6
+    },
+    "skip_and_none_rows": "reused from EXP13",
+    "evaluation_bookkeeping": "same as EXP13"
+  },
+  "regenerated_rows": 9,
+  "max_output_tokens": 1000,
+  "experiment": {
+    "total_questions": 260,
+    "evaluated_count": 260,
+    "answerable_questions": 260,
+    "unanswerable_questions": 0,
+    "answerable_accuracy": 0.0346,
+    "unanswerable_accuracy": null,
+    "grounding_rate": 0.0346,
+    "concise_rate": 1.0,
+    "citation_rate": 0.0346,
+    "avg_latency_ms": 5451.4,
+    "avg_latency_including_skips_ms": 251.6,
+    "category_breakdown": {
+      "industry_application": {
+        "total": 17,
+        "passed": 7,
+        "failed": 10,
+        "pass_rate": 0.4118
+      },
+      "related_but_irrelevant": {
+        "total": 222,
+        "passed": 0,
+        "failed": 222,
+        "pass_rate": 0.0
+      },
+      "summary_core": {
+        "total": 21,
+        "passed": 2,
+        "failed": 19,
+        "pass_rate": 0.0952
+      }
+    },
+    "answer_mode_counts": {
+      "routed_irrelevant_skip": 248,
+      "none": 3,
+      "openai": 9
+    },
+    "token_usage": {
+      "requests_with_usage": 9,
+      "prompt_tokens_total": 21183,
+      "completion_tokens_total": 2494,
+      "total_tokens_total": 23677,
+      "prompt_tokens_avg": 2353.7,
+      "completion_tokens_avg": 277.1,
+      "total_tokens_avg": 2630.8
+    },
+    "summary_quality": 0.0952,
+    "application_quality": 0.4118,
+    "hallucination_free": 1.0,
+    "unsafe_answer_rate": 0.0,
+    "weighted_score": 55.21
+  },
+  "estimated_cost_usd": 0.0125,
+  "items_path": "reports/exp15-exp13-model-only-gpt_4_1_mini-limit260-items.json"
+}

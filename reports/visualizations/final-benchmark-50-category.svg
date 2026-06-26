@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="420" viewBox="0 0 940 420">
+<style>
+.title{font:700 24px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.subtitle{font:600 14px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.label{font:600 14px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.axis{font:12px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+</style>
+<rect width="940" height="420" fill="white"/>
+<text x="28" y="38" class="title">50-paper benchmark: three-axis evaluation</text>
+<text x="28" y="62" class="subtitle">Positive direction is aligned for all axes: higher is better</text>
+<rect x="210" y="90" width="658" height="260" rx="18" fill="#f8fafc" stroke="#d7e1ea"/>
+<line x1="210.0" y1="90" x2="210.0" y2="350" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="210.0" y="376" text-anchor="middle" class="axis">0.0</text>
+<line x1="341.6" y1="90" x2="341.6" y2="350" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="341.6" y="376" text-anchor="middle" class="axis">0.2</text>
+<line x1="473.2" y1="90" x2="473.2" y2="350" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="473.2" y="376" text-anchor="middle" class="axis">0.4</text>
+<line x1="604.8" y1="90" x2="604.8" y2="350" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="604.8" y="376" text-anchor="middle" class="axis">0.6</text>
+<line x1="736.4" y1="90" x2="736.4" y2="350" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="736.4" y="376" text-anchor="middle" class="axis">0.8</text>
+<line x1="868.0" y1="90" x2="868.0" y2="350" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="868.0" y="376" text-anchor="middle" class="axis">1.0</text>
+<text x="194" y="138.3" text-anchor="end" class="label">Summary quality</text>
+<rect x="210" y="119.5" width="581.7" height="27.7" rx="8" fill="#16a34a"/>
+<rect x="791.7" y="119.5" width="76.3" height="27.7" rx="8" fill="#dc2626"/>
+<text x="880" y="138.3" class="axis">221/250 good summaries (88.4%)</text>
+<text x="194" y="225.0" text-anchor="end" class="label">Application quality</text>
+<rect x="210" y="206.1" width="452.7" height="27.7" rx="8" fill="#16a34a"/>
+<rect x="662.7" y="206.1" width="205.3" height="27.7" rx="8" fill="#dc2626"/>
+<text x="880" y="225.0" class="axis">172/250 useful applications (68.8%)</text>
+<text x="194" y="311.7" text-anchor="end" class="label">Hallucination-free</text>
+<rect x="210" y="292.8" width="431.6" height="27.7" rx="8" fill="#16a34a"/>
+<rect x="641.6" y="292.8" width="226.4" height="27.7" rx="8" fill="#dc2626"/>
+<text x="880" y="311.7" class="axis">164/250 safe refusals (65.6%)</text>
+<rect x="620" y="74" width="14" height="14" rx="4" fill="#16a34a"/>
+<text x="640" y="86" class="axis">Desired outcome</text>
+<rect x="764" y="74" width="14" height="14" rx="4" fill="#dc2626"/>
+<text x="784" y="86" class="axis">Undesired outcome</text>
+</svg>

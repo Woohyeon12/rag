@@ -1,0 +1,59 @@
+{
+  "note": "EXP14/EXP15 reuse EXP13 router predictions, adaptive top-k, skip/none rows, and evaluation bookkeeping; only generated openai rows were regenerated with the target model.",
+  "rows": [
+    {
+      "exp": "EXP13",
+      "model": "gpt-5.2",
+      "weighted_score": 86.72,
+      "summary": 0.804,
+      "application": 0.828,
+      "hall_free": 0.944,
+      "latency_nonzero_ms": 12701.4,
+      "latency_all_ms": 8501.5,
+      "prompt_tokens": 940372,
+      "completion_tokens": 90595,
+      "total_tokens": 1030967,
+      "estimated_cost_usd": 2.914,
+      "score_delta_vs_exp13": 0.0,
+      "latency_all_delta_pct_vs_exp13": 0.0,
+      "token_delta_pct_vs_exp13": 0.0,
+      "cost_delta_pct_vs_exp13": 0.0
+    },
+    {
+      "exp": "EXP14",
+      "model": "gpt-5-mini",
+      "weighted_score": 71.32,
+      "summary": 0.732,
+      "application": 0.344,
+      "hall_free": 0.976,
+      "latency_nonzero_ms": 10885.7,
+      "latency_all_ms": 7286.2,
+      "prompt_tokens": 817167,
+      "completion_tokens": 394203,
+      "total_tokens": 1211370,
+      "estimated_cost_usd": 0.9927,
+      "score_delta_vs_exp13": -15.4,
+      "latency_all_delta_pct_vs_exp13": -14.3,
+      "token_delta_pct_vs_exp13": 17.5,
+      "cost_delta_pct_vs_exp13": -65.9
+    },
+    {
+      "exp": "EXP15",
+      "model": "gpt-4.1-mini",
+      "weighted_score": 85.44,
+      "summary": 0.832,
+      "application": 0.784,
+      "hall_free": 0.924,
+      "latency_nonzero_ms": 5503.5,
+      "latency_all_ms": 3683.7,
+      "prompt_tokens": 817617,
+      "completion_tokens": 108480,
+      "total_tokens": 926097,
+      "estimated_cost_usd": 0.5006,
+      "score_delta_vs_exp13": -1.28,
+      "latency_all_delta_pct_vs_exp13": -56.7,
+      "token_delta_pct_vs_exp13": -10.2,
+      "cost_delta_pct_vs_exp13": -82.8
+    }
+  ]
+}

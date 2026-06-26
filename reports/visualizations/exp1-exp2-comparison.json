@@ -1,0 +1,34 @@
+{
+  "exp1": {
+    "label": "EXP1",
+    "answerable_accuracy": 0.6387,
+    "summary_quality": 0.884,
+    "application_quality": 0.688,
+    "hallucination_free": 0.656,
+    "unsafe_answer_rate": 0.344,
+    "avg_latency_ms": 5270.5
+  },
+  "exp2": {
+    "label": "EXP2",
+    "answerable_accuracy": 0.4787,
+    "summary_quality": 0.832,
+    "application_quality": 0.456,
+    "hallucination_free": 0.852,
+    "unsafe_answer_rate": 0.148,
+    "avg_latency_ms": 2346.7
+  },
+  "exp3": {
+    "label": "EXP3",
+    "answerable_accuracy": 0.632,
+    "summary_quality": 0.876,
+    "application_quality": 0.692,
+    "hallucination_free": 0.672,
+    "unsafe_answer_rate": 0.328,
+    "avg_latency_ms": 2923.0
+  },
+  "visual_outputs": [
+    "C:\\Users\\서우현\\Documents\\Codex\\2026-04-29-ai\\reports\\visualizations\\exp1-exp2-exp3-three-axis.svg",
+    "C:\\Users\\서우현\\Documents\\Codex\\2026-04-29-ai\\reports\\visualizations\\exp1-exp2-exp3-tradeoff.svg",
+    "C:\\Users\\서우현\\Documents\\Codex\\2026-04-29-ai\\reports\\visualizations\\exp1-exp2-comparison.html"
+  ]
+}

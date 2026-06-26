@@ -1,0 +1,116 @@
+{
+  "database_path": "C:\\Users\\서우현\\AppData\\Local\\PaperRadar\\papers.db",
+  "backend_key": "openai:text-embedding-3-small:1536",
+  "paper_count": 50,
+  "question_count": 750,
+  "skipped_questions": 0,
+  "overall": {
+    "top1_similarity": {
+      "min": 0.0893,
+      "mean": 0.4021,
+      "p50": 0.3958,
+      "p95": 0.6131,
+      "p99": 0.6711,
+      "max": 0.7284
+    },
+    "top3_mean_similarity": {
+      "min": 0.0722,
+      "mean": 0.388,
+      "p50": 0.3812,
+      "p95": 0.5958,
+      "p99": 0.6597,
+      "max": 0.7078
+    },
+    "all_chunk_mean_similarity": {
+      "min": 0.008,
+      "mean": 0.2765,
+      "p50": 0.2728,
+      "p95": 0.4294,
+      "p99": 0.4854,
+      "max": 0.522
+    }
+  },
+  "by_category": {
+    "industry_application": {
+      "question_count": 250,
+      "top1_similarity": {
+        "min": 0.1851,
+        "mean": 0.3938,
+        "p50": 0.395,
+        "p95": 0.5622,
+        "p99": 0.5888,
+        "max": 0.6449
+      },
+      "top3_mean_similarity": {
+        "min": 0.1694,
+        "mean": 0.3813,
+        "p50": 0.3815,
+        "p95": 0.5449,
+        "p99": 0.578,
+        "max": 0.6231
+      },
+      "all_chunk_mean_similarity": {
+        "min": 0.1054,
+        "mean": 0.282,
+        "p50": 0.2839,
+        "p95": 0.3962,
+        "p99": 0.4534,
+        "max": 0.4964
+      }
+    },
+    "related_but_irrelevant": {
+      "question_count": 250,
+      "top1_similarity": {
+        "min": 0.0893,
+        "mean": 0.3234,
+        "p50": 0.3034,
+        "p95": 0.4906,
+        "p99": 0.5711,
+        "max": 0.6082
+      },
+      "top3_mean_similarity": {
+        "min": 0.0722,
+        "mean": 0.3116,
+        "p50": 0.2918,
+        "p95": 0.4782,
+        "p99": 0.5501,
+        "max": 0.5984
+      },
+      "all_chunk_mean_similarity": {
+        "min": 0.008,
+        "mean": 0.2189,
+        "p50": 0.2149,
+        "p95": 0.3292,
+        "p99": 0.3929,
+        "max": 0.4127
+      }
+    },
+    "summary_core": {
+      "question_count": 250,
+      "top1_similarity": {
+        "min": 0.2124,
+        "mean": 0.489,
+        "p50": 0.5,
+        "p95": 0.6597,
+        "p99": 0.7131,
+        "max": 0.7284
+      },
+      "top3_mean_similarity": {
+        "min": 0.2075,
+        "mean": 0.4711,
+        "p50": 0.4789,
+        "p95": 0.644,
+        "p99": 0.6852,
+        "max": 0.7078
+      },
+      "all_chunk_mean_similarity": {
+        "min": 0.1339,
+        "mean": 0.3286,
+        "p50": 0.3241,
+        "p95": 0.4663,
+        "p99": 0.4975,
+        "max": 0.522
+      }
+    }
+  }
+}

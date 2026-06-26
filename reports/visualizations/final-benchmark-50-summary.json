@@ -1,0 +1,23 @@
+{
+  "benchmark_papers": 50,
+  "indexed_benchmark_papers": 50,
+  "benchmark_questions": 750,
+  "summary_quality": 0.884,
+  "application_quality": 0.688,
+  "hallucination_free_rate": 0.656,
+  "unsafe_answer_rate": 0.344,
+  "answerable_accuracy_legacy": 0.6387,
+  "grounding_rate_legacy": 0.6387,
+  "citation_rate_legacy": 0.8547,
+  "benchmark_avg_latency_ms": 5270.5,
+  "probe_avg_latency_ms": 3317.5,
+  "probe_p95_latency_ms": 11962.6,
+  "probe_failure_rate": 0.0,
+  "concurrency_slowdown_ratio": 3.23,
+  "judge_available": false,
+  "token_usage_available": false,
+  "visual_outputs": [
+    "C:\\Users\\서우현\\Documents\\Codex\\2026-04-29-ai\\reports\\visualizations\\final-benchmark-50-category.svg",
+    "C:\\Users\\서우현\\Documents\\Codex\\2026-04-29-ai\\reports\\visualizations\\final-benchmark-50-summary.html"
+  ]
+}

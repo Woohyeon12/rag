@@ -1,0 +1,41 @@
+{
+  "started_at": "2026-05-28T04:16:28+00:00",
+  "finished_at": "2026-05-28T04:16:45+00:00",
+  "db_path": "C:\\Users\\서우현\\AppData\\Local\\PaperRadar\\papers.db",
+  "target_count": 4,
+  "indexed": 4,
+  "failed": 0,
+  "dry_run": false,
+  "concurrency": 2,
+  "only_new": false,
+  "items": [
+    {
+      "paper_id": 718,
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 135
+    },
+    {
+      "paper_id": 721,
+      "title": "Benchmarking Retrieval-Augmented Generation for Medicine",
+      "status": "indexed",
+      "page_count": 19,
+      "chunk_count": 86
+    },
+    {
+      "paper_id": 749,
+      "title": "DyLoRA: Parameter-Efficient Tuning of Pre-trained Models using Dynamic Search-Free Low-Rank Adaptation",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 58
+    },
+    {
+      "paper_id": 777,
+      "title": "Retrieval-Augmented Generation for AI-Generated Content: A Survey",
+      "status": "indexed",
+      "page_count": 22,
+      "chunk_count": 171
+    }
+  ]
+}

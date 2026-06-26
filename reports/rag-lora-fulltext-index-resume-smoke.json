@@ -1,0 +1,48 @@
+{
+  "started_at": "2026-05-28T03:34:51+00:00",
+  "finished_at": "2026-05-28T03:35:05+00:00",
+  "db_path": "C:\\Users\\서우현\\AppData\\Local\\PaperRadar\\papers.db",
+  "target_count": 5,
+  "indexed": 5,
+  "failed": 0,
+  "dry_run": false,
+  "concurrency": 2,
+  "only_new": false,
+  "items": [
+    {
+      "paper_id": 782,
+      "title": "Searching for Best Practices in Retrieval-Augmented Generation",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 109
+    },
+    {
+      "paper_id": 778,
+      "title": "Retrieval-augmented generation for generative artificial intelligence in health care",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 34
+    },
+    {
+      "paper_id": 784,
+      "title": "Benchmarking Large Language Models in Retrieval-Augmented Generation",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 64
+    },
+    {
+      "paper_id": 783,
+      "title": "LightRAG: Simple and Fast Retrieval-Augmented Generation",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 76
+    },
+    {
+      "paper_id": 785,
+      "title": "GRAG: Graph Retrieval-Augmented Generation",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 62
+    }
+  ]
+}

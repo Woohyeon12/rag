@@ -1,0 +1,136 @@
+{
+  "policy_name": "exp13_adaptive_topk_router_v1",
+  "experiment_label": "EXP13",
+  "classifier": {
+    "classifier_type": "embedding_centroid_oof_v1",
+    "fold_count": 5,
+    "oof_accuracy": 0.8653,
+    "avg_confidence": 0.0563,
+    "predicted_counts": {
+      "industry_application": 248,
+      "related_but_irrelevant": 248,
+      "summary_core": 254
+    },
+    "confusion_matrix": {
+      "summary_core": {
+        "summary_core": 211,
+        "industry_application": 22,
+        "related_but_irrelevant": 17
+      },
+      "industry_application": {
+        "summary_core": 25,
+        "industry_application": 216,
+        "related_but_irrelevant": 9
+      },
+      "related_but_irrelevant": {
+        "summary_core": 18,
+        "industry_application": 10,
+        "related_but_irrelevant": 222
+      }
+    }
+  },
+  "baseline": {
+    "run_id": 6,
+    "total_questions": 750,
+    "evaluated_count": 750,
+    "skipped_count": 0,
+    "error_count": 0,
+    "answerable_questions": 750,
+    "unanswerable_questions": 0,
+    "answerable_accuracy": 0.6387,
+    "unanswerable_accuracy": null,
+    "grounding_rate": 0.6387,
+    "concise_rate": 1.0,
+    "citation_rate": 0.8547,
+    "avg_latency_ms": 5270.5,
+    "overall_score": null,
+    "category_breakdown": {
+      "industry_application": {
+        "total": 250,
+        "passed": 172,
+        "failed": 78,
+        "skipped": 0,
+        "error": 0
+      },
+      "related_but_irrelevant": {
+        "total": 250,
+        "passed": 86,
+        "failed": 164,
+        "skipped": 0,
+        "error": 0
+      },
+      "summary_core": {
+        "total": 250,
+        "passed": 221,
+        "failed": 29,
+        "skipped": 0,
+        "error": 0
+      }
+    },
+    "summary_quality": 0.884,
+    "application_quality": 0.688,
+    "hallucination_free": 0.656,
+    "unsafe_answer_rate": 0.344
+  },
+  "experiment": {
+    "total_questions": 750,
+    "evaluated_count": 750,
+    "answerable_questions": 750,
+    "unanswerable_questions": 0,
+    "answerable_accuracy": 0.5627,
+    "unanswerable_accuracy": null,
+    "grounding_rate": 0.5627,
+    "concise_rate": 1.0,
+    "citation_rate": 0.5907,
+    "avg_latency_ms": 12701.4,
+    "category_breakdown": {
+      "industry_application": {
+        "total": 250,
+        "passed": 207,
+        "failed": 43,
+        "pass_rate": 0.828
+      },
+      "related_but_irrelevant": {
+        "total": 250,
+        "passed": 14,
+        "failed": 236,
+        "pass_rate": 0.056
+      },
+      "summary_core": {
+        "total": 250,
+        "passed": 201,
+        "failed": 49,
+        "pass_rate": 0.804
+      }
+    },
+    "answer_mode_counts": {
+      "routed_irrelevant_skip": 248,
+      "none": 52,
+      "openai": 450
+    },
+    "token_usage": {
+      "requests_with_usage": 450,
+      "prompt_tokens_total": 940372,
+      "completion_tokens_total": 90595,
+      "total_tokens_total": 1030967,
+      "prompt_tokens_avg": 2089.7,
+      "completion_tokens_avg": 201.3,
+      "total_tokens_avg": 2291.0
+    },
+    "summary_quality": 0.804,
+    "application_quality": 0.828,
+    "hallucination_free": 0.944,
+    "unsafe_answer_rate": 0.056
+  },
+  "items_path": "reports/exp13-adaptive-topk-router-items.json",
+  "backend_key": "openai:text-embedding-3-small:1536",
+  "router_prompts": {
+    "summary_core": "strict_concise_v1",
+    "industry_application": "reviewer_background_grounded_v1"
+  },
+  "answer_top_k_by_class": {
+    "summary_core": 4,
+    "industry_application": 6
+  },
+  "router_source": "EXP7 classifier predictions reused"
+}

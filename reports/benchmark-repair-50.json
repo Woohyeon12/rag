@@ -1,0 +1,48 @@
+{
+  "tracked": {
+    "tracked": 50,
+    "indexed": 50,
+    "with_pdf": 50
+  },
+  "recovered_existing_papers": 24,
+  "unrecoverable_original_paper_ids": [
+    98,
+    153,
+    161,
+    164
+  ],
+  "replacement_papers": [
+    {
+      "paper_id": 249,
+      "title": "Exploration Hacking: Can LLMs Learn to Resist RL Training?",
+      "source_basis": "codex-handwritten-replacement",
+      "generation_version": "codex-handwritten-replacement-v1",
+      "chunk_count": 304,
+      "page_count": 81
+    },
+    {
+      "paper_id": 258,
+      "title": "Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists",
+      "source_basis": "codex-handwritten-replacement",
+      "generation_version": "codex-handwritten-replacement-v1",
+      "chunk_count": 109,
+      "page_count": 25
+    },
+    {
+      "paper_id": 262,
+      "title": "Efficient Multivector Retrieval with Token-Aware Clustering and Hierarchical Indexing",
+      "source_basis": "codex-handwritten-replacement",
+      "generation_version": "codex-handwritten-replacement-v1",
+      "chunk_count": 45,
+      "page_count": 6
+    },
+    {
+      "paper_id": 266,
+      "title": "Latent Adversarial Detection: Adaptive Probing of LLM Activations for Multi-Turn Attack Detection",
+      "source_basis": "codex-handwritten-replacement",
+      "generation_version": "codex-handwritten-replacement-v1",
+      "chunk_count": 104,
+      "page_count": 24
+    }
+  ]
+}

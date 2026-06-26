@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<style>
+.title{font:700 24px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.subtitle{font:600 15px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.label{font:600 13px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.small{font:12px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.value{font:700 28px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.axis{font:11px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+</style>
+<text x="28" y="38" class="title">Hybrid retrieval and refusal experiments</text>
+<text x="28" y="62" class="subtitle">Retrieval variants and refusal-threshold variants compared side by side</text>
+<rect x="24" y="90" width="932" height="406" rx="18" fill="white" stroke="#d7e1ea"/>
+<line x1="274.0" y1="110" x2="274.0" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="274.0" y="492" text-anchor="middle" class="axis">0</text>
+<line x1="398.4" y1="110" x2="398.4" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="398.4" y="492" text-anchor="middle" class="axis">20</text>
+<line x1="522.8" y1="110" x2="522.8" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="522.8" y="492" text-anchor="middle" class="axis">40</text>
+<line x1="647.2" y1="110" x2="647.2" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="647.2" y="492" text-anchor="middle" class="axis">60</text>
+<line x1="771.6" y1="110" x2="771.6" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="771.6" y="492" text-anchor="middle" class="axis">80</text>
+<line x1="896.0" y1="110" x2="896.0" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="896.0" y="492" text-anchor="middle" class="axis">100</text>
+<text x="42" y="159.2" class="label">hybrid_strong</text>
+<rect x="274.0" y="134.3" width="414.7" height="16.8" rx="8" fill="#2563eb"/>
+<text x="696.7" y="145.7" class="axis">66.7</text>
+<rect x="274.0" y="155.2" width="622.0" height="16.8" rx="8" fill="#dc2626"/>
+<text x="904.0" y="166.6" class="axis">100.0</text>
+<text x="42" y="217.5" class="label">hybrid_balanced</text>
+<rect x="274.0" y="192.7" width="414.7" height="16.8" rx="8" fill="#2563eb"/>
+<text x="696.7" y="204.1" class="axis">66.7</text>
+<rect x="274.0" y="213.5" width="622.0" height="16.8" rx="8" fill="#dc2626"/>
+<text x="904.0" y="224.9" class="axis">100.0</text>
+<text x="42" y="275.8" class="label">dense_baseline</text>
+<rect x="274.0" y="251.0" width="362.8" height="16.8" rx="8" fill="#2563eb"/>
+<text x="644.8" y="262.4" class="axis">58.3</text>
+<rect x="274.0" y="271.8" width="622.0" height="16.8" rx="8" fill="#dc2626"/>
+<text x="904.0" y="283.3" class="axis">100.0</text>
+<text x="42" y="334.2" class="label">no_threshold</text>
+<rect x="274.0" y="309.3" width="414.7" height="16.8" rx="8" fill="#2563eb"/>
+<text x="696.7" y="320.8" class="axis">66.7</text>
+<rect x="274.0" y="330.2" width="466.5" height="16.8" rx="8" fill="#dc2626"/>
+<text x="748.5" y="341.6" class="axis">75.0</text>
+<text x="42" y="392.5" class="label">high_threshold</text>
+<rect x="274.0" y="367.7" width="362.8" height="16.8" rx="8" fill="#2563eb"/>
+<text x="644.8" y="379.1" class="axis">58.3</text>
+<rect x="274.0" y="388.5" width="622.0" height="16.8" rx="8" fill="#dc2626"/>
+<text x="904.0" y="399.9" class="axis">100.0</text>
+<text x="42" y="450.8" class="label">medium_threshold</text>
+<rect x="274.0" y="426.0" width="311.0" height="16.8" rx="8" fill="#2563eb"/>
+<text x="593.0" y="437.4" class="axis">50.0</text>
+<rect x="274.0" y="446.8" width="622.0" height="16.8" rx="8" fill="#dc2626"/>
+<text x="904.0" y="458.3" class="axis">100.0</text>
+<rect x="730" y="64" width="14" height="14" rx="4" fill="#2563eb"/>
+<text x="750" y="76" class="small">Positive accuracy x100</text>
+<rect x="848" y="64" width="14" height="14" rx="4" fill="#dc2626"/>
+<text x="868" y="76" class="small">Negative abstain x100</text>
+</svg>

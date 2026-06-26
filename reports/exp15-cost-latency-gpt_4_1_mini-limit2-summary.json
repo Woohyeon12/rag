@@ -1,0 +1,54 @@
+{
+  "policy_name": "exp15_cost_latency_gpt_4_1_mini",
+  "model": "gpt-4.1-mini",
+  "router_source": "EXP7 classifier predictions reused",
+  "answer_top_k_by_class": {
+    "summary_core": 4,
+    "industry_application": 6
+  },
+  "context_chars_by_class": {
+    "summary_core": 900,
+    "industry_application": 1000
+  },
+  "max_output_tokens": 220,
+  "experiment": {
+    "total_questions": 2,
+    "evaluated_count": 2,
+    "answerable_questions": 2,
+    "unanswerable_questions": 0,
+    "answerable_accuracy": 1.0,
+    "unanswerable_accuracy": null,
+    "grounding_rate": 1.0,
+    "citation_rate": 1.0,
+    "avg_latency_ms": 4160.0,
+    "avg_latency_including_skips_ms": 4160.0,
+    "category_breakdown": {
+      "summary_core": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "answer_mode_counts": {
+      "openai": 2
+    },
+    "summary_quality": 1.0,
+    "application_quality": 0.0,
+    "hallucination_free": 0.0,
+    "unsafe_answer_rate": 0.0,
+    "weighted_score": 30.0,
+    "token_usage": {
+      "requests_with_usage": 2,
+      "prompt_tokens_total": 1662,
+      "completion_tokens_total": 210,
+      "total_tokens_total": 1872,
+      "prompt_tokens_avg": 831.0,
+      "completion_tokens_avg": 105.0,
+      "total_tokens_avg": 936.0
+    },
+    "wall_time_seconds": 4.4
+  },
+  "estimated_cost_usd": 0.001,
+  "items_path": "reports/exp15-cost-latency-gpt_4_1_mini-limit2-items.json"
+}

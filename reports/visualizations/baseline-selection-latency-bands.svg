@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="480" viewBox="0 0 980 480">
+<style>
+.title{font:700 24px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.subtitle{font:600 14px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.axis{font:12px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.label{font:700 13px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+</style>
+<rect width="980" height="480" fill="white"/>
+<text x="26" y="36" class="title">Top-k latency spread with p95 / p99 and max outliers</text>
+<text x="26" y="60" class="subtitle">Bands show p50 to p95, dark marker shows p99, red marker shows max latency</text>
+<rect x="150" y="90" width="760" height="320" rx="18" fill="#f8fafc" stroke="#d7e1ea"/>
+<line x1="150.0" y1="90" x2="150.0" y2="410" stroke="#dfe7ef" stroke-dasharray="4 4"/>
+<text x="150.0" y="436" text-anchor="middle" class="axis">0</text>
+<line x1="302.0" y1="90" x2="302.0" y2="410" stroke="#dfe7ef" stroke-dasharray="4 4"/>
+<text x="302.0" y="436" text-anchor="middle" class="axis">14,621</text>
+<line x1="454.0" y1="90" x2="454.0" y2="410" stroke="#dfe7ef" stroke-dasharray="4 4"/>
+<text x="454.0" y="436" text-anchor="middle" class="axis">29,242</text>
+<line x1="606.0" y1="90" x2="606.0" y2="410" stroke="#dfe7ef" stroke-dasharray="4 4"/>
+<text x="606.0" y="436" text-anchor="middle" class="axis">43,862</text>
+<line x1="758.0" y1="90" x2="758.0" y2="410" stroke="#dfe7ef" stroke-dasharray="4 4"/>
+<text x="758.0" y="436" text-anchor="middle" class="axis">58,483</text>
+<line x1="910.0" y1="90" x2="910.0" y2="410" stroke="#dfe7ef" stroke-dasharray="4 4"/>
+<text x="910.0" y="436" text-anchor="middle" class="axis">73,104</text>
+<text x="134" y="147.3" text-anchor="end" class="label">k=8</text>
+<line x1="263.7" y1="143.3" x2="336.9" y2="143.3" stroke="#2563eb" stroke-width="14" stroke-linecap="round" opacity="0.7"/>
+<circle cx="263.7" cy="143.3" r="6" fill="#2563eb"/>
+<circle cx="336.9" cy="143.3" r="6" fill="#2563eb" stroke="white" stroke-width="2"/>
+<circle cx="399.5" cy="143.3" r="7" fill="#7c3aed"/>
+<circle cx="423.4" cy="143.3" r="7" fill="#dc2626"/>
+<text x="433.4" y="147.3" class="axis">max 26,298.0ms</text>
+<text x="134" y="254.0" text-anchor="end" class="label">k=12</text>
+<line x1="265.4" y1="250.0" x2="305.6" y2="250.0" stroke="#0f766e" stroke-width="14" stroke-linecap="round" opacity="0.7"/>
+<circle cx="265.4" cy="250.0" r="6" fill="#0f766e"/>
+<circle cx="305.6" cy="250.0" r="6" fill="#0f766e" stroke="white" stroke-width="2"/>
+<circle cx="334.6" cy="250.0" r="7" fill="#7c3aed"/>
+<circle cx="366.6" cy="250.0" r="7" fill="#dc2626"/>
+<text x="376.6" y="254.0" class="axis">max 20,835.0ms</text>
+<text x="134" y="360.7" text-anchor="end" class="label">k=16</text>
+<line x1="261.3" y1="356.7" x2="323.8" y2="356.7" stroke="#f59e0b" stroke-width="14" stroke-linecap="round" opacity="0.7"/>
+<circle cx="261.3" cy="356.7" r="6" fill="#f59e0b"/>
+<circle cx="323.8" cy="356.7" r="6" fill="#f59e0b" stroke="white" stroke-width="2"/>
+<circle cx="435.3" cy="356.7" r="7" fill="#7c3aed"/>
+<circle cx="910.0" cy="356.7" r="7" fill="#dc2626"/>
+<text x="900.0" y="346.7" text-anchor="end" class="axis">max 73,104.0ms</text>
+<rect x="150" y="72" width="14" height="14" rx="4" fill="#0f766e"/>
+<text x="170" y="84" class="axis">p50-p95 band</text>
+<rect x="300" y="72" width="14" height="14" rx="4" fill="#7c3aed"/>
+<text x="320" y="84" class="axis">p99</text>
+<rect x="450" y="72" width="14" height="14" rx="4" fill="#dc2626"/>
+<text x="470" y="84" class="axis">max outlier</text>
+<text x="530.0" y="462" text-anchor="middle" class="label">Latency (ms)</text>
+</svg>

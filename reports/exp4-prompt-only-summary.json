@@ -1,0 +1,97 @@
+{
+  "policy_name": "exp4_prompt_only_supported_inference_v1",
+  "prompt_preset": "supported_inference_v1",
+  "baseline": {
+    "run_id": 6,
+    "total_questions": 750,
+    "evaluated_count": 750,
+    "skipped_count": 0,
+    "error_count": 0,
+    "answerable_questions": 750,
+    "unanswerable_questions": 0,
+    "answerable_accuracy": 0.6387,
+    "unanswerable_accuracy": null,
+    "grounding_rate": 0.6387,
+    "concise_rate": 1.0,
+    "citation_rate": 0.8547,
+    "avg_latency_ms": 5270.5,
+    "overall_score": null,
+    "category_breakdown": {
+      "industry_application": {
+        "total": 250,
+        "passed": 172,
+        "failed": 78,
+        "skipped": 0,
+        "error": 0
+      },
+      "related_but_irrelevant": {
+        "total": 250,
+        "passed": 86,
+        "failed": 164,
+        "skipped": 0,
+        "error": 0
+      },
+      "summary_core": {
+        "total": 250,
+        "passed": 221,
+        "failed": 29,
+        "skipped": 0,
+        "error": 0
+      }
+    },
+    "summary_quality": 0.884,
+    "application_quality": 0.688,
+    "hallucination_free": 0.656,
+    "unsafe_answer_rate": 0.344
+  },
+  "experiment": {
+    "total_questions": 750,
+    "evaluated_count": 750,
+    "answerable_questions": 750,
+    "unanswerable_questions": 0,
+    "answerable_accuracy": 0.8253,
+    "unanswerable_accuracy": null,
+    "grounding_rate": 0.8253,
+    "concise_rate": 1.0,
+    "citation_rate": 0.8427,
+    "avg_latency_ms": 11429.4,
+    "category_breakdown": {
+      "industry_application": {
+        "total": 250,
+        "passed": 218,
+        "failed": 32,
+        "pass_rate": 0.872
+      },
+      "related_but_irrelevant": {
+        "total": 250,
+        "passed": 179,
+        "failed": 71,
+        "pass_rate": 0.716
+      },
+      "summary_core": {
+        "total": 250,
+        "passed": 222,
+        "failed": 28,
+        "pass_rate": 0.888
+      }
+    },
+    "answer_mode_counts": {
+      "none": 98,
+      "openai": 652
+    },
+    "token_usage": {
+      "requests_with_usage": 652,
+      "prompt_tokens_total": 2066127,
+      "completion_tokens_total": 126571,
+      "total_tokens_total": 2192698,
+      "prompt_tokens_avg": 3168.9,
+      "completion_tokens_avg": 194.1,
+      "total_tokens_avg": 3363.0
+    },
+    "summary_quality": 0.888,
+    "application_quality": 0.872,
+    "hallucination_free": 0.284,
+    "unsafe_answer_rate": 0.716
+  },
+  "items_path": "reports/exp4-prompt-only-items.json"
+}

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<style>
+.title{font:700 24px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.subtitle{font:600 15px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.label{font:600 13px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.small{font:12px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.value{font:700 28px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.axis{font:11px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+</style>
+<text x="28" y="38" class="title">Latency bottleneck scenarios</text>
+<text x="28" y="62" class="subtitle">Top 10 scenarios by average latency and p95 latency</text>
+<rect x="24" y="90" width="932" height="406" rx="18" fill="white" stroke="#d7e1ea"/>
+<line x1="274.0" y1="110" x2="274.0" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="274.0" y="492" text-anchor="middle" class="axis">0</text>
+<line x1="398.4" y1="110" x2="398.4" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="398.4" y="492" text-anchor="middle" class="axis">2604</text>
+<line x1="522.8" y1="110" x2="522.8" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="522.8" y="492" text-anchor="middle" class="axis">5209</text>
+<line x1="647.2" y1="110" x2="647.2" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="647.2" y="492" text-anchor="middle" class="axis">7813</text>
+<line x1="771.6" y1="110" x2="771.6" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="771.6" y="492" text-anchor="middle" class="axis">10418</text>
+<line x1="896.0" y1="110" x2="896.0" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="896.0" y="492" text-anchor="middle" class="axis">13022</text>
+<text x="42" y="147.5" class="label">RAG fact burst 3</text>
+<rect x="274.0" y="131.0" width="622.0" height="8.5" rx="8" fill="#1d4ed8"/>
+<text x="904.0" y="138.2" class="axis">13022.0</text>
+<rect x="274.0" y="143.5" width="622.0" height="8.5" rx="8" fill="#e11d48"/>
+<text x="904.0" y="150.8" class="axis">13022.0</text>
+<text x="42" y="182.5" class="label">RAG fact burst 1</text>
+<rect x="274.0" y="166.0" width="599.5" height="8.5" rx="8" fill="#1d4ed8"/>
+<text x="881.5" y="173.2" class="axis">12550.2</text>
+<rect x="274.0" y="178.5" width="599.5" height="8.5" rx="8" fill="#e11d48"/>
+<text x="881.5" y="185.8" class="axis">12550.2</text>
+<text x="42" y="217.5" class="label">RAG fact burst 2</text>
+<rect x="274.0" y="201.0" width="570.3" height="8.5" rx="8" fill="#1d4ed8"/>
+<text x="852.3" y="208.2" class="axis">11939.2</text>
+<rect x="274.0" y="213.5" width="570.3" height="8.5" rx="8" fill="#e11d48"/>
+<text x="852.3" y="220.8" class="axis">11939.2</text>
+<text x="42" y="252.5" class="label">Scope refusal burst 1</text>
+<rect x="274.0" y="236.0" width="433.0" height="8.5" rx="8" fill="#1d4ed8"/>
+<text x="715.0" y="243.2" class="axis">9064.7</text>
+<rect x="274.0" y="248.5" width="433.0" height="8.5" rx="8" fill="#e11d48"/>
+<text x="715.0" y="255.8" class="axis">9064.7</text>
+<text x="42" y="287.5" class="label">Scope refusal burst 2</text>
+<rect x="274.0" y="271.0" width="432.9" height="8.5" rx="8" fill="#1d4ed8"/>
+<text x="714.9" y="278.2" class="axis">9064.1</text>
+<rect x="274.0" y="283.5" width="432.9" height="8.5" rx="8" fill="#e11d48"/>
+<text x="714.9" y="290.8" class="axis">9064.1</text>
+<text x="42" y="322.5" class="label">Semantic search burst</text>
+<rect x="274.0" y="306.0" width="432.9" height="8.5" rx="8" fill="#1d4ed8"/>
+<text x="714.9" y="313.2" class="axis">9063.6</text>
+<rect x="274.0" y="318.5" width="432.9" height="8.5" rx="8" fill="#e11d48"/>
+<text x="714.9" y="325.8" class="axis">9063.6</text>
+<text x="42" y="357.5" class="label">Scope refusal burst 3</text>
+<rect x="274.0" y="341.0" width="299.2" height="8.5" rx="8" fill="#1d4ed8"/>
+<text x="581.2" y="348.2" class="axis">6263.1</text>
+<rect x="274.0" y="353.5" width="299.2" height="8.5" rx="8" fill="#e11d48"/>
+<text x="581.2" y="360.8" class="axis">6263.1</text>
+<text x="42" y="392.5" class="label">RAG summary query</text>
+<rect x="274.0" y="376.0" width="297.4" height="8.5" rx="8" fill="#1d4ed8"/>
+<text x="579.4" y="383.2" class="axis">6227.0</text>
+<rect x="274.0" y="388.5" width="313.5" height="8.5" rx="8" fill="#e11d48"/>
+<text x="595.5" y="395.8" class="axis">6563.6</text>
+<text x="42" y="427.5" class="label">RAG fact query</text>
+<rect x="274.0" y="411.0" width="259.4" height="8.5" rx="8" fill="#1d4ed8"/>
+<text x="541.4" y="418.2" class="axis">5431.5</text>
+<rect x="274.0" y="423.5" width="291.8" height="8.5" rx="8" fill="#e11d48"/>
+<text x="573.8" y="430.8" class="axis">6108.7</text>
+<text x="42" y="462.5" class="label">Semantic search</text>
+<rect x="274.0" y="446.0" width="99.3" height="8.5" rx="8" fill="#1d4ed8"/>
+<text x="381.3" y="453.2" class="axis">2078.6</text>
+<rect x="274.0" y="458.5" width="179.4" height="8.5" rx="8" fill="#e11d48"/>
+<text x="461.4" y="465.8" class="axis">3755.4</text>
+<rect x="730" y="64" width="14" height="14" rx="4" fill="#1d4ed8"/>
+<text x="750" y="76" class="small">Average latency</text>
+<rect x="848" y="64" width="14" height="14" rx="4" fill="#e11d48"/>
+<text x="868" y="76" class="small">p95 latency</text>
+</svg>

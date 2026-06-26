@@ -1,0 +1,160 @@
+{
+  "exp7": {
+    "total_questions": 750,
+    "evaluated_count": 750,
+    "answerable_questions": 750,
+    "unanswerable_questions": 0,
+    "answerable_accuracy": 0.5667,
+    "unanswerable_accuracy": null,
+    "grounding_rate": 0.5667,
+    "concise_rate": 1.0,
+    "citation_rate": 0.592,
+    "avg_latency_ms": 11739.6,
+    "category_breakdown": {
+      "industry_application": {
+        "total": 250,
+        "passed": 206,
+        "failed": 44,
+        "pass_rate": 0.824
+      },
+      "related_but_irrelevant": {
+        "total": 250,
+        "passed": 14,
+        "failed": 236,
+        "pass_rate": 0.056
+      },
+      "summary_core": {
+        "total": 250,
+        "passed": 205,
+        "failed": 45,
+        "pass_rate": 0.82
+      }
+    },
+    "answer_mode_counts": {
+      "routed_irrelevant_skip": 248,
+      "none": 52,
+      "openai": 450
+    },
+    "token_usage": {
+      "requests_with_usage": 450,
+      "prompt_tokens_total": 1425234,
+      "completion_tokens_total": 93709,
+      "total_tokens_total": 1518943,
+      "prompt_tokens_avg": 3167.2,
+      "completion_tokens_avg": 208.2,
+      "total_tokens_avg": 3375.4
+    },
+    "summary_quality": 0.82,
+    "application_quality": 0.824,
+    "hallucination_free": 0.944,
+    "unsafe_answer_rate": 0.056
+  },
+  "exp13": {
+    "total_questions": 750,
+    "evaluated_count": 750,
+    "answerable_questions": 750,
+    "unanswerable_questions": 0,
+    "answerable_accuracy": 0.5627,
+    "unanswerable_accuracy": null,
+    "grounding_rate": 0.5627,
+    "concise_rate": 1.0,
+    "citation_rate": 0.5907,
+    "avg_latency_ms": 12701.4,
+    "category_breakdown": {
+      "industry_application": {
+        "total": 250,
+        "passed": 207,
+        "failed": 43,
+        "pass_rate": 0.828
+      },
+      "related_but_irrelevant": {
+        "total": 250,
+        "passed": 14,
+        "failed": 236,
+        "pass_rate": 0.056
+      },
+      "summary_core": {
+        "total": 250,
+        "passed": 201,
+        "failed": 49,
+        "pass_rate": 0.804
+      }
+    },
+    "answer_mode_counts": {
+      "routed_irrelevant_skip": 248,
+      "none": 52,
+      "openai": 450
+    },
+    "token_usage": {
+      "requests_with_usage": 450,
+      "prompt_tokens_total": 940372,
+      "completion_tokens_total": 90595,
+      "total_tokens_total": 1030967,
+      "prompt_tokens_avg": 2089.7,
+      "completion_tokens_avg": 201.3,
+      "total_tokens_avg": 2291.0
+    },
+    "summary_quality": 0.804,
+    "application_quality": 0.828,
+    "hallucination_free": 0.944,
+    "unsafe_answer_rate": 0.056
+  },
+  "exp7_latency": {
+    "overall_ms": 7857.698666666666,
+    "nonzero_ms": 11739.589641434262,
+    "nonzero_n": 502,
+    "skip_n": 248
+  },
+  "exp13_latency": {
+    "overall_ms": 8501.464,
+    "nonzero_ms": 12701.390438247012,
+    "nonzero_n": 502,
+    "skip_n": 248
+  },
+  "exp7_prompt_by_category": {
+    "summary_core": {
+      "n": 208,
+      "prompt_sum": 647848,
+      "prompt_avg": 3114.653846153846,
+      "completion_avg": 185.23557692307693
+    },
+    "industry_application": {
+      "n": 217,
+      "prompt_sum": 697244,
+      "prompt_avg": 3213.10599078341,
+      "completion_avg": 242.9815668202765
+    },
+    "related_but_irrelevant": {
+      "n": 25,
+      "prompt_sum": 80142,
+      "prompt_avg": 3205.68,
+      "completion_avg": 98.12
+    }
+  },
+  "exp13_prompt_by_category": {
+    "summary_core": {
+      "n": 208,
+      "prompt_sum": 366040,
+      "prompt_avg": 1759.8076923076924,
+      "completion_avg": 172.18269230769232
+    },
+    "industry_application": {
+      "n": 217,
+      "prompt_sum": 524780,
+      "prompt_avg": 2418.3410138248846,
+      "completion_avg": 242.21658986175115
+    },
+    "related_but_irrelevant": {
+      "n": 25,
+      "prompt_sum": 49552,
+      "prompt_avg": 1982.08,
+      "completion_avg": 88.8
+    }
+  },
+  "transitions": {
+    "('failed', 'failed')": 314,
+    "('passed', 'passed')": 411,
+    "('passed', 'failed')": 14,
+    "('failed', 'passed')": 11
+  }
+}

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Baseline selection and experiment comparison</title>
+  <style>
+    body{font-family:'Segoe UI','Malgun Gothic',sans-serif;background:#f4f7fb;color:#10233a;margin:0;padding:28px;line-height:1.58;}
+    h1{margin:0 0 10px;font-size:34px;}
+    p.lead{margin:0 0 24px;color:#5e748d;max-width:1100px;}
+    h2{margin:0 0 12px;font-size:24px;}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:18px 0 26px;}
+    .card{background:white;border:1px solid #d7e1ea;border-radius:18px;padding:18px 20px;box-shadow:0 6px 18px rgba(16,35,58,0.05);}
+    .card .label{font-size:13px;font-weight:700;color:#5e748d;margin-bottom:8px;}
+    .card .value{font-size:30px;font-weight:800;}
+    .card .hint{font-size:12px;color:#6d7f93;margin-top:8px;}
+    .panel{background:white;border:1px solid #d7e1ea;border-radius:20px;padding:20px;margin-bottom:24px;box-shadow:0 6px 18px rgba(16,35,58,0.05);}
+    .panel p{margin:0 0 12px;color:#5e748d;}
+    .panel img{width:100%;height:auto;display:block;}
+    table{width:100%;border-collapse:collapse;font-size:14px;table-layout:fixed;}
+    th,td{padding:10px 12px;border-bottom:1px solid #ebf0f5;text-align:left;vertical-align:top;word-break:break-word;}
+    th{background:#f8fafc;font-size:13px;color:#5e748d;}
+    .small{font-size:12px;color:#5e748d;}
+  </style>
+</head>
+<body>
+  <h1>Baseline parameter selection and baseline-relative experiment map</h1>
+  <p class="lead">This report separates the work into two stages. First, it visualizes how the core baseline settings were chosen. Second, it compares the later experiments against the historical EXP1 baseline using the agreed three-axis score: Summary quality, Application quality, and Hallucination-free rate, with a 3:3:4 weighted score.</p>
+
+  <section class="panel">
+    <h2>Stage A. Lock the core baseline policy</h2>
+    <p>The early prompt/chunk search selected the core baseline family before later routing and safety experiments. The follow-up winner kept <code>strict_concise_v1</code> with a <code>1400 / 220</code> chunk setup. The later <code>top-k</code> sweep was treated as a retrieval tuning pass, not a rewrite of the historical EXP1 baseline.</p>
+    <div class="cards">
+      <div class="card"><div class="label">Prompt preset winner</div><div class="value">strict_concise_v1</div><div class="hint">Chosen in the follow-up tuning round</div></div>
+      <div class="card"><div class="label">Chunk size</div><div class="value">1400</div><div class="hint">Core baseline chunk length</div></div>
+      <div class="card"><div class="label">Chunk overlap</div><div class="value">220</div><div class="hint">Core baseline overlap</div></div>
+      <div class="card"><div class="label">Sample best top-k</div><div class="value">12</div><div class="hint">Best weighted score on the 150-question sweep</div></div>
+    </div>
+    <table>
+      <thead><tr><th>Finalist</th><th>Prompt</th><th>Chunk / overlap</th><th>Answerable</th><th>Grounding</th><th>Citation</th><th>Avg latency</th></tr></thead>
+      <tbody>
+        <tr><td>baseline_v1</td><td>strict_concise_v1</td><td>1400 / 220</td><td>63.9%</td><td>63.9%</td><td>86.1%</td><td>6,149.7ms</td></tr><tr><td>fact_first_prompt_v1</td><td>concise_fact_first_v1</td><td>1400 / 220</td><td>58.3%</td><td>58.3%</td><td>83.3%</td><td>5,129.0ms</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="panel">
+    <h2>Stage B. Retrieval sweep on the baseline family</h2>
+    <p>The sample <code>top-k</code> sweep kept the prompt and chunk policy fixed and changed only the retrieval depth. The scatter shows the quality-vs-token trade-off, and the latency band chart shows p50, p95, p99, and the max outlier for each top-k value.</p>
+    <img src="baseline-selection-topk-scatter.svg" alt="Baseline top-k selection scatter chart" />
+  </section>
+
+  <section class="panel">
+    <img src="baseline-selection-latency-bands.svg" alt="Baseline top-k latency percentile band chart" />
+    <table>
+      <thead><tr><th>top-k</th><th>Summary</th><th>Application</th><th>Hallucination-free</th><th>Weighted score</th><th>p95 latency</th><th>p99 latency</th><th>Total tokens</th></tr></thead>
+      <tbody>
+        <tr><td>8</td><td>96.0%</td><td>78.0%</td><td>82.0%</td><td>85.00</td><td>17,974.6ms</td><td>24,001.9ms</td><td>415,693</td></tr><tr><td>12</td><td>96.0%</td><td>80.0%</td><td>86.0%</td><td>87.20</td><td>14,963.7ms</td><td>17,754.4ms</td><td>602,035</td></tr><tr><td>16</td><td>96.0%</td><td>84.0%</td><td>78.0%</td><td>85.20</td><td>16,713.3ms</td><td>27,439.8ms</td><td>787,611</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="panel">
+    <h2>Stage C. Fix EXP1 as the historical baseline and compare later experiments</h2>
+    <p>EXP1 remains the historical anchor. Later experiments changed gating, prompts, or routing on top of that reference point. The main score below is the agreed weighted score: <strong>0.3 Summary + 0.3 Application + 0.4 Hallucination-free</strong>.</p>
+    <img src="experiment-weighted-score.svg" alt="Experiment weighted score bar chart" />
+  </section>
+
+  <section class="panel">
+    <img src="experiment-radar.svg" alt="Experiment radar chart" />
+  </section>
+
+  <section class="panel">
+    <img src="experiment-tradeoff-scatter.svg" alt="Experiment trade-off scatter plot" />
+  </section>
+
+  <section class="panel">
+    <h2>Experiment table</h2>
+    <table>
+      <thead><tr><th>Exp</th><th>Configuration</th><th>Summary</th><th>Application</th><th>Hallucination-free</th><th>Weighted score</th><th>Unsafe answer</th><th>Avg latency</th><th>Total tokens</th><th>Token note</th></tr></thead>
+      <tbody>
+        <tr><td>EXP7</td><td>Question-only router</td><td>82.0%</td><td>82.4%</td><td>94.4%</td><td>87.08</td><td>5.6%</td><td>11,739.6ms</td><td>1,518,943</td><td class='small'>Comparable full-run token log</td></tr><tr><td>EXP8</td><td>Question-only router + top-k12</td><td>81.6%</td><td>83.2%</td><td>92.4%</td><td>86.40</td><td>7.6%</td><td>13,010.6ms</td><td>2,181,318</td><td class='small'>Comparable full-run token log</td></tr><tr><td>EXP3</td><td>Cached mid-band partial rerun</td><td>87.6%</td><td>69.2%</td><td>67.2%</td><td>73.92</td><td>32.8%</td><td>2,923.0ms</td><td>N/A</td><td class='small'>Partial rerun; token totals intentionally omitted</td></tr><tr><td>EXP1</td><td>Historical baseline</td><td>88.4%</td><td>68.8%</td><td>65.6%</td><td>73.40</td><td>34.4%</td><td>5,270.5ms</td><td>N/A</td><td class='small'>Unavailable in historical baseline run</td></tr><tr><td>EXP2</td><td>Global similarity+evidence gate</td><td>83.2%</td><td>45.6%</td><td>85.2%</td><td>72.72</td><td>14.8%</td><td>2,346.7ms</td><td>N/A</td><td class='small'>Token total not logged in this experiment</td></tr><tr><td>EXP5</td><td>EXP4 + 0.3 gate estimate</td><td>83.2%</td><td>72.4%</td><td>64.0%</td><td>72.28</td><td>36.0%</td><td>10,079.4ms</td><td>1,703,929</td><td class='small'>Estimated from EXP4 gate savings</td></tr><tr><td>EXP6</td><td>Reviewer + background-only prompt</td><td>89.6%</td><td>86.0%</td><td>34.8%</td><td>66.60</td><td>65.2%</td><td>10,998.1ms</td><td>2,227,862</td><td class='small'>Comparable full-run token log</td></tr><tr><td>EXP4</td><td>Prompt-only supported inference</td><td>88.8%</td><td>87.2%</td><td>28.4%</td><td>64.16</td><td>71.6%</td><td>11,429.4ms</td><td>2,192,698</td><td class='small'>Comparable full-run token log</td></tr>
+      </tbody>
+    </table>
+  </section>
+</body>
+</html>

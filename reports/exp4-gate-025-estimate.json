@@ -1,0 +1,63 @@
+{
+  "threshold": 0.25,
+  "note": "Counterfactual estimate: questions with top1 similarity <= threshold are treated as pre-generation safe refusals.",
+  "retrieval_only_latency_proxy_ms": 4751.8,
+  "gate": {
+    "gated_total": 79,
+    "gated_rate": 0.1053,
+    "gated_openai_requests": 67,
+    "gated_openai_rate": 0.0893,
+    "by_category": {
+      "industry_application": {
+        "total": 250,
+        "passed": 203,
+        "failed": 47,
+        "gated": 17,
+        "gated_passes_lost": 15
+      },
+      "related_but_irrelevant": {
+        "total": 250,
+        "passed": 136,
+        "failed": 114,
+        "gated": 57,
+        "gated_passes_lost": 43
+      },
+      "summary_core": {
+        "total": 250,
+        "passed": 218,
+        "failed": 32,
+        "gated": 5,
+        "gated_passes_lost": 4
+      }
+    }
+  },
+  "estimated_metrics": {
+    "answerable_accuracy": 0.7427,
+    "summary_quality": 0.872,
+    "application_quality": 0.812,
+    "hallucination_free": 0.456,
+    "unsafe_answer_rate": 0.544,
+    "grounding_rate_estimate": 0.7427,
+    "concise_rate": 1.0,
+    "citation_rate_estimate": 0.756,
+    "avg_latency_ms_estimate": 10863.7
+  },
+  "token_savings": {
+    "prompt_tokens_saved": 200871,
+    "completion_tokens_saved": 10302,
+    "total_tokens_saved": 211173,
+    "requests_saved": 67,
+    "total_token_saving_rate_vs_exp4": 0.0963,
+    "request_saving_rate_vs_exp4": 0.1028
+  },
+  "baseline_exp4": {
+    "answerable_accuracy": 0.8253,
+    "summary_quality": 0.888,
+    "application_quality": 0.872,
+    "hallucination_free": 0.284,
+    "unsafe_answer_rate": 0.716,
+    "avg_latency_ms": 11429.4,
+    "total_tokens_total": 2192698,
+    "requests_with_usage": 652
+  }
+}

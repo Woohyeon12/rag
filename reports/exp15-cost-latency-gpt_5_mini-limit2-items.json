@@ -1,0 +1,66 @@
+[
+  {
+    "benchmark_question_id": 3076,
+    "paper_id": 18,
+    "category": "summary_core",
+    "predicted_category": "summary_core",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문에서 BMW 사례를 통해 풀고자 한 멀티파일 DSL 코드 생성 문제는 정확히 무엇인가?",
+    "answer_text": "",
+    "citation_count": 0,
+    "used_chunks": 4,
+    "latency_ms": 4787,
+    "metrics": {
+      "abstained": true,
+      "grounded_pass": false,
+      "answer_mode": "openai",
+      "hit_count": 4,
+      "routed_top_k": 4,
+      "top1_score": 0.47278812527656555,
+      "classifier_confidence": 0.0147,
+      "classifier_scores": {
+        "summary_core": 0.46399479589390186,
+        "industry_application": 0.44933507917885607,
+        "related_but_irrelevant": 0.448434292497184
+      },
+      "token_usage": {
+        "prompt_tokens": 809,
+        "completion_tokens": 192,
+        "total_tokens": 1001
+      }
+    }
+  },
+  {
+    "benchmark_question_id": 3077,
+    "paper_id": 18,
+    "category": "summary_core",
+    "predicted_category": "summary_core",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "DSL 폴더 구조를 path-preserving JSON으로 바꾼 설계가 왜 핵심이었는가?",
+    "answer_text": "",
+    "citation_count": 0,
+    "used_chunks": 4,
+    "latency_ms": 4717,
+    "metrics": {
+      "abstained": true,
+      "grounded_pass": false,
+      "answer_mode": "openai",
+      "hit_count": 4,
+      "routed_top_k": 4,
+      "top1_score": 0.39686769247055054,
+      "classifier_confidence": 0.0251,
+      "classifier_scores": {
+        "summary_core": 0.4265093161101025,
+        "industry_application": 0.4014342651963291,
+        "related_but_irrelevant": 0.3069558646472266
+      },
+      "token_usage": {
+        "prompt_tokens": 851,
+        "completion_tokens": 192,
+        "total_tokens": 1043
+      }
+    }
+  }
+]

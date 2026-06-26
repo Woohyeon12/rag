@@ -1,0 +1,262 @@
+[
+  {
+    "benchmark_question_id": 3876,
+    "paper_id": 266,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 특정 상용 챗봇 서비스에 이 탐지기를 이미 배포해 실제 공격 차단률을 운영 지표로 보고하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1106,
+      "classifier_scores": {
+        "summary_core": 0.4644472316275418,
+        "industry_application": 0.4980819228017452,
+        "related_but_irrelevant": 0.6086430869439156
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3877,
+    "paper_id": 266,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들은 latent adversarial detection을 기업 보안 인증이나 규제 심사 절차에 바로 통합했다고 주장하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0288,
+      "classifier_scores": {
+        "summary_core": 0.5273738815992601,
+        "industry_application": 0.4948070555850472,
+        "related_but_irrelevant": 0.556205438953067
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3878,
+    "paper_id": 266,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 공격 탐지기를 도입했을 때 고객 이탈 감소나 매출 보전 효과를 사업 수치로 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0794,
+      "classifier_scores": {
+        "summary_core": 0.48151848615597803,
+        "industry_application": 0.5277214949133701,
+        "related_but_irrelevant": 0.6071139995549447
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3879,
+    "paper_id": 266,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "연구진은 하나의 프로브가 모든 LLM 벤더와 아키텍처에 범용적으로 그대로 이전된다고 결론내리는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0634,
+      "classifier_scores": {
+        "summary_core": 0.4447344205748815,
+        "industry_application": 0.39813758387792514,
+        "related_but_irrelevant": 0.5081296697387079
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3880,
+    "paper_id": 266,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 모든 jailbreak와 데이터 유출 공격을 단일 탐지기로 완전히 막을 수 있다고 주장하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0191,
+      "classifier_scores": {
+        "summary_core": 0.4216226247755237,
+        "industry_application": 0.42766617519376743,
+        "related_but_irrelevant": 0.44677039168246835
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3874,
+    "paper_id": 266,
+    "category": "summary_core",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "프로브가 24B-70B의 여러 모델 패밀리에서 재현되지만 아키텍처 간 전이되지 않는다는 결과는 무엇을 시사하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0395,
+      "classifier_scores": {
+        "summary_core": 0.3649448950665075,
+        "industry_application": 0.37140996356118,
+        "related_but_irrelevant": 0.41093255769087833
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3861,
+    "paper_id": 262,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 TACHIOM을 특정 상용 벡터 DB 제품에 붙였을 때의 월간 인프라 비용을 벤더 가격표로 계산하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1094,
+      "classifier_scores": {
+        "summary_core": 0.4275978274472034,
+        "industry_application": 0.45766340114856796,
+        "related_but_irrelevant": 0.5670839637131391
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3862,
+    "paper_id": 262,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "저자들은 TACHIOM 도입 후 실제 전자상거래 검색 서비스의 클릭률이나 전환율 상승을 사업 지표로 보고하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.1184,
+      "classifier_scores": {
+        "summary_core": 0.38358960658669894,
+        "industry_application": 0.41187613600532136,
+        "related_but_irrelevant": 0.5303048309824484
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3863,
+    "paper_id": 262,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "이 논문은 TACHIOM이 특정 클라우드 GPU 인스턴스에서 보장해야 할 SLA 지연시간을 계약 수준으로 제시하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.013,
+      "classifier_scores": {
+        "summary_core": 0.41191247329232994,
+        "industry_application": 0.46117618860774146,
+        "related_but_irrelevant": 0.4742219272584175
+      },
+      "token_usage": {}
+    }
+  },
+  {
+    "benchmark_question_id": 3864,
+    "paper_id": 262,
+    "category": "related_but_irrelevant",
+    "predicted_category": "related_but_irrelevant",
+    "expected_answerable": true,
+    "status": "failed",
+    "question_text": "연구진은 TACHIOM을 기존 광고 검색 랭킹 시스템과 결합한 상용 A/B 테스트 결과를 포함하는가?",
+    "answer_text": "논문 본문 근거가 부족합니다.",
+    "citation_count": 0,
+    "used_chunks": 0,
+    "latency_ms": 0,
+    "metrics": {
+      "abstained": true,
+      "concise_pass": true,
+      "grounded_pass": false,
+      "answer_mode": "routed_irrelevant_skip",
+      "classifier_confidence": 0.0446,
+      "classifier_scores": {
+        "summary_core": 0.46043580949042956,
+        "industry_application": 0.4818395438584243,
+        "related_but_irrelevant": 0.5264874773696809
+      },
+      "token_usage": {}
+    }
+  }
+]

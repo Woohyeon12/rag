@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="620" viewBox="0 0 980 620">
+<style>
+.title{font:700 24px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.subtitle{font:600 14px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.axis{font:12px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.label{font:700 13px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+</style>
+<rect width="980" height="620" fill="white"/>
+<text x="26" y="36" class="title">Baseline-relative experiment ranking</text>
+<text x="26" y="60" class="subtitle">Official weighted score = 0.3 Summary + 0.3 Application + 0.4 Hallucination-free</text>
+<rect x="170" y="90" width="740" height="470" rx="18" fill="#f8fafc" stroke="#d7e1ea"/>
+<line x1="170.0" y1="90" x2="170.0" y2="560" stroke="#dfe7ef" stroke-dasharray="4 4"/>
+<text x="170.0" y="584" text-anchor="middle" class="axis">0</text>
+<line x1="318.0" y1="90" x2="318.0" y2="560" stroke="#dfe7ef" stroke-dasharray="4 4"/>
+<text x="318.0" y="584" text-anchor="middle" class="axis">20</text>
+<line x1="466.0" y1="90" x2="466.0" y2="560" stroke="#dfe7ef" stroke-dasharray="4 4"/>
+<text x="466.0" y="584" text-anchor="middle" class="axis">40</text>
+<line x1="614.0" y1="90" x2="614.0" y2="560" stroke="#dfe7ef" stroke-dasharray="4 4"/>
+<text x="614.0" y="584" text-anchor="middle" class="axis">60</text>
+<line x1="762.0" y1="90" x2="762.0" y2="560" stroke="#dfe7ef" stroke-dasharray="4 4"/>
+<text x="762.0" y="584" text-anchor="middle" class="axis">80</text>
+<line x1="910.0" y1="90" x2="910.0" y2="560" stroke="#dfe7ef" stroke-dasharray="4 4"/>
+<text x="910.0" y="584" text-anchor="middle" class="axis">100</text>
+<text x="154" y="121.6" text-anchor="end" class="label">EXP7</text>
+<rect x="170" y="100.6" width="644.4" height="34.1" rx="10" fill="#16a34a" opacity="0.92"/>
+<text x="824.4" y="121.6" class="axis">87.08</text>
+<text x="154" y="180.4" text-anchor="end" class="label">EXP8</text>
+<rect x="170" y="159.3" width="639.4" height="34.1" rx="10" fill="#0ea5e9" opacity="0.92"/>
+<text x="819.4" y="180.4" class="axis">86.40</text>
+<text x="154" y="239.1" text-anchor="end" class="label">EXP3</text>
+<rect x="170" y="218.1" width="547.0" height="34.1" rx="10" fill="#0f766e" opacity="0.92"/>
+<text x="727.0" y="239.1" class="axis">73.92</text>
+<text x="154" y="297.9" text-anchor="end" class="label">EXP1</text>
+<rect x="170" y="276.8" width="543.2" height="34.1" rx="10" fill="#2563eb" opacity="0.92"/>
+<text x="723.2" y="297.9" class="axis">73.40</text>
+<text x="154" y="356.6" text-anchor="end" class="label">EXP2</text>
+<rect x="170" y="335.6" width="538.1" height="34.1" rx="10" fill="#dc2626" opacity="0.92"/>
+<text x="718.1" y="356.6" class="axis">72.72</text>
+<text x="154" y="415.4" text-anchor="end" class="label">EXP5</text>
+<rect x="170" y="394.3" width="534.9" height="34.1" rx="10" fill="#64748b" opacity="0.92"/>
+<text x="714.9" y="415.4" class="axis">72.28</text>
+<text x="154" y="474.1" text-anchor="end" class="label">EXP6</text>
+<rect x="170" y="453.1" width="492.8" height="34.1" rx="10" fill="#7c3aed" opacity="0.92"/>
+<text x="672.8" y="474.1" class="axis">66.60</text>
+<text x="154" y="532.9" text-anchor="end" class="label">EXP4</text>
+<rect x="170" y="511.8" width="474.8" height="34.1" rx="10" fill="#f59e0b" opacity="0.92"/>
+<text x="654.8" y="532.9" class="axis">64.16</text>
+</svg>

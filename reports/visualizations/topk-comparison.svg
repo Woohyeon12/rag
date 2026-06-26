@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<style>
+.title{font:700 24px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.subtitle{font:600 15px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.label{font:600 13px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.small{font:12px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.value{font:700 28px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.axis{font:11px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+</style>
+<text x="28" y="38" class="title">top-k comparison</text>
+<text x="28" y="62" class="subtitle">Accuracy/latency balance inside the same prompt/chunking family</text>
+<rect x="24" y="90" width="932" height="406" rx="18" fill="white" stroke="#d7e1ea"/>
+<line x1="274.0" y1="110" x2="274.0" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="274.0" y="492" text-anchor="middle" class="axis">0</text>
+<line x1="398.4" y1="110" x2="398.4" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="398.4" y="492" text-anchor="middle" class="axis">1196</text>
+<line x1="522.8" y1="110" x2="522.8" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="522.8" y="492" text-anchor="middle" class="axis">2392</text>
+<line x1="647.2" y1="110" x2="647.2" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="647.2" y="492" text-anchor="middle" class="axis">3587</text>
+<line x1="771.6" y1="110" x2="771.6" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="771.6" y="492" text-anchor="middle" class="axis">4783</text>
+<line x1="896.0" y1="110" x2="896.0" y2="478" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="896.0" y="492" text-anchor="middle" class="axis">5979</text>
+<text x="42" y="165.0" class="label">small_chunk_top4_v2</text>
+<rect x="274.0" y="136.0" width="5.2" height="21.0" rx="8" fill="#16a34a"/>
+<text x="287.2" y="149.5" class="axis">50.0</text>
+<rect x="274.0" y="161.0" width="410.9" height="21.0" rx="8" fill="#7c3aed"/>
+<text x="692.9" y="174.5" class="axis">3950.1</text>
+<text x="42" y="235.0" class="label">baseline_top4_v1</text>
+<rect x="274.0" y="206.0" width="6.1" height="21.0" rx="8" fill="#16a34a"/>
+<text x="288.1" y="219.5" class="axis">58.3</text>
+<rect x="274.0" y="231.0" width="554.1" height="21.0" rx="8" fill="#7c3aed"/>
+<text x="836.1" y="244.5" class="axis">5326.0</text>
+<text x="42" y="305.0" class="label">baseline_top6_v1</text>
+<rect x="274.0" y="276.0" width="6.1" height="21.0" rx="8" fill="#16a34a"/>
+<text x="288.1" y="289.5" class="axis">58.3</text>
+<rect x="274.0" y="301.0" width="622.0" height="21.0" rx="8" fill="#7c3aed"/>
+<text x="904.0" y="314.5" class="axis">5978.8</text>
+<text x="42" y="375.0" class="label">baseline_top8_v1</text>
+<rect x="274.0" y="346.0" width="7.5" height="21.0" rx="8" fill="#16a34a"/>
+<text x="289.5" y="359.5" class="axis">72.2</text>
+<rect x="274.0" y="371.0" width="567.8" height="21.0" rx="8" fill="#7c3aed"/>
+<text x="849.8" y="384.5" class="axis">5457.7</text>
+<text x="42" y="445.0" class="label">strict_top8_v2</text>
+<rect x="274.0" y="416.0" width="4.6" height="21.0" rx="8" fill="#16a34a"/>
+<text x="286.6" y="429.5" class="axis">44.4</text>
+<rect x="274.0" y="441.0" width="497.0" height="21.0" rx="8" fill="#7c3aed"/>
+<text x="779.0" y="454.5" class="axis">4777.4</text>
+<rect x="730" y="64" width="14" height="14" rx="4" fill="#16a34a"/>
+<text x="750" y="76" class="small">Accuracy x100</text>
+<rect x="848" y="64" width="14" height="14" rx="4" fill="#7c3aed"/>
+<text x="868" y="76" class="small">Average latency (ms)</text>
+</svg>

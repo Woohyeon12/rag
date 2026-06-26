@@ -1,0 +1,118 @@
+{
+  "started_at": "2026-05-28T03:13:49+00:00",
+  "finished_at": "2026-05-28T03:14:23+00:00",
+  "db_path": "C:\\Users\\서우현\\AppData\\Local\\PaperRadar\\papers.db",
+  "sources": [
+    "semantic_scholar"
+  ],
+  "limit_per_query": 5,
+  "summary": {
+    "harvested_raw_records": 60,
+    "deduped_candidate_records": 40,
+    "inserted": 40,
+    "updated": 0,
+    "embedded_new_papers": 40,
+    "embedding_skipped": 0
+  },
+  "harvest_stats": {
+    "per_source": {
+      "semantic_scholar": {
+        "rag": 35,
+        "lora": 25
+      }
+    },
+    "queries": {
+      "retrieval augmented generation": 5,
+      "retrieval-augmented generation": 5,
+      "graph rag": 5,
+      "agentic rag": 5,
+      "self-rag": 5,
+      "multimodal rag": 5,
+      "rag": 5,
+      "low-rank adaptation": 5,
+      "lora": 5,
+      "qlora": 5,
+      "adalora": 5,
+      "lora fine tuning": 5
+    },
+    "source_counter": {
+      "semantic_scholar": 60
+    },
+    "tag_counter": {
+      "rag": 37,
+      "lora": 26
+    },
+    "matched_query_counter": {
+      "retrieval augmented generation": 5,
+      "retrieval-augmented generation": 5,
+      "graph rag": 5,
+      "agentic rag": 5,
+      "self-rag": 5,
+      "multimodal rag": 5,
+      "rag": 5,
+      "low-rank adaptation": 5,
+      "lora": 5,
+      "qlora": 5,
+      "adalora": 5,
+      "lora fine tuning": 5
+    }
+  },
+  "post_counts": {
+    "papers_total": 717,
+    "paper_embeddings_total": 677,
+    "sync_runs_total": 46,
+    "collector_tagged_rag": 23,
+    "collector_tagged_lora": 19,
+    "collector_tagged_both": 2
+  },
+  "new_paper_ids": [
+    678,
+    679,
+    680,
+    681,
+    682,
+    683,
+    684,
+    685,
+    686,
+    687,
+    688,
+    689,
+    690,
+    691,
+    692,
+    693,
+    694,
+    695,
+    696,
+    697,
+    698,
+    699,
+    700,
+    701,
+    702,
+    703,
+    704,
+    705,
+    706,
+    707,
+    708,
+    709,
+    710,
+    711,
+    712,
+    713,
+    714,
+    715,
+    716,
+    717
+  ],
+  "updated_paper_ids": [],
+  "embedding_stats": {
+    "embedded": 40,
+    "skipped": 0,
+    "reason": null
+  },
+  "run_count_before": 46,
+  "run_count_after": 46
+}

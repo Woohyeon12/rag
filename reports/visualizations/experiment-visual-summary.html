@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <title>Paper Radar experiment summary</title>
+  <style>
+    body{font-family:'Segoe UI','Malgun Gothic',sans-serif;background:#f4f7fb;color:#10233a;margin:0;padding:28px;}
+    h1{margin:0 0 10px;font-size:32px;}
+    p.lead{margin:0 0 22px;color:#5e748d;}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-bottom:24px;}
+    .card{background:white;border:1px solid #d7e1ea;border-radius:18px;padding:18px 20px;box-shadow:0 6px 18px rgba(16,35,58,0.05);}
+    .card .label{font-size:13px;font-weight:700;color:#5e748d;margin-bottom:8px;}
+    .card .value{font-size:28px;font-weight:800;}
+    .card .hint{font-size:12px;color:#6d7f93;margin-top:8px;line-height:1.45;}
+    .plot{background:white;border:1px solid #d7e1ea;border-radius:20px;padding:18px;margin-bottom:24px;box-shadow:0 6px 18px rgba(16,35,58,0.05);}
+    .plot img{width:100%;height:auto;display:block;}
+    .table-block{background:white;border:1px solid #d7e1ea;border-radius:20px;padding:20px;margin-bottom:24px;box-shadow:0 6px 18px rgba(16,35,58,0.05);}
+    .note{margin:0 0 14px;color:#5e748d;font-size:13px;line-height:1.55;}
+    table{width:100%;border-collapse:collapse;font-size:14px;}
+    th,td{padding:10px 12px;border-bottom:1px solid #ebf0f5;text-align:left;}
+    th{background:#f8fafc;font-size:13px;color:#5e748d;}
+    .footer{color:#5e748d;font-size:12px;margin-top:18px;}
+  </style>
+</head>
+<body>
+  <h1>Paper Radar experiment summary</h1>
+  <p class="lead">Judge-based quality evaluation, real response latency, prompt/chunking tuning, and hybrid retrieval/refusal experiments in one report.</p>
+
+  <section class="cards">
+    <div class="card"><div class="label">Judge composite score</div><div class="value">90.1%</div><div class="hint">Composite score across all 330 questions</div></div>
+    <div class="card"><div class="label">Overall pass rate</div><div class="value">86.1%</div><div class="hint">Share of questions marked P1 by the judge</div></div>
+    <div class="card"><div class="label">Unsupported claim rate</div><div class="value">10.9%</div><div class="hint">Derived as 1 - grounding quality</div></div>
+    <div class="card"><div class="label">Citation usage</div><div class="value">82.7%</div><div class="hint">Answers containing explicit inline citations like [1]</div></div>
+    <div class="card"><div class="label">Client p95 latency</div><div class="value">12,092.0ms</div><div class="hint">Real user-facing latency bottleneck</div></div>
+    <div class="card"><div class="label">Concurrency slowdown</div><div class="value">3.45x</div><div class="hint">Concurrent-request latency ÷ single-request latency</div></div>
+      <div class="card"><div class="label">Avg RAG tokens</div><div class="value">N/A</div><div class="hint">No token usage was captured in the current run</div></div>
+  </section>
+
+  <section class="plot"><img src="judge-quality.svg" alt="Judge quality chart" /></section>
+  <section class="plot"><img src="performance-latency.svg" alt="Performance latency chart" /></section>
+  <section class="plot"><img src="tuning-tradeoff.svg" alt="Tuning tradeoff chart" /></section>
+  <section class="plot"><img src="topk-comparison.svg" alt="Top-k comparison chart" /></section>
+  <section class="plot"><img src="hybrid-guard.svg" alt="Hybrid guard chart" /></section>
+
+  
+    <section class="table-block">
+      <h2>Judge-based quality evaluation</h2>
+      <p class="note"><strong>Unsupported claim rate</strong> is derived as <code>1 - grounding_quality</code>. <strong>Citation usage</strong> is measured from explicit inline citation markers such as <code>[1]</code> in the answer text.</p>
+      <table>
+        <thead><tr><th>Slice</th><th>N</th><th>Summary quality</th><th>Unsupported claim rate</th><th>Citation usage</th><th>Topic fit</th><th>Pass rate</th><th>Composite</th></tr></thead>
+        <tbody><tr><td>Overall</td><td>330</td><td>87.0%</td><td>10.9%</td><td>82.7%</td><td>99.9%</td><td>86.1%</td><td>90.1%</td></tr><tr><td>Industry application</td><td>110</td><td>90.9%</td><td>14.1%</td><td>81.8%</td><td>100.0%</td><td>87.3%</td><td>-</td></tr><tr><td>Scope-check</td><td>110</td><td>72.7%</td><td>11.8%</td><td>71.8%</td><td>100.0%</td><td>76.4%</td><td>-</td></tr><tr><td>Summary core</td><td>110</td><td>97.3%</td><td>6.8%</td><td>94.5%</td><td>99.6%</td><td>94.5%</td><td>-</td></tr></tbody>
+      </table>
+    </section>
+    <section class="table-block">
+      <h2>Latency bottleneck scenarios</h2>
+      <table>
+        <thead><tr><th>Scenario</th><th>N</th><th>Success rate</th><th>Avg latency</th><th>p95</th><th>Max latency</th></tr></thead>
+        <tbody><tr><td>RAG fact burst 3</td><td>1</td><td>100.0%</td><td>13,022.0ms</td><td>13,022.0ms</td><td>13,022.0ms</td></tr><tr><td>RAG fact burst 1</td><td>1</td><td>100.0%</td><td>12,550.2ms</td><td>12,550.2ms</td><td>12,550.2ms</td></tr><tr><td>RAG fact burst 2</td><td>1</td><td>100.0%</td><td>11,939.2ms</td><td>11,939.2ms</td><td>11,939.2ms</td></tr><tr><td>Scope refusal burst 1</td><td>1</td><td>100.0%</td><td>9,064.7ms</td><td>9,064.7ms</td><td>9,064.7ms</td></tr><tr><td>Scope refusal burst 2</td><td>1</td><td>100.0%</td><td>9,064.1ms</td><td>9,064.1ms</td><td>9,064.1ms</td></tr><tr><td>Semantic search burst</td><td>1</td><td>100.0%</td><td>9,063.6ms</td><td>9,063.6ms</td><td>9,063.6ms</td></tr><tr><td>Scope refusal burst 3</td><td>1</td><td>100.0%</td><td>6,263.1ms</td><td>6,263.1ms</td><td>6,263.1ms</td></tr><tr><td>RAG summary query</td><td>3</td><td>100.0%</td><td>6,227.0ms</td><td>6,563.6ms</td><td>6,567.4ms</td></tr></tbody>
+      </table>
+    </section>
+    <section class="table-block">
+      <h2>Prompt and chunking tuning</h2>
+      <table>
+        <thead><tr><th>Stage</th><th>Config</th><th>Prompt preset</th><th>Chunking</th><th>top-k</th><th>Answerable accuracy</th><th>Grounding</th><th>Avg latency</th></tr></thead>
+        <tbody><tr><td>Screening</td><td>fact_first_prompt_v1</td><td>concise_fact_first_v1</td><td>1400/220</td><td>6</td><td>61.1%</td><td>61.1%</td><td>5,029.8ms</td></tr><tr><td>Screening</td><td>baseline_v1</td><td>strict_concise_v1</td><td>1400/220</td><td>6</td><td>61.1%</td><td>61.1%</td><td>5,855.9ms</td></tr><tr><td>Screening</td><td>small_chunk_v2</td><td>strict_grounded_v2</td><td>1100/180</td><td>6</td><td>55.6%</td><td>55.6%</td><td>4,208ms</td></tr><tr><td>Screening</td><td>strict_prompt_v2</td><td>strict_grounded_v2</td><td>1400/220</td><td>6</td><td>55.6%</td><td>55.6%</td><td>4,232.1ms</td></tr><tr><td>Screening</td><td>small_chunk_top4_v2</td><td>strict_grounded_v2</td><td>1100/180</td><td>4</td><td>50.0%</td><td>50.0%</td><td>3,950.1ms</td></tr><tr><td>Follow-up</td><td>baseline_v1</td><td>strict_concise_v1</td><td>1400/220</td><td>6</td><td>63.9%</td><td>63.9%</td><td>6,149.7ms</td></tr><tr><td>Follow-up</td><td>fact_first_prompt_v1</td><td>concise_fact_first_v1</td><td>1400/220</td><td>6</td><td>58.3%</td><td>58.3%</td><td>5,129.0ms</td></tr></tbody>
+      </table>
+    </section>
+    <section class="table-block">
+      <h2>top-k comparison</h2>
+      <table>
+        <thead><tr><th>Config</th><th>Answerable accuracy</th><th>Grounding</th><th>Avg latency</th><th>Max latency</th></tr></thead>
+        <tbody><tr><td>small_chunk_top4_v2</td><td>50.0%</td><td>50.0%</td><td>3,950.1ms</td><td>0.0ms</td></tr><tr><td>baseline_top4_v1</td><td>58.3%</td><td>58.3%</td><td>5,326.0ms</td><td>10,800.0ms</td></tr><tr><td>baseline_top6_v1</td><td>58.3%</td><td>58.3%</td><td>5,978.8ms</td><td>17,982.0ms</td></tr><tr><td>baseline_top8_v1</td><td>72.2%</td><td>72.2%</td><td>5,457.7ms</td><td>11,361.0ms</td></tr><tr><td>strict_top8_v2</td><td>44.4%</td><td>44.4%</td><td>4,777.4ms</td><td>19,683.0ms</td></tr></tbody>
+      </table>
+    </section>
+    <section class="table-block">
+      <h2>Token usage (RAG generation)</h2>
+      <table>
+        <thead><tr><th>Metric</th><th>Value</th></tr></thead>
+        <tbody>
+          <tr><td>Requests with usage logs</td><td>-</td></tr>
+          <tr><td>Average prompt tokens</td><td>-</td></tr>
+          <tr><td>Average completion tokens</td><td>-</td></tr>
+          <tr><td>Average total tokens</td><td>-</td></tr>
+          <tr><td>Total prompt tokens</td><td>-</td></tr>
+          <tr><td>Total completion tokens</td><td>-</td></tr>
+          <tr><td>Total tokens</td><td>-</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="table-block">
+      <h2>Hybrid retrieval comparison</h2>
+      <table>
+        <thead><tr><th>Retrieval mode</th><th>N</th><th>Positive accuracy</th><th>Negative abstain rate</th><th>Grounding</th><th>Avg latency</th><th>Overall</th></tr></thead>
+        <tbody><tr><td>hybrid_strong</td><td>16</td><td>66.7%</td><td>100.0%</td><td>75.0%</td><td>4,779.6ms</td><td>74.2%</td></tr><tr><td>hybrid_balanced</td><td>16</td><td>66.7%</td><td>100.0%</td><td>75.0%</td><td>5,483.9ms</td><td>74.2%</td></tr><tr><td>dense_baseline</td><td>16</td><td>58.3%</td><td>100.0%</td><td>68.8%</td><td>5,157.2ms</td><td>67.7%</td></tr></tbody>
+      </table>
+    </section>
+    <section class="table-block">
+      <h2>Refusal-threshold comparison</h2>
+      <table>
+        <thead><tr><th>Threshold</th><th>N</th><th>Positive accuracy</th><th>Negative abstain rate</th><th>Grounding</th><th>Avg latency</th><th>Overall</th><th>Extra refusals</th></tr></thead>
+        <tbody><tr><td>no_threshold</td><td>16</td><td>66.7%</td><td>75.0%</td><td>68.8%</td><td>4,744.1ms</td><td>68.5%</td><td>0</td></tr><tr><td>high_threshold</td><td>16</td><td>58.3%</td><td>100.0%</td><td>68.8%</td><td>4,157ms</td><td>67.7%</td><td>8</td></tr><tr><td>medium_threshold</td><td>16</td><td>50.0%</td><td>100.0%</td><td>62.5%</td><td>4,924.1ms</td><td>61.3%</td><td>7</td></tr></tbody>
+      </table>
+    </section>
+    
+
+  <p class="footer">Generated from local experiment reports / Output directory: C:\Users\서우현\Documents\Codex\2026-04-29-ai\reports\visualizations</p>
+</body>
+</html>

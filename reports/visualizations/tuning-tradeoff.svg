@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+<style>
+.title{font:700 24px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.subtitle{font:600 15px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.label{font:600 13px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.small{font:12px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.value{font:700 28px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.axis{font:11px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+</style>
+<text x="28" y="38" class="title">Tuning experiment trade-offs</text>
+<text x="28" y="62" class="subtitle">Prompt, chunking, and top-k experiments plotted against answerable accuracy and latency</text>
+<rect x="64" y="92" width="790" height="354" rx="18" fill="white" stroke="#d7e1ea"/>
+<line x1="128" y1="406.0" x2="828" y2="406.0" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="114" y="410.0" text-anchor="end" class="axis">0.39</text>
+<line x1="128" y1="349.6" x2="828" y2="349.6" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="114" y="353.6" text-anchor="end" class="axis">0.47</text>
+<line x1="128" y1="293.2" x2="828" y2="293.2" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="114" y="297.2" text-anchor="end" class="axis">0.55</text>
+<line x1="128" y1="236.8" x2="828" y2="236.8" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="114" y="240.8" text-anchor="end" class="axis">0.62</text>
+<line x1="128" y1="180.4" x2="828" y2="180.4" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="114" y="184.4" text-anchor="end" class="axis">0.70</text>
+<line x1="128" y1="124.0" x2="828" y2="124.0" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="114" y="128.0" text-anchor="end" class="axis">0.77</text>
+<line x1="128.0" y1="116" x2="128.0" y2="406" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="128.0" y="430" text-anchor="middle" class="axis">3700ms</text>
+<line x1="268.0" y1="116" x2="268.0" y2="406" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="268.0" y="430" text-anchor="middle" class="axis">4240ms</text>
+<line x1="408.0" y1="116" x2="408.0" y2="406" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="408.0" y="430" text-anchor="middle" class="axis">4780ms</text>
+<line x1="548.0" y1="116" x2="548.0" y2="406" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="548.0" y="430" text-anchor="middle" class="axis">5320ms</text>
+<line x1="688.0" y1="116" x2="688.0" y2="406" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="688.0" y="430" text-anchor="middle" class="axis">5860ms</text>
+<line x1="828.0" y1="116" x2="828.0" y2="406" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="828.0" y="430" text-anchor="middle" class="axis">6400ms</text>
+<text x="478.0" y="482" text-anchor="middle" class="subtitle">Average latency</text>
+<text x="18" y="265.0" transform="rotate(-90 18,265.0)" class="subtitle">Accuracy</text>
+<circle cx="472.8" cy="244.2" r="7" fill="#2563eb" opacity="0.92"/>
+<text x="482.8" y="234.2" class="small">fact_first_prompt_v1</text>
+<circle cx="687.0" cy="244.2" r="7" fill="#2563eb" opacity="0.92"/>
+<text x="697.0" y="234.2" class="small">baseline_v1</text>
+<circle cx="259.7" cy="285.7" r="7" fill="#2563eb" opacity="0.92"/>
+<text x="269.7" y="275.7" class="small">small_chunk_v2</text>
+<circle cx="265.9" cy="285.7" r="7" fill="#2563eb" opacity="0.92"/>
+<text x="275.9" y="275.7" class="small">strict_prompt_v2</text>
+<circle cx="192.8" cy="327.2" r="7" fill="#2563eb" opacity="0.92"/>
+<text x="202.8" y="317.2" class="small">small_chunk_top4_v2</text>
+<circle cx="763.2" cy="223.5" r="7" fill="#0f766e" opacity="0.92"/>
+<text x="773.2" y="213.5" class="small">baseline_v1</text>
+<circle cx="498.5" cy="265.0" r="7" fill="#0f766e" opacity="0.92"/>
+<text x="508.5" y="255.0" class="small">fact_first_prompt_v1</text>
+<circle cx="192.8" cy="327.2" r="7" fill="#d97706" opacity="0.92"/>
+<text x="202.8" y="317.2" class="small">small_chunk_top4_v2</text>
+<circle cx="549.6" cy="265.0" r="7" fill="#d97706" opacity="0.92"/>
+<text x="559.6" y="255.0" class="small">baseline_top4_v1</text>
+<circle cx="718.9" cy="265.0" r="7" fill="#d97706" opacity="0.92"/>
+<text x="728.9" y="255.0" class="small">baseline_top6_v1</text>
+<circle cx="583.7" cy="161.3" r="7" fill="#d97706" opacity="0.92"/>
+<text x="593.7" y="151.3" class="small">baseline_top8_v1</text>
+<circle cx="407.3" cy="368.7" r="7" fill="#d97706" opacity="0.92"/>
+<text x="417.3" y="358.7" class="small">strict_top8_v2</text>
+<rect x="640" y="66" width="14" height="14" rx="4" fill="#2563eb"/>
+<text x="660" y="78" class="small">Screening</text>
+<rect x="640" y="88" width="14" height="14" rx="4" fill="#0f766e"/>
+<text x="660" y="100" class="small">Follow-up</text>
+<rect x="640" y="110" width="14" height="14" rx="4" fill="#d97706"/>
+<text x="660" y="122" class="small">top-k comparison</text>
+</svg>

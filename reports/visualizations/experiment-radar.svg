@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720">
+<style>
+.title{font:700 24px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.subtitle{font:600 14px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.axis{font:12px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.label{font:700 13px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+</style>
+<rect width="900" height="720" fill="white"/>
+<text x="26" y="36" class="title">Three-axis radar for key comparison points</text>
+<text x="26" y="60" class="subtitle">EXP1 baseline, EXP3 practical trade-off, EXP7 safest router, EXP8 top-k12 router</text>
+<polygon points="450.0,393.0 482.0,448.5 418.0,448.5" fill="none" stroke="#dfe7ef" stroke-width="1.4"/>
+<text x="456.0" y="397.0" class="axis">0.2</text>
+<polygon points="450.0,356.0 514.1,467.0 385.9,467.0" fill="none" stroke="#dfe7ef" stroke-width="1.4"/>
+<text x="456.0" y="360.0" class="axis">0.4</text>
+<polygon points="450.0,319.0 546.1,485.5 353.9,485.5" fill="none" stroke="#dfe7ef" stroke-width="1.4"/>
+<text x="456.0" y="323.0" class="axis">0.6</text>
+<polygon points="450.0,282.0 578.2,504.0 321.8,504.0" fill="none" stroke="#dfe7ef" stroke-width="1.4"/>
+<text x="456.0" y="286.0" class="axis">0.8</text>
+<polygon points="450.0,245.0 610.2,522.5 289.8,522.5" fill="none" stroke="#dfe7ef" stroke-width="1.4"/>
+<text x="456.0" y="249.0" class="axis">1.0</text>
+<line x1="450.0" y1="430.0" x2="450.0" y2="245.0" stroke="#dfe7ef" stroke-width="1.2"/>
+<text x="450.0" y="232.0" text-anchor="middle" class="label">Summary</text>
+<line x1="450.0" y1="430.0" x2="610.2" y2="522.5" stroke="#dfe7ef" stroke-width="1.2"/>
+<text x="621.4" y="529.0" text-anchor="middle" class="label">Application</text>
+<line x1="450.0" y1="430.0" x2="289.8" y2="522.5" stroke="#dfe7ef" stroke-width="1.2"/>
+<text x="278.6" y="529.0" text-anchor="middle" class="label">Hallucination-free</text>
+<polygon points="450.0,266.5 560.2,493.6 344.9,490.7" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="3"/>
+<circle cx="450.0" cy="266.5" r="5" fill="#2563eb"/>
+<circle cx="560.2" cy="493.6" r="5" fill="#2563eb"/>
+<circle cx="344.9" cy="490.7" r="5" fill="#2563eb"/>
+<polygon points="450.0,267.9 560.9,494.0 342.3,492.2" fill="#0f766e" fill-opacity="0.12" stroke="#0f766e" stroke-width="3"/>
+<circle cx="450.0" cy="267.9" r="5" fill="#0f766e"/>
+<circle cx="560.9" cy="494.0" r="5" fill="#0f766e"/>
+<circle cx="342.3" cy="492.2" r="5" fill="#0f766e"/>
+<polygon points="450.0,278.3 582.0,506.2 298.8,517.3" fill="#16a34a" fill-opacity="0.12" stroke="#16a34a" stroke-width="3"/>
+<circle cx="450.0" cy="278.3" r="5" fill="#16a34a"/>
+<circle cx="582.0" cy="506.2" r="5" fill="#16a34a"/>
+<circle cx="298.8" cy="517.3" r="5" fill="#16a34a"/>
+<polygon points="450.0,279.0 583.3,507.0 302.0,515.5" fill="#0ea5e9" fill-opacity="0.12" stroke="#0ea5e9" stroke-width="3"/>
+<circle cx="450.0" cy="279.0" r="5" fill="#0ea5e9"/>
+<circle cx="583.3" cy="507.0" r="5" fill="#0ea5e9"/>
+<circle cx="302.0" cy="515.5" r="5" fill="#0ea5e9"/>
+<rect x="110" y="110" width="14" height="14" rx="4" fill="#2563eb"/>
+<text x="130" y="122" class="axis">EXP1 (73.4)</text>
+<rect x="280" y="110" width="14" height="14" rx="4" fill="#0f766e"/>
+<text x="300" y="122" class="axis">EXP3 (73.9)</text>
+<rect x="450" y="110" width="14" height="14" rx="4" fill="#16a34a"/>
+<text x="470" y="122" class="axis">EXP7 (87.1)</text>
+<rect x="620" y="110" width="14" height="14" rx="4" fill="#0ea5e9"/>
+<text x="640" y="122" class="axis">EXP8 (86.4)</text>
+</svg>

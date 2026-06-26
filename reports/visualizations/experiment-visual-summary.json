@@ -1,0 +1,27 @@
+{
+  "judge_composite_score": 0.9015,
+  "judge_pass_rate": 0.8606,
+  "unsupported_claim_rate": 0.1091,
+  "citation_usage_rate": 0.8273,
+  "performance_p95_ms": 12092.0,
+  "concurrency_slowdown_ratio": 3.45,
+  "rag_token_usage": {
+    "requests_with_usage": 0,
+    "prompt_tokens_avg": 0.0,
+    "completion_tokens_avg": 0.0,
+    "total_tokens_avg": 0.0,
+    "prompt_tokens_total": 0,
+    "completion_tokens_total": 0,
+    "total_tokens_total": 0
+  },
+  "best_hybrid_retrieval": "hybrid_strong",
+  "best_threshold": "no_threshold",
+  "visual_outputs": [
+    "C:\\Users\\서우현\\Documents\\Codex\\2026-04-29-ai\\reports\\visualizations\\judge-quality.svg",
+    "C:\\Users\\서우현\\Documents\\Codex\\2026-04-29-ai\\reports\\visualizations\\performance-latency.svg",
+    "C:\\Users\\서우현\\Documents\\Codex\\2026-04-29-ai\\reports\\visualizations\\tuning-tradeoff.svg",
+    "C:\\Users\\서우현\\Documents\\Codex\\2026-04-29-ai\\reports\\visualizations\\topk-comparison.svg",
+    "C:\\Users\\서우현\\Documents\\Codex\\2026-04-29-ai\\reports\\visualizations\\hybrid-guard.svg",
+    "C:\\Users\\서우현\\Documents\\Codex\\2026-04-29-ai\\reports\\visualizations\\experiment-visual-summary.html"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "started_at": "2026-05-28T03:55:51+00:00",
+  "finished_at": "2026-05-28T03:55:56+00:00",
+  "db_path": "C:\\Users\\서우현\\AppData\\Local\\PaperRadar\\papers.db",
+  "target_count": 1,
+  "indexed": 1,
+  "failed": 0,
+  "dry_run": false,
+  "concurrency": 1,
+  "only_new": false,
+  "items": [
+    {
+      "paper_id": 2491,
+      "title": "Efficient One-Step Diffusion Restoration Model with Compact Token Compression and Linear Attention",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 76
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440">
+<style>
+.title{font:700 24px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.subtitle{font:600 14px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.label{font:600 13px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.axis{font:12px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+</style>
+<rect width="920" height="440" fill="white"/>
+<text x="28" y="38" class="title">EXP1 vs EXP2: safety and latency trade-off</text>
+<text x="28" y="62" class="subtitle">Unsafe answer rate and latency should go down; answerable accuracy should stay high</text>
+<rect x="210" y="90" width="650" height="280" rx="18" fill="#f8fafc" stroke="#d7e1ea"/>
+<line x1="210.0" y1="90" x2="210.0" y2="370" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="210.0" y="396" text-anchor="middle" class="axis">0.0</text>
+<line x1="340.0" y1="90" x2="340.0" y2="370" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="340.0" y="396" text-anchor="middle" class="axis">1.1</text>
+<line x1="470.0" y1="90" x2="470.0" y2="370" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="470.0" y="396" text-anchor="middle" class="axis">2.1</text>
+<line x1="600.0" y1="90" x2="600.0" y2="370" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="600.0" y="396" text-anchor="middle" class="axis">3.2</text>
+<line x1="730.0" y1="90" x2="730.0" y2="370" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="730.0" y="396" text-anchor="middle" class="axis">4.2</text>
+<line x1="860.0" y1="90" x2="860.0" y2="370" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="860.0" y="396" text-anchor="middle" class="axis">5.3</text>
+<text x="194" y="140.7" text-anchor="end" class="label">Answerable accuracy</text>
+<rect x="210" y="109.4" width="78.8" height="24.3" rx="8" fill="#2563eb"/>
+<rect x="210" y="139.7" width="59.0" height="24.3" rx="8" fill="#7c3aed"/>
+<text x="296.8" y="125.5" class="axis">0.639</text>
+<text x="277.0" y="155.8" class="axis">0.479</text>
+<text x="872" y="140.7" class="axis">Target: higher</text>
+<text x="194" y="234.0" text-anchor="end" class="label">Unsafe answer rate</text>
+<rect x="210" y="202.7" width="42.4" height="24.3" rx="8" fill="#2563eb"/>
+<rect x="210" y="233.0" width="18.3" height="24.3" rx="8" fill="#7c3aed"/>
+<text x="260.4" y="218.9" class="axis">0.3</text>
+<text x="236.3" y="249.1" class="axis">0.1</text>
+<text x="872" y="234.0" class="axis">Target: lower</text>
+<text x="194" y="327.3" text-anchor="end" class="label">Avg latency</text>
+<rect x="210" y="296.1" width="650.0" height="24.3" rx="8" fill="#2563eb"/>
+<rect x="210" y="326.3" width="289.4" height="24.3" rx="8" fill="#7c3aed"/>
+<text x="868.0" y="312.2" class="axis">5.3</text>
+<text x="507.4" y="342.5" class="axis">2.3</text>
+<text x="872" y="327.3" class="axis">Target: lower</text>
+<rect x="700" y="74" width="14" height="14" rx="4" fill="#2563eb"/>
+<text x="720" y="86" class="axis">EXP1 baseline</text>
+<rect x="820" y="74" width="14" height="14" rx="4" fill="#7c3aed"/>
+<text x="840" y="86" class="axis">EXP2 gated prompt</text>
+</svg>

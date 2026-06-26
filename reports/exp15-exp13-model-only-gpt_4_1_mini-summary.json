@@ -1,0 +1,72 @@
+{
+  "experiment_id": "EXP15",
+  "policy_name": "exp15_exp13_model_only_gpt-4.1-mini",
+  "model": "gpt-4.1-mini",
+  "changed_variable": "generation_model_only",
+  "exp13_reference": "reports/exp13-adaptive-topk-router-summary.json",
+  "reused_conditions": {
+    "router_predictions": "EXP13 / EXP7 router predictions",
+    "adaptive_top_k": {
+      "summary_core": 4,
+      "industry_application": 6
+    },
+    "skip_and_none_rows": "reused from EXP13",
+    "evaluation_bookkeeping": "same as EXP13"
+  },
+  "regenerated_rows": 450,
+  "max_output_tokens": 1000,
+  "experiment": {
+    "total_questions": 750,
+    "evaluated_count": 750,
+    "answerable_questions": 750,
+    "unanswerable_questions": 0,
+    "answerable_accuracy": 0.564,
+    "unanswerable_accuracy": null,
+    "grounding_rate": 0.564,
+    "concise_rate": 1.0,
+    "citation_rate": 0.596,
+    "avg_latency_ms": 5503.5,
+    "avg_latency_including_skips_ms": 3683.7,
+    "category_breakdown": {
+      "industry_application": {
+        "total": 250,
+        "passed": 196,
+        "failed": 54,
+        "pass_rate": 0.784
+      },
+      "related_but_irrelevant": {
+        "total": 250,
+        "passed": 19,
+        "failed": 231,
+        "pass_rate": 0.076
+      },
+      "summary_core": {
+        "total": 250,
+        "passed": 208,
+        "failed": 42,
+        "pass_rate": 0.832
+      }
+    },
+    "answer_mode_counts": {
+      "routed_irrelevant_skip": 248,
+      "none": 52,
+      "openai": 450
+    },
+    "token_usage": {
+      "requests_with_usage": 450,
+      "prompt_tokens_total": 817617,
+      "completion_tokens_total": 108480,
+      "total_tokens_total": 926097,
+      "prompt_tokens_avg": 1816.9,
+      "completion_tokens_avg": 241.1,
+      "total_tokens_avg": 2058.0
+    },
+    "summary_quality": 0.832,
+    "application_quality": 0.784,
+    "hallucination_free": 0.924,
+    "unsafe_answer_rate": 0.076,
+    "weighted_score": 85.44
+  },
+  "estimated_cost_usd": 0.5006,
+  "items_path": "reports/exp15-exp13-model-only-gpt_4_1_mini-items.json"
+}

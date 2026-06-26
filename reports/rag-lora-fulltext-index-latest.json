@@ -1,0 +1,4611 @@
+{
+  "started_at": "2026-05-28T03:35:20+00:00",
+  "finished_at": "2026-05-28T03:53:02+00:00",
+  "db_path": "C:\\Users\\서우현\\AppData\\Local\\PaperRadar\\papers.db",
+  "target_count": 699,
+  "indexed": 404,
+  "failed": 295,
+  "dry_run": false,
+  "concurrency": 3,
+  "only_new": false,
+  "items": [
+    {
+      "paper_id": 787,
+      "title": "Retrieval-Augmented Generation (RAG) Chatbots for Education: A Survey of Applications",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 788,
+      "title": "Design and Evaluation of a Retrieval-Augmented Generation Architecture for OWASP Security Data",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 37
+    },
+    {
+      "paper_id": 790,
+      "title": "CareerX: A Retrieval-Augmented Generation Framework for Personalized AI-Driven Career Guidance",
+      "status": "indexed",
+      "page_count": 30,
+      "chunk_count": 130
+    },
+    {
+      "paper_id": 786,
+      "title": "Rag-Fusion: A New Take on Retrieval Augmented Generation",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 37
+    },
+    {
+      "paper_id": 791,
+      "title": "ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 76
+    },
+    {
+      "paper_id": 793,
+      "title": "Improving large language model applications in biomedicine with retrieval-augmented generation: a systematic review, meta-analysis, and clinical development guidelines",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://academic.oup.com/jamia/advance-article-pdf/doi/10.1093/jamia/ocaf008/61442713/ocaf008.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 792,
+      "title": "Retrieval-augmented generation for educational application: A systematic survey",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 795,
+      "title": "Fine Tuning vs. Retrieval Augmented Generation for Less Popular Knowledge",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3673791.3698415'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 789,
+      "title": "Retrieval augmented generation for 10 large language models and its generalizability in assessing medical fitness",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 76
+    },
+    {
+      "paper_id": 796,
+      "title": "CBR-RAG: Case-Based Reasoning for Retrieval Augmented Generation in LLMs for Legal Question Answering",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://rgu-repository.worktribe.com/file/2383595/1/WIRATUNGA%202024%20CBR-RAG%20%28AAM%29'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 794,
+      "title": "Retrieval-Augmented Generation for Code Summarization via Hybrid GNN",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 72
+    },
+    {
+      "paper_id": 797,
+      "title": "Applying generative AI with retrieval augmented generation to summarize and extract key clinical information from electronic health records",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 800,
+      "title": "CRUD-RAG: A Comprehensive Chinese Benchmark for Retrieval-Augmented Generation of Large Language Models",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3701228'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 801,
+      "title": "Retrieval-Augmented Generation–Enabled GPT-4 for Clinical Trial Screening",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://ai.nejm.org/doi/pdf/10.1056/AIoa2400181'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 803,
+      "title": "MedRAG: Enhancing Retrieval-augmented Generation with Knowledge Graph-Elicited Reasoning for Healthcare Copilot",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3696410.3714782'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 802,
+      "title": "Enhancing medical AI with retrieval-augmented generation: A mini narrative review",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://journals.sagepub.com/doi/10.1177/20552076251337177'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 808,
+      "title": "Retrieval-Augmented Generation for AI-Generated Content: A Survey",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 809,
+      "title": "Graph Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.ssrn.com/abstract=4895062'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 798,
+      "title": "Retrieval-augmented Generation across Heterogeneous Knowledge",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 40
+    },
+    {
+      "paper_id": 804,
+      "title": "The Good and The Bad: Exploring Privacy Issues in Retrieval-Augmented Generation (RAG)",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 83
+    },
+    {
+      "paper_id": 811,
+      "title": "Empowering LLMs by hybrid retrieval-augmented generation for domain-centric Q&amp;A in smart manufacturing",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 810,
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 67
+    },
+    {
+      "paper_id": 812,
+      "title": "Corrective Retrieval Augmented Generation",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 75
+    },
+    {
+      "paper_id": 816,
+      "title": "Automating Systematic Literature Reviews with Retrieval-Augmented Generation: A Comprehensive Overview",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 817,
+      "title": "Systematic Analysis of Retrieval-Augmented Generation-Based LLMs for Medical Chatbot Applications",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 818,
+      "title": "Improving Retrieval-Augmented Generation in Medicine with Iterative Follow-up Questions",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.worldscientific.com/doi/10.1142/9789819807024_0015'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 820,
+      "title": "Retrieval-Augmented Generation (RAG) in Healthcare: A Comprehensive Review",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 814,
+      "title": "Reducing hallucination in structured outputs via Retrieval-Augmented Generation",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 50
+    },
+    {
+      "paper_id": 821,
+      "title": "Knowledge Graph-Guided Retrieval Augmented Generation",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 62
+    },
+    {
+      "paper_id": 822,
+      "title": "DRAGIN: Dynamic Retrieval Augmented Generation based on the Real-time Information Needs of Large Language Models",
+      "status": "indexed",
+      "page_count": 23,
+      "chunk_count": 94
+    },
+    {
+      "paper_id": 813,
+      "title": "Dynamic Retrieval Augmented Generation of Ontologies using Artificial Intelligence (DRAGON-AI)",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 89
+    },
+    {
+      "paper_id": 826,
+      "title": "Web Application for Retrieval-Augmented Generation: Implementation and Testing",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 825,
+      "title": "Graph Retrieval-Augmented Generation: A Survey",
+      "status": "indexed",
+      "page_count": 41,
+      "chunk_count": 215
+    },
+    {
+      "paper_id": 829,
+      "title": "An advanced retrieval-augmented generation system for manufacturing quality control",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 830,
+      "title": "Knowledge graph enhanced retrieval-augmented generation for failure mode and effects analysis",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 832,
+      "title": "Enhancing the Precision and Interpretability of Retrieval-Augmented Generation (RAG) in Legal Technology: A Survey",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 834,
+      "title": "Retrieval-Augmented Generation for Natural Language Processing: A Survey",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.ssrn.com/abstract=5163979'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 833,
+      "title": "Evaluation of Retrieval-Augmented Generation: A Survey",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 79
+    },
+    {
+      "paper_id": 835,
+      "title": "Evaluating Retrieval-Augmented Generation Models for Financial Report Question and Answering",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 827,
+      "title": "GastroBot: a Chinese gastrointestinal disease chatbot based on the retrieval-augmented generation",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 71
+    },
+    {
+      "paper_id": 836,
+      "title": "A Retrieval-Augmented Generation Approach for Data-Driven Energy Infrastructure Digital Twins",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 837,
+      "title": "Wiki-LLaVA: Hierarchical Retrieval-Augmented Generation for Multimodal LLMs",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://iris.unimore.it/bitstream/11380/1336110/2/2024_CVPRW_Wiki_LLaVA.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 839,
+      "title": "Development of a Liver Disease-Specific Large Language Model Chat Interface using Retrieval Augmented Generation",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 63
+    },
+    {
+      "paper_id": 843,
+      "title": "Enhancing textual textbook question answering with large language models and retrieval augmented generation",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 842,
+      "title": "Retrieval Augmented Generation or Long-Context LLMs? A Comprehensive Study and Hybrid Approach",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 61
+    },
+    {
+      "paper_id": 845,
+      "title": "LightRAG: Simple and Fast Retrieval-Augmented Generation",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 77
+    },
+    {
+      "paper_id": 846,
+      "title": "Efficient Retrieval Augmented Generation from Unstructured Knowledge for Task-Oriented Dialog",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 53
+    },
+    {
+      "paper_id": 841,
+      "title": "Enhancement of the Performance of Large Language Models in Diabetes Education through Retrieval-Augmented Generation: Comparative Study",
+      "status": "indexed",
+      "page_count": 30,
+      "chunk_count": 68
+    },
+    {
+      "paper_id": 851,
+      "title": "Analysis of Points of Interests Recommended for Leisure Walk Descriptions",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 47
+    },
+    {
+      "paper_id": 847,
+      "title": "Enhancing Retrieval-Augmented Large Language Models with Iterative Retrieval-Generation Synergy",
+      "status": "indexed",
+      "page_count": 27,
+      "chunk_count": 104
+    },
+    {
+      "paper_id": 852,
+      "title": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+      "status": "indexed",
+      "page_count": 88,
+      "chunk_count": 436
+    },
+    {
+      "paper_id": 849,
+      "title": "SurgeryLLM: a retrieval-augmented generation large language model framework for surgical decision support and workflow enhancement",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 22
+    },
+    {
+      "paper_id": 855,
+      "title": "Parametric Retrieval Augmented Generation",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3726302.3729957'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 857,
+      "title": "Nanjing Yunjin intelligent question-answering system based on knowledge graphs and retrieval augmented generation technology",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=\"utf-8\""
+    },
+    {
+      "paper_id": 853,
+      "title": "Hallucination Reduction in Large Language Models with Retrieval-Augmented Generation Using Wikipedia Knowledge",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 50
+    },
+    {
+      "paper_id": 860,
+      "title": "Development and Testing of Retrieval Augmented Generation in Large Language Models",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.ssrn.com/abstract=4719185'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 858,
+      "title": "Knowledge Graph Retrieval-Augmented Generation for LLM-based Recommendation",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 85
+    },
+    {
+      "paper_id": 861,
+      "title": "Retrieval Augmented Generation Enabled Generative Pre-Trained Transformer 4 (GPT-4) Performance for Clinical Trial Screening",
+      "status": "indexed",
+      "page_count": 22,
+      "chunk_count": 67
+    },
+    {
+      "paper_id": 865,
+      "title": "Understand What LLM Needs: Dual Preference Alignment for Retrieval-Augmented Generation",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3696410.3714717'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 859,
+      "title": "Retrieval-Augmented Generation Approach: Document Question Answering using Large Language Model",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 51
+    },
+    {
+      "paper_id": 866,
+      "title": "RAG-Ex: A Generic Framework for Explaining Retrieval Augmented Generation",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/10.1145/3626772.3657660'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 867,
+      "title": "Advancing Retrieval-Augmented Generation with Inverted Question Matching for Enhanced QA Performance",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 869,
+      "title": "IM-RAG: Multi-Round Retrieval-Augmented Generation Through Learning Inner Monologues",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/10.1145/3626772.3657760'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 868,
+      "title": "RAG-HAT: A Hallucination-Aware Tuning Pipeline for LLM in Retrieval-Augmented Generation",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 45
+    },
+    {
+      "paper_id": 862,
+      "title": "Retrieval-augmented generation in multilingual settings",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 62
+    },
+    {
+      "paper_id": 874,
+      "title": "Robust Retrieval Augmented Generation for Zero-shot Slot Filling",
+      "status": "failed",
+      "error": "Server disconnected without sending a response."
+    },
+    {
+      "paper_id": 875,
+      "title": "Financial Report Chunking for Effective Retrieval Augmented Generation",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 50
+    },
+    {
+      "paper_id": 873,
+      "title": "Semantic Embeddings for Arabic Retrieval Augmented Generation (ARAG)",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 47
+    },
+    {
+      "paper_id": 881,
+      "title": "MedScaleRE-PF: a prompt-based framework with retrieval-augmented generation, chain-of-thought, and self-verification for scale-specific relation extraction in Chinese medical literature",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 976,
+      "title": "KRAGEN: a knowledge graph-enhanced RAG framework for biomedical problem solving using large language models",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://academic.oup.com/bioinformatics/advance-article-pdf/doi/10.1093/bioinformatics/btae353/58064527/btae353.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 870,
+      "title": "Agentic Retrieval-Augmented Generation: Advancing AI-Driven Information Retrieval and Processing",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 37
+    },
+    {
+      "paper_id": 982,
+      "title": "LLM-assisted Graph-RAG Information Extraction from IFC Data",
+      "status": "failed",
+      "error": "Client error '404 Not Found' for url 'https://ec-3.org/publications/conferences/EC32025/papers/EC32025_366.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+    },
+    {
+      "paper_id": 984,
+      "title": "RAG-based explainable prediction of road users behaviors for automated driving using knowledge graphs and large language models",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 981,
+      "title": "GNN-RAG: Graph Neural Retrieval for Efficient Large Language Model Reasoning on Knowledge Graphs",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 92
+    },
+    {
+      "paper_id": 917,
+      "title": "Leveraging generative AI for knowledge-driven information retrieval in the energy sector",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 988,
+      "title": "An Ontology-Driven Graph RAG for Legal Norms: A Hierarchical, Temporal, and Deterministic Approach",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 985,
+      "title": "Conceptual Graph RAG Models for Complex Semantic Query Processing",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 23
+    },
+    {
+      "paper_id": 990,
+      "title": "Advanced RAG Models with Graph Structures: Optimizing Complex Knowledge Reasoning and Text Generation",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 32
+    },
+    {
+      "paper_id": 992,
+      "title": "Temporal Graph Rag: Retrieval Augmented Generative AI Models for High-Velocity TimeSeries Domains",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 48
+    },
+    {
+      "paper_id": 993,
+      "title": "Unlocking electronic health records: a hybrid graph RAG approach to safe clinical AI for patient QA",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 76
+    },
+    {
+      "paper_id": 994,
+      "title": "GNN-RAG: Graph Neural Retrieval for Large Language Model Reasoning",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 85
+    },
+    {
+      "paper_id": 995,
+      "title": "LuminiRAG: Vision-Enhanced Graph RAG for Complex Multi-Modal Document Understanding",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.173386549.94077641'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 986,
+      "title": "A Graph RAG Approach to Enhance Explainability in Dataset Discovery",
+      "status": "indexed",
+      "page_count": 23,
+      "chunk_count": 116
+    },
+    {
+      "paper_id": 998,
+      "title": "Don't Forget to Connect! Improving RAG with Graph-based Reranking",
+      "status": "indexed",
+      "page_count": 19,
+      "chunk_count": 78
+    },
+    {
+      "paper_id": 1001,
+      "title": "Graphusion: A RAG Framework for Scientific Knowledge Graph Construction with a Global Perspective",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/10.1145/3701716.3717821'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1004,
+      "title": "CG-RAG: Research Question Answering by Citation Graph Retrieval-Augmented LLMs",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3726302.3729920'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1003,
+      "title": "How to Build an Adaptive AI Tutor for Any Course Using Knowledge Graph-Enhanced Retrieval-Augmented Generation (KG-RAG)",
+      "status": "indexed",
+      "page_count": 6,
+      "chunk_count": 33
+    },
+    {
+      "paper_id": 1007,
+      "title": "RSA‐KG: A Graph‐Based Rag Enhanced AI Knowledge Graph for Recurrent Spontaneous Abortions Diagnosis and Clinical Decision Support",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://onlinelibrary.wiley.com/doi/10.1002/mdr2.70039'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1009,
+      "title": "WeKnow-RAG: An Adaptive Approach for Retrieval-Augmented Generation Integrating Web Search and Knowledge Graphs",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 56
+    },
+    {
+      "paper_id": 1011,
+      "title": "Color Feature Based Dominant Color Extraction",
+      "status": "failed",
+      "error": "Client error '404 Not Found' for url 'https://ieeexplore.ieee.org/ielx7/6287639/6514899/09869653.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+    },
+    {
+      "paper_id": 1013,
+      "title": "A pipeline for computational design of novel RNA-like topologies",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://academic.oup.com/nar/article-pdf/46/14/7040/28321151/gky524.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1016,
+      "title": "Document GraphRAG: Knowledge Graph Enhanced Retrieval Augmented Generation for Document Question Answering Within the Manufacturing Domain",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1019,
+      "title": "SG-RAG MOT: SubGraph Retrieval Augmented Generation with Merging and Ordering Triplets for Knowledge Graph Multi-Hop Question Answering",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1000,
+      "title": "AMSnet-KG: A Netlist Dataset for LLM-based AMS Circuit Auto-Design Using Knowledge Graph RAG",
+      "status": "indexed",
+      "page_count": 34,
+      "chunk_count": 127
+    },
+    {
+      "paper_id": 1023,
+      "title": "DO-RAG: A Domain-Specific QA Framework Using Knowledge Graph-Enhanced Retrieval-Augmented Generation",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.174837976.69904638/v1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1024,
+      "title": "KAQG: A Knowledge-Graph-Enhanced RAG for Difficulty-Controlled Question Generation",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.174681425.54614303/v1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1025,
+      "title": "Biomedical knowledge graph-optimized prompt generation for large language models",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://academic.oup.com/bioinformatics/article-pdf/40/9/btae560/59459865/btae560.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1005,
+      "title": "Research on the construction and application of retrieval enhanced generation (RAG) model based on knowledge graph",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 87
+    },
+    {
+      "paper_id": 1027,
+      "title": "Advancing Intelligent Personal Assistants for Human Spaceflight",
+      "status": "indexed",
+      "page_count": 26,
+      "chunk_count": 108
+    },
+    {
+      "paper_id": 1026,
+      "title": "Graphusion: A RAG Framework for Knowledge Graph Construction with a Global Perspective",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 99
+    },
+    {
+      "paper_id": 1029,
+      "title": "Human Cognition Inspired RAG with Knowledge Graph for Complex Problem Solving",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1020,
+      "title": "When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation",
+      "status": "indexed",
+      "page_count": 34,
+      "chunk_count": 142
+    },
+    {
+      "paper_id": 1034,
+      "title": "Enhancing Security Insights with KnowGen-RAG: Combining Knowledge Graphs, LLMs, and Multimodal Interpretability",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/10.1145/3716815.3729012'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1039,
+      "title": "RNA Graph Partitioning for the Discovery of RNA Modularity: A Novel Application of Graph Partition Algorithm to Biology",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 44
+    },
+    {
+      "paper_id": 1030,
+      "title": "HyKGE: A Hypothesis Knowledge Graph Enhanced RAG Framework for Accurate and Reliable Medical LLMs Responses",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 126
+    },
+    {
+      "paper_id": 1041,
+      "title": "Graph-Based Image Matching for Indoor Localization",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1040,
+      "title": "You Don’t Need Pre-Built Graphs for RAG: Retrieval Augmented Generation with Adaptive Reasoning Structures",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1042,
+      "title": "A Study on the Implementation Method of an Agent-Based Advanced RAG System Using Graph",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 42
+    },
+    {
+      "paper_id": 1038,
+      "title": "GraphRAG: Leveraging Graph-Based Efficiency to Minimize Hallucinations in LLM-Driven RAG for Finance Data",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 56
+    },
+    {
+      "paper_id": 1044,
+      "title": "CommunityKG-RAG: Leveraging Community Structures in Knowledge Graphs for Advanced Retrieval-Augmented Generation in Fact-Checking",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 56
+    },
+    {
+      "paper_id": 1047,
+      "title": "RAG-GNN: Integrating Retrieved Knowledge with Graph Neural Networks for Precision Medicine",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.ssrn.com/abstract=6175160'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1048,
+      "title": "Boosting E-commerce Content Diversity: A Graph-based RAG Approach with User Reviews",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3711896.3736864'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1046,
+      "title": "Graph RAG-Tool Fusion",
+      "status": "indexed",
+      "page_count": 25,
+      "chunk_count": 99
+    },
+    {
+      "paper_id": 1051,
+      "title": "Agentic RAG with Knowledge Graphs for Complex Multi-Hop Reasoning in Real-World Applications",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1045,
+      "title": "BYOKG-RAG: Multi-Strategy Graph Retrieval for Knowledge Graph Question Answering",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 82
+    },
+    {
+      "paper_id": 1054,
+      "title": "KA-RAG: Integrating Knowledge Graphs and Agentic Retrieval-Augmented Generation for an Intelligent Educational Question-Answering Model",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1064,
+      "title": "Subgraph Reconstruction Attacks on Graph RAG Deployments with Practical Defenses",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 103
+    },
+    {
+      "paper_id": 1065,
+      "title": "Detecting emergencies in patient portal messages using large language models and knowledge graph-based retrieval-augmented generation",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://academic.oup.com/jamia/advance-article-pdf/doi/10.1093/jamia/ocaf059/62922452/ocaf059.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1061,
+      "title": "From What to Why: Improving Relation Extraction with Rationale Graph",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 51
+    },
+    {
+      "paper_id": 1067,
+      "title": "SubQRAG: Sub-Question Driven Dynamic Graph Rag",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 26
+    },
+    {
+      "paper_id": 1057,
+      "title": "TOBUGraph: Knowledge Graph-Based Retrieval for Enhanced LLM Performance Beyond RAG",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 50
+    },
+    {
+      "paper_id": 1087,
+      "title": "Superpixel Image Classification with Graph Attention Networks",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 41
+    },
+    {
+      "paper_id": 1069,
+      "title": "Multimodal Graph-RAG for Structured Financial Document Retrieval",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1097,
+      "title": "GEM-RAG: Graphical Eigen Memories for Retrieval Augmented Generation",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 56
+    },
+    {
+      "paper_id": 1071,
+      "title": "Graph RAG vs. Vector RAG: A Performance Comparison in Response Generation",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 34
+    },
+    {
+      "paper_id": 1118,
+      "title": "Building a literature knowledge base towards transparent biomedical AI",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.biorxiv.org/lookup/doi/10.1101/2024.09.22.614323'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1110,
+      "title": "BLAgent: Agentic RAG for File-Level Bug Localization",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1172,
+      "title": "Agentic RAG Systems for Improving Adaptability and Performance in AI-Driven Information Retrieval",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.ssrn.com/abstract=5188363'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1171,
+      "title": "Monitoring indoor environmental conditions in office buildings using a sustainable Agentic RAG-LLM system",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1173,
+      "title": "ARCeR: An Agentic RAG for the Automated Definition of Cyber Ranges",
+      "status": "indexed",
+      "page_count": 19,
+      "chunk_count": 63
+    },
+    {
+      "paper_id": 1176,
+      "title": "Traditional RAG vs. Agentic RAG: A Comparative Study of Retrieval-Augmented Systems",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.175624551.12254549/v1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1174,
+      "title": "Evaluating Faithfulness in Agentic RAG Systems for e-Governance Applications Using LLM-Based Judging Frameworks",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1178,
+      "title": "Agentic RAG-Driven Multi-Omics Analysis for PI3K/AKT Pathway Deregulation in Precision Medicine",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1180,
+      "title": "CBM-RAG: Demonstrating Enhanced Interpretability in Radiology Report Generation with Multi-Agent RAG and Concept Bottleneck Models",
+      "status": "indexed",
+      "page_count": 3,
+      "chunk_count": 19
+    },
+    {
+      "paper_id": 1186,
+      "title": "Agentic RAG for Personalized Learning: Design of an AI-Powered Learning Agent Using Open-Source Small Language Models",
+      "status": "failed",
+      "error": "Client error '404 Not Found' for url 'https://academic-publishing.org/index.php/ejel/article/download/4044/2424'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+    },
+    {
+      "paper_id": 1170,
+      "title": "MARSHA: multi-agent RAG system for hazard adaptation",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 159
+    },
+    {
+      "paper_id": 1188,
+      "title": "Multi-Agent RAG Framework for Entity Resolution: Advancing Beyond Single-LLM Approaches with Specialized Agent Coordination",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1187,
+      "title": "MAIN-RAG: Multi-Agent Filtering Retrieval-Augmented Generation",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 69
+    },
+    {
+      "paper_id": 1189,
+      "title": "Emotional RAG: Enhancing Role-Playing Agents through Emotional Retrieval",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 48
+    },
+    {
+      "paper_id": 1190,
+      "title": "AU-RAG: Agent-based Universal Retrieval Augmented Generation",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3673791.3698416'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1192,
+      "title": "Anchoring Global Security: Autonomous Shipping with Mind Reading AI, GPT-core and MAMBA- core Agents, RAG-Fusion, AI Communities, Hive- AI, and the Human Psyche",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1193,
+      "title": "LLM Intelligent Agent Tutoring in Higher Education Courses using a RAG Approach",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 39
+    },
+    {
+      "paper_id": 1194,
+      "title": "From RAG to Multi-Agent Systems: A Survey of Modern Approaches in LLM Development",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1191,
+      "title": "RAG-Based AI Agents for Enterprise Software Development: Implementation Patterns and Production Deployment",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 88
+    },
+    {
+      "paper_id": 1181,
+      "title": "CollEX – A Multimodal Agentic RAG System Enabling Interactive Exploration of Scientific Collections",
+      "status": "indexed",
+      "page_count": 22,
+      "chunk_count": 62
+    },
+    {
+      "paper_id": 1199,
+      "title": "Reasoning RAG via System 1 or System 2: A Survey on Reasoning Agentic Retrieval-Augmented Generation for Industry Challenges",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 67
+    },
+    {
+      "paper_id": 1198,
+      "title": "Generative AI and Retrieval-Augmented Generation (RAG) in an Agent-Based Simulation Framework for Urban Planning",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1200,
+      "title": "CottonBot: An AI-driven cotton farming assistant and irrigation advisor using LLM-RAG and agentic AI tools",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1203,
+      "title": "Enhancing geodatabases operability: advanced human-computer interaction through RAG and Multi-Agent Systems",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.tandfonline.com/doi/pdf/10.1080/20964471.2025.2483541?needAccess=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1204,
+      "title": "A Survey of Personalization: From RAG to Agent",
+      "status": "indexed",
+      "page_count": 25,
+      "chunk_count": 129
+    },
+    {
+      "paper_id": 1202,
+      "title": "Towards Automated Safety Requirements Derivation Using Agent-based RAG",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 45
+    },
+    {
+      "paper_id": 1207,
+      "title": "LLM-R: A Framework for Domain-Adaptive Maintenance Scheme Generation Combining Hierarchical Agents and RAG",
+      "status": "indexed",
+      "page_count": 30,
+      "chunk_count": 92
+    },
+    {
+      "paper_id": 1208,
+      "title": "V(D)J recombination activates a p53-dependent DNA damage checkpoint in scid lymphocyte precursors.",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'http://genesdev.cshlp.org/content/10/16/2038.full.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1209,
+      "title": "Ku70 Is Required for Late B Cell Development and Immunoglobulin Heavy Chain Class Switching",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://rupress.org/jem/article-pdf/187/12/2081/1115157/98-0456.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1205,
+      "title": "GenAI-powered Multi-Agent Paradigm for Smart Urban Mobility: Opportunities and Challenges for Integrating Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) with Intelligent Transportation Systems",
+      "status": "indexed",
+      "page_count": 24,
+      "chunk_count": 122
+    },
+    {
+      "paper_id": 1195,
+      "title": "RAG-Critic: Leveraging Automated Critic-Guided Agentic Workflow for Retrieval Augmented Generation",
+      "status": "indexed",
+      "page_count": 28,
+      "chunk_count": 131
+    },
+    {
+      "paper_id": 1210,
+      "title": "MAIN-RAG: Multi-Agent Filtering Retrieval-Augmented Generation",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 77
+    },
+    {
+      "paper_id": 1213,
+      "title": "Retrieval-Augmented Generation to Generate Knowledge Assets and Creation of Action Drivers",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1214,
+      "title": "Towards a RAG-based Summarization Agent for the Electron-Ion Collider",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 33
+    },
+    {
+      "paper_id": 1215,
+      "title": "An Agent-Based RAG Architecture for Intelligent Tourism Assistance: The Valencia Case Study",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1212,
+      "title": "RAG-Enhanced Collaborative LLM Agents for Drug Discovery",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 62
+    },
+    {
+      "paper_id": 1216,
+      "title": "Automating agentic collaborative ontology engineering with role-playing simulation of LLM-powered agents and RAG technology",
+      "status": "indexed",
+      "page_count": 53,
+      "chunk_count": 177
+    },
+    {
+      "paper_id": 1211,
+      "title": "AI Agents vs. Agentic AI: A Conceptual Taxonomy, Applications and Challenges",
+      "status": "indexed",
+      "page_count": 36,
+      "chunk_count": 247
+    },
+    {
+      "paper_id": 1218,
+      "title": "A RAG-Based Multi-Agent LLM System for Natural Hazard Resilience and Adaptation",
+      "status": "indexed",
+      "page_count": 39,
+      "chunk_count": 222
+    },
+    {
+      "paper_id": 1222,
+      "title": "Development and evaluation of an agentic LLM based RAG framework for evidence-based patient education",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://informatics.bmj.com/content/32/1/e101570.full.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1225,
+      "title": "BPMN-Based Design of Multi-Agent Systems: Personalized Language Learning Workflow Automation with RAG-Enhanced Knowledge Access",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1226,
+      "title": "An agent-Based service architecture for smart greenhouses: Telemetry analytics and decision support with RAG-grounded LLM agents",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1220,
+      "title": "Toolshed: Scale Tool-Equipped Agents with Advanced RAG-Tool Fusion and Tool Knowledge Bases",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1227,
+      "title": "Conceptualising RAG-Driven Agentic AI with Multi-Layer MCP for Seismic Structural Systems",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1221,
+      "title": "Detecting Cloud Misconfigurations with RAG and Intelligent Agents: A Natural Language Understanding Approach",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 49
+    },
+    {
+      "paper_id": 1229,
+      "title": "Conceptualising RAG-Driven Agentic AI with Multi-Layer MCP for Seismic Structural Systems",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 59
+    },
+    {
+      "paper_id": 1230,
+      "title": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 78
+    },
+    {
+      "paper_id": 1233,
+      "title": "Conversational Agent for Medical Question-Answering Using RAG and LLM",
+      "status": "indexed",
+      "page_count": 6,
+      "chunk_count": 30
+    },
+    {
+      "paper_id": 1236,
+      "title": "Is Agentic RAG worth it? An experimental comparison of RAG approaches",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 98
+    },
+    {
+      "paper_id": 1228,
+      "title": "Multilingual Rag Agents For Localized Knowledge: Adaptive Indexing For Under-Represented Languages",
+      "status": "indexed",
+      "page_count": 22,
+      "chunk_count": 64
+    },
+    {
+      "paper_id": 1239,
+      "title": "Toward Agentic RAG for Ukrainian",
+      "status": "indexed",
+      "page_count": 4,
+      "chunk_count": 16
+    },
+    {
+      "paper_id": 1238,
+      "title": "Cache Mechanism for Agent RAG Systems",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1242,
+      "title": "Future Prospects of Agentic RAG in Medical Research",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.ssrn.com/abstract=5212343'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1244,
+      "title": "Regulation of protein synthesis by amino acids in muscle of neonates",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 76
+    },
+    {
+      "paper_id": 1240,
+      "title": "An Iterative Self-Correcting Agentic RAG System",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 45
+    },
+    {
+      "paper_id": 1245,
+      "title": "From RAG to Agentic RAG for Faithful Islamic Question Answering",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 98
+    },
+    {
+      "paper_id": 1247,
+      "title": "LatentRAG: Latent Reasoning and Retrieval for Efficient Agentic RAG",
+      "status": "indexed",
+      "page_count": 26,
+      "chunk_count": 136
+    },
+    {
+      "paper_id": 1249,
+      "title": "Deploying Efficient LLM Agents on Maritime Autonomous Surface Ships: Fine-Tuning, RAG, and Function Calling in a Mid-Size Model",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1248,
+      "title": "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases",
+      "status": "indexed",
+      "page_count": 22,
+      "chunk_count": 93
+    },
+    {
+      "paper_id": 1250,
+      "title": "HeRo: Adaptive Orchestration of Agentic RAG on Heterogeneous Mobile SoC",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 51
+    },
+    {
+      "paper_id": 1251,
+      "title": "Towards effective teaching assistants: From intent-based chatbots to LLM-powered teaching assistants",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1255,
+      "title": "AI-VaxGuide: An Agentic RAG-Based LLM for Vaccination Decisions",
+      "status": "indexed",
+      "page_count": 19,
+      "chunk_count": 70
+    },
+    {
+      "paper_id": 1260,
+      "title": "Therapeutic targeting of Notch signaling and immune checkpoint blockade in a spontaneous, genetically heterogeneous mouse model of T-cell acute lymphoblastic leukemia",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://journals.biologists.com/dmm/article-pdf/12/9/dmm040931/3484165/dmm040931.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1268,
+      "title": "Chemist-X: Large Language Model-empowered Agent for Reaction Condition Recommendation in Chemical Synthesis",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 72
+    },
+    {
+      "paper_id": 1327,
+      "title": "Scenario-Driven Evaluation of Autonomous Agents: Integrating Large Language Model for UAV Mission Reliability",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1258,
+      "title": "ViDoRAG: Visual Document Retrieval-Augmented Generation via Dynamic Iterative Reasoning Agents",
+      "status": "indexed",
+      "page_count": 22,
+      "chunk_count": 90
+    },
+    {
+      "paper_id": 1333,
+      "title": "Improving medical reasoning through retrieval and self-reflection with retrieval-augmented large language models",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://academic.oup.com/bioinformatics/article/40/Supplement_1/i119/7700892'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1334,
+      "title": "Improving the Reliability of LLMs: Combining CoT, RAG, Self-Consistency, and Self-Verification",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 36
+    },
+    {
+      "paper_id": 1335,
+      "title": "MultiReflect: Multimodal Self-Reflective RAG-based Automated Fact-Checking",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 87
+    },
+    {
+      "paper_id": 1332,
+      "title": "Probing-RAG: Self-Probing to Guide Language Models in Selective Document Retrieval",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 82
+    },
+    {
+      "paper_id": 1336,
+      "title": "Architecting Trustworthy Enterprise Knowledge Systems with Self-Correcting RAG",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 51
+    },
+    {
+      "paper_id": 1338,
+      "title": "Expansion of immunoglobulin-secreting cells and defects in B cell tolerance in <i>Rag</i> -dependent immunodeficiency",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://rupress.org/jem/article-pdf/207/7/1541/1203165/jem_20091927.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1243,
+      "title": "TP-RAG: Benchmarking Retrieval-Augmented Large Language Model Agents for Spatiotemporal-Aware Travel Planning",
+      "status": "indexed",
+      "page_count": 27,
+      "chunk_count": 125
+    },
+    {
+      "paper_id": 1339,
+      "title": "Optimizing RAG Techniques for Automotive Industry PDF Chatbots: A Case Study with Locally Deployed Ollama Models",
+      "status": "indexed",
+      "page_count": 24,
+      "chunk_count": 75
+    },
+    {
+      "paper_id": 1337,
+      "title": "Chinese Medicine Question Answering Robot Based on RAG and Self-Built Dataset",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 39
+    },
+    {
+      "paper_id": 1342,
+      "title": "Subversion of B lymphocyte tolerance by hydralazine, a potential mechanism for drug-induced lupus",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1344,
+      "title": "Use of Retrieval-Augmented Large Language Model for COVID-19 Fact-Checking: Development and Usability Study",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1341,
+      "title": "Self-Reflective Retrieval-Augmented Generation (Self-RAG) in Analytical Systems",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 12
+    },
+    {
+      "paper_id": 1346,
+      "title": "Building Trustworthy Generative Artificial Intelligence for Diabetes Care and Limb Preservation: A Medical Knowledge Extraction Case",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1347,
+      "title": "Changes in Gene Expression Profiles in Developing B Cells of Murine Bone Marrow",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://genome.cshlp.org/content/genome%3A%3A%3A12%3A%3A%3A1%3A%3A%3A98.full.pdf?implicit-login=true%26342'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1348,
+      "title": "High Incidence of Spontaneous Disease in an HLA-DR15 and TCR Transgenic Multiple Sclerosis Model",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1349,
+      "title": "Prevalence and clinical challenges among adults with primary immunodeficiency and recombination-activating gene deficiency",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.jacionline.org/article/S0091674918302926/pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1350,
+      "title": "RA-ISF: Learning to Answer and Understand from Retrieval Augmentation via Iterative Self-Feedback",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 80
+    },
+    {
+      "paper_id": 1351,
+      "title": "VERIRAG: Healthcare Claim Verification via Statistical Audit in Retrieval-Augmented Generation",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3765612.3767788'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1352,
+      "title": "CREAM-RAG: Enhanced Retrieval Augmented Generation to Limit Hallucination through Consistency-based Self-RAG",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1345,
+      "title": "Creating Sustainable Feedback through Online Dialogic Feedback Loops and a Student Self-RAG Rating",
+      "status": "indexed",
+      "page_count": 69,
+      "chunk_count": 294
+    },
+    {
+      "paper_id": 1353,
+      "title": "REAR: A Relevance-Aware Retrieval-Augmented Framework for Open-Domain Question Answering",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 67
+    },
+    {
+      "paper_id": 1354,
+      "title": "The Development Status of Retrieval-Augmented Generation (RAG) Technology",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1356,
+      "title": "An LLM-Driven Chatbot in Higher Education for Databases and Information Systems",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1357,
+      "title": "Chatbot Based on Large Language Model to Improve Adherence to Exercise-Based Treatment in People with Knee Osteoarthritis: System Development",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1355,
+      "title": "Open-RAG: Enhanced Retrieval-Augmented Reasoning with Open-Source Large Language Models",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 68
+    },
+    {
+      "paper_id": 1360,
+      "title": "Evaluating Retrieval-Augmented Generation Variants for Clinical Decision Support: Hallucination Mitigation and Secure On-Premises Deployment",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1359,
+      "title": "Speculative RAG: Enhancing Retrieval Augmented Generation through Drafting",
+      "status": "indexed",
+      "page_count": 23,
+      "chunk_count": 106
+    },
+    {
+      "paper_id": 1361,
+      "title": "FIT-RAG: Black-Box RAG with Factual Information and Token Reduction",
+      "status": "indexed",
+      "page_count": 24,
+      "chunk_count": 93
+    },
+    {
+      "paper_id": 1364,
+      "title": "Review: Abnormal B Cell Development in Systemic Lupus Erythematosus: What the Genetics Tell Us",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/art.40396'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1362,
+      "title": "LLMs are not Zero-Shot Reasoners for Biomedical Information Extraction",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 76
+    },
+    {
+      "paper_id": 1366,
+      "title": "Decoupling Knowledge and Context: An Efficient and Effective Retrieval Augmented Generation Framework via Cross Attention",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3696410.3714608'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1367,
+      "title": "Central Tolerance Regulates B Cells Reactive with Goodpasture Antigen α3(IV)NC1 Collagen",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1368,
+      "title": "Model Internals-based Answer Attribution for Trustworthy Retrieval-Augmented Generation",
+      "status": "failed",
+      "error": "Server disconnected without sending a response."
+    },
+    {
+      "paper_id": 1365,
+      "title": "Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 86
+    },
+    {
+      "paper_id": 1371,
+      "title": "UniMS-RAG: A Unified Multi-source Retrieval-Augmented Generation for Personalized Dialogue Systems",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 91
+    },
+    {
+      "paper_id": 1373,
+      "title": "The Power of Noise: Redefining Retrieval for RAG Systems",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/10.1145/3626772.3657834'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1375,
+      "title": "LLaMP: Large Language Model Made Powerful for High-fidelity Materials Knowledge Retrieval and Distillation",
+      "status": "indexed",
+      "page_count": 32,
+      "chunk_count": 109
+    },
+    {
+      "paper_id": 1376,
+      "title": "Versatility in NK cell memory",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://onlinelibrary.wiley.com/doi/pdfdirect/10.1038/icb.2010.162'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1377,
+      "title": "Contrastive Decoding Improves Reasoning in Large Language Models",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 48
+    },
+    {
+      "paper_id": 1372,
+      "title": "A generative AI teaching assistant for personalized learning in medical education",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 65
+    },
+    {
+      "paper_id": 1380,
+      "title": "The Effectiveness of a Custom AI Chatbot for Type 2 Diabetes Mellitus Health Literacy: Development and Evaluation Study",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1382,
+      "title": "Repoformer: Selective Retrieval for Repository-Level Code Completion",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 103
+    },
+    {
+      "paper_id": 1379,
+      "title": "ENTAgents: AI Agents for Complex Knowledge Otolaryngology",
+      "status": "indexed",
+      "page_count": 93,
+      "chunk_count": 245
+    },
+    {
+      "paper_id": 1383,
+      "title": "Retrieval-Augmented Generation in Biomedicine: A Survey of Technologies, Datasets, and Clinical Applications",
+      "status": "indexed",
+      "page_count": 51,
+      "chunk_count": 151
+    },
+    {
+      "paper_id": 1385,
+      "title": "RankCoT: Refining Knowledge for Retrieval-Augmented Generation through Ranking Chain-of-Thoughts",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 83
+    },
+    {
+      "paper_id": 1386,
+      "title": "QPaug: Question and Passage Augmentation for Open-Domain Question Answering of LLMs",
+      "status": "failed",
+      "error": ""
+    },
+    {
+      "paper_id": 1387,
+      "title": "Self-adaptive Multimodal Retrieval-Augmented Generation",
+      "status": "failed",
+      "error": ""
+    },
+    {
+      "paper_id": 1340,
+      "title": "Partial RAG deficiency in humans induces dysregulated peripheral lymphocyte development and humoral tolerance defect with accumulation of T-bet+ B cells",
+      "status": "indexed",
+      "page_count": 49,
+      "chunk_count": 222
+    },
+    {
+      "paper_id": 1392,
+      "title": "Role of the surrogate light chain and the pre‐B‐cell receptor in mouse B‐cell development",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://onlinelibrary.wiley.com/doi/pdfdirect/10.1046/j.1365-2567.2000.00151.x'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1393,
+      "title": "Trust or Abstain? A Self-Aware RAG Approach",
+      "status": "indexed",
+      "page_count": 24,
+      "chunk_count": 103
+    },
+    {
+      "paper_id": 1394,
+      "title": "In aged mice, low surrogate light chain promotes pro‐<scp>B</scp>‐cell apoptotic resistance, compromises the <scp>P</scp>re<scp>BCR</scp> checkpoint, and favors generation of autoreactive, phosphorylcholine‐specific <scp>B</scp> cells",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/acel.12302'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1388,
+      "title": "SeRTS: Self-Rewarding Tree Search for Biomedical Retrieval-Augmented Generation",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 68
+    },
+    {
+      "paper_id": 1399,
+      "title": "ChatTf: A Knowledge Graph-Enhanced Intelligent Q&amp;A System for Mitigating Factuality Hallucinations in Traditional Folklore",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1389,
+      "title": "TrustRAG: Enhancing Robustness and Trustworthiness in RAG",
+      "status": "indexed",
+      "page_count": 31,
+      "chunk_count": 70
+    },
+    {
+      "paper_id": 1400,
+      "title": "InstructRAG: Instructing Retrieval-Augmented Generation via Self-Synthesized Rationales",
+      "status": "indexed",
+      "page_count": 24,
+      "chunk_count": 117
+    },
+    {
+      "paper_id": 1401,
+      "title": "Reflexive RAG: Iterative Self-Correction for Grounded Generation",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1404,
+      "title": "Self-Optimizing API Meshes for Distributed RAG at Enterprise Scale",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1396,
+      "title": "SGIC: A Self-Guided Iterative Calibration Framework for RAG",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 68
+    },
+    {
+      "paper_id": 1405,
+      "title": "SCIM: Self-Correcting Iterative Mechanism for Retrieval-Augmented Generation",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1407,
+      "title": "Passage Segmentation of Documents for Extractive Question Answering",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 26
+    },
+    {
+      "paper_id": 1406,
+      "title": "comsa33/self-corrective-rag: v1.0.0 — KBS Submission",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1402,
+      "title": "AirRAG: Autonomous Strategic Planning and Reasoning Steer Retrieval Augmented Generation",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 81
+    },
+    {
+      "paper_id": 1410,
+      "title": "Post-training an LLM for RAG? Train on Self-Generated Demonstrations",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 54
+    },
+    {
+      "paper_id": 1408,
+      "title": "Self-Routing RAG: Binding Selective Retrieval with Knowledge Verbalization",
+      "status": "indexed",
+      "page_count": 22,
+      "chunk_count": 92
+    },
+    {
+      "paper_id": 1412,
+      "title": "TreeQA: Enhanced LLM-RAG with logic tree reasoning for reliable and interpretable multi-hop question answering",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1416,
+      "title": "Optimization of Customer Feedback Summarization Using Large Language Models (LLM) and Advanced Retrieval-Augmented Generation",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1413,
+      "title": "Towards Expert Financial QA via Self-Improving RAG",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1417,
+      "title": "RAG Playground: A Framework for Systematic Evaluation of Retrieval Strategies and Prompt Engineering in RAG Systems",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 60
+    },
+    {
+      "paper_id": 1415,
+      "title": "AUBIQ: A Generative AI-Powered Framework for Automating Business Intelligence Requirements in Resource-Constrained Enterprises",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 43
+    },
+    {
+      "paper_id": 1420,
+      "title": "SKILL-RAG: Self-Knowledge Induced Learning and Filtering for Retrieval-Augmented Generation",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 41
+    },
+    {
+      "paper_id": 1421,
+      "title": "Reflexive RAG: Learning to Self-Correct Retrieval and Generation for Enhanced Factual Grounding",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1427,
+      "title": "Characterizing Autoimmune Hemolytic Anemia in RAG Deficiency",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://ashpublications.org/blood/article/134/Supplement_1/3508/428324/Characterizing-Autoimmune-Hemolytic-Anemia-in-RAG'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1461,
+      "title": "Myoblasts Derived From Normal hESCs and Dystrophic hiPSCs Efficiently Fuse With Existing Muscle Fibers Following Transplantation",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.cell.com/article/S152500161632216X/pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1418,
+      "title": "TriageAgent: Towards Better Multi-Agents Collaborations for Large Language Model-Based Clinical Triage",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 92
+    },
+    {
+      "paper_id": 1468,
+      "title": "Can Open-Source LLMs Compete with Commercial Models? Exploring the Few-Shot Performance of Current GPT Models in Biomedical Tasks",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 86
+    },
+    {
+      "paper_id": 1497,
+      "title": "Advancing operational efficiency in software companies through generative AI",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1490,
+      "title": "P04-44. Generation of antibody responses to HIV-1 membrane proximal external region (MPER) antigen",
+      "status": "indexed",
+      "page_count": 1,
+      "chunk_count": 4
+    },
+    {
+      "paper_id": 1510,
+      "title": "A Comprehensive Survey on Multimodal RAG: All Combinations of Modalities as Input and Output",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176341513.38473003/v1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1512,
+      "title": "LoRA-Tuned Multimodal RAG System for Technical Manual QA: A Case Study on Hyundai Staria",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1419,
+      "title": "Multimodal Medical Image Analysis: Integrating LLM and RAG Deep Learning Strategies",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 72
+    },
+    {
+      "paper_id": 1509,
+      "title": "Multimodal RAG Analysis of Product Datasheet",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 31
+    },
+    {
+      "paper_id": 1518,
+      "title": "Multimodal Rag-Driven Anomaly Detection and Classification in Laser Powder Bed Fusion Using Large Language Models",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 54
+    },
+    {
+      "paper_id": 1519,
+      "title": "REALM: RAG-Driven Enhancement of Multimodal Electronic Health Records Analysis via Large Language Models",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 71
+    },
+    {
+      "paper_id": 1520,
+      "title": "Beyond Text: Optimizing RAG with Multimodal Inputs for Industrial Applications",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 65
+    },
+    {
+      "paper_id": 1524,
+      "title": "MuralAgent: Enhancing Ancient Mural Outpainting with RAG-Based Texts and Multimodal Integration",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3743679'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1526,
+      "title": "RiverEcho-2.0: A Real-Time Interactive System for Yellow River Culture via Enhanced MultiModal Document RAG",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 68
+    },
+    {
+      "paper_id": 1527,
+      "title": "MuRAG: Multimodal Retrieval-Augmented Generator for Open Question Answering over Images and Text",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 55
+    },
+    {
+      "paper_id": 1528,
+      "title": "FlashRAG: A Modular Toolkit for Efficient Retrieval-Augmented Generation Research",
+      "status": "indexed",
+      "page_count": 26,
+      "chunk_count": 115
+    },
+    {
+      "paper_id": 1514,
+      "title": "RAGAR, Your Falsehood Radar: RAG-Augmented Reasoning for Political Fact-Checking using Multimodal Large Language Models",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 59
+    },
+    {
+      "paper_id": 1531,
+      "title": "AlzheimerRAG: Multimodal Retrieval-Augmented Generation for Clinical Use Cases",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1530,
+      "title": "InvaderDefender: Multimodal recognition of invasive alien species via a large language model with vision-guided targeted RAG",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1532,
+      "title": "AlzheimerRAG: Multimodal Retrieval Augmented Generation for Clinical Use Cases using PubMed articles",
+      "status": "indexed",
+      "page_count": 22,
+      "chunk_count": 75
+    },
+    {
+      "paper_id": 1533,
+      "title": "Retrieving the unseen: temporal coherence and multimodal RAG",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1537,
+      "title": "Multimodal RAG Enhanced Visual Description",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3746252.3760826'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1536,
+      "title": "Youtube Multimodal Rag System",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1538,
+      "title": "M4-RAG: A Massive-Scale Multilingual Multi-Cultural Multimodal RAG",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 87
+    },
+    {
+      "paper_id": 1539,
+      "title": "A Systemic Evaluation of Multimodal RAG Privacy",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 73
+    },
+    {
+      "paper_id": 1540,
+      "title": "Improving Large Language Model Applications in the Medical and Nursing Domains With Retrieval-Augmented Generation: Scoping Review",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1542,
+      "title": "HierFinRAG—Hierarchical Multimodal RAG for Financial Document Understanding",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1544,
+      "title": "Concept-Enhanced Multimodal RAG: Towards Interpretable and Accurate Radiology Report Generation",
+      "status": "indexed",
+      "page_count": 33,
+      "chunk_count": 122
+    },
+    {
+      "paper_id": 1543,
+      "title": "MrM: Black-Box Membership Inference Attacks Against Multimodal RAG Systems",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 57
+    },
+    {
+      "paper_id": 1545,
+      "title": "Design of Multimodal RAG Architecture for Intelligent Mixed Reality",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 44
+    },
+    {
+      "paper_id": 1547,
+      "title": "Multimodal RAG using text and visual data",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 54
+    },
+    {
+      "paper_id": 1549,
+      "title": "Ask in Any Modality: A Comprehensive Survey on Multimodal Retrieval-Augmented Generation",
+      "status": "indexed",
+      "page_count": 34,
+      "chunk_count": 207
+    },
+    {
+      "paper_id": 1513,
+      "title": "FinRAGBench-V: A Benchmark for Multimodal RAG with Visual Citation in the Financial Domain",
+      "status": "indexed",
+      "page_count": 35,
+      "chunk_count": 99
+    },
+    {
+      "paper_id": 1550,
+      "title": "MrM: Black-Box Membership Inference Attacks against Multimodal RAG Systems",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 84
+    },
+    {
+      "paper_id": 1551,
+      "title": "UNIDOC-BENCH: A Unified Benchmark for Document-Centric Multimodal RAG",
+      "status": "indexed",
+      "page_count": 39,
+      "chunk_count": 112
+    },
+    {
+      "paper_id": 1557,
+      "title": "Provenance Analysis of Archaeological Artifacts via Multimodal RAG Systems",
+      "status": "indexed",
+      "page_count": 4,
+      "chunk_count": 19
+    },
+    {
+      "paper_id": 1558,
+      "title": "Multimodal RAG for Unstructured Data:Leveraging Modality-Aware Knowledge Graphs with Hybrid Retrieval",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 33
+    },
+    {
+      "paper_id": 1560,
+      "title": "Fine-Tuning MedGemma for Clinical Captioning to Enhance Multimodal RAG over Malaysia CPGs",
+      "status": "indexed",
+      "page_count": 6,
+      "chunk_count": 46
+    },
+    {
+      "paper_id": 1562,
+      "title": "PastPortals : AI Powered Multimodal RAG-Based Approach for Cultural Heritage Interpretation",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.irjmets.com/upload_newfiles/irjmets71200114580/paper_file/irjmets71200114580.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1566,
+      "title": "From Scenes to Elements: Multi-Granularity Evidence Retrieval for Verifiable Multimodal RAG",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1563,
+      "title": "A Machine Learning Application for Cattle Disease Detection using Multimodal RAG and LLM",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1570,
+      "title": "Automated Clinical Trial Data Analysis and Report Generation by Integrating Retrieval-Augmented Generation (RAG) and Large Language Model (LLM) Technologies",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1556,
+      "title": "A Multimodal RAG and ArXiv-Integrated Conversational Framework for Automated Research Discovery",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 52
+    },
+    {
+      "paper_id": 1574,
+      "title": "Multimodal RAG: Diagnosing and Bridging Urban-Rural Gaps in China's Outdated IT Textbooks",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1575,
+      "title": "LLM-Trader: A Multimodal RAG Approach for Generating Trading Decisions using LLMs",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.researchgate.net/doi/10.13140/RG.2.2.36393.15204'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1572,
+      "title": "ColourRAG: An Interactive and Explainable Multimodal RAG System for Human-AI Collaborative Colour Palette",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.ssrn.com/abstract=6539729'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1576,
+      "title": "ARIA: Adaptive Retrieval Intelligence Assistant -- A Multimodal RAG Framework for Domain-Specific Engineering Education",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 83
+    },
+    {
+      "paper_id": 1569,
+      "title": "Multimodal RAG AI for Antenna Geometry Reconstruction from Scientific Literature",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1579,
+      "title": "RAPTOR-AI for Disaster OODA Loop: Hierarchical Multimodal RAG with Experience-Driven Agentic Decision-Making",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 43
+    },
+    {
+      "paper_id": 1582,
+      "title": "A Multimodal RAG Framework for Housing Damage Assessment: Collaborative Optimization of Image Encoding and Policy Vector Retrieval",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/10.1145/3765416.3765463'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1586,
+      "title": "Design and Performance Analysis of Multimodal RAG Question-Answering Model for Domain-Specific PDF Documents",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1577,
+      "title": "Multimodal RAG for Financial Documents: BART-Based Financial Named Entity Recognition and Attention-based Table Parsing for Financial QA Enhancement",
+      "status": "indexed",
+      "page_count": 28,
+      "chunk_count": 76
+    },
+    {
+      "paper_id": 1604,
+      "title": "ECC Analyzer: Extracting Trading Signal from Earnings Conference Calls using Large Language Model for Stock Volatility Prediction",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3677052.3698689'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1587,
+      "title": "A Novel Foundation Model-Based Framework for Multimodal Retinal Age Prediction",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1605,
+      "title": "Demo: Soccer Information Retrieval Via Natural Queries using SoccerRAG",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 19
+    },
+    {
+      "paper_id": 1581,
+      "title": "Benchmarking Multimodal RAG through a Chart-based Document Question-Answering Generation Framework",
+      "status": "indexed",
+      "page_count": 36,
+      "chunk_count": 84
+    },
+    {
+      "paper_id": 1667,
+      "title": "Analysis of regions of RAG-2 important for V(D)J recombination",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://academic.oup.com/nar/article-pdf/22/10/1810/4079860/22-10-1810.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1670,
+      "title": "Evolution of RAG-1 in Polyploid Clawed Frogs",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://academic.oup.com/mbe/article-pdf/22/5/1193/6314561/msi104.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1610,
+      "title": "Sparse Attention Combined with RAG Technology for Financial Data Analysis",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1672,
+      "title": "Expression of recombination activating genes (RAG-1 and RAG-2) in Epstein-Barr virus-bearing B cells [see comments]",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://ashpublications.org/blood/article-pdf/85/5/1289/615239/1289.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1673,
+      "title": "Regulation of mTORC1 by the Rag GTPases",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://portlandpress.com/biochemsoctrans/article-pdf/doi/10.1042/BST20210038/944404/bst-2021-0038c.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1674,
+      "title": "Nociceptor Translational Profiling Reveals the Ragulator-Rag GTPase Complex as a Critical Generator of Neuropathic Pain",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.jneurosci.org/content/jneuro/39/3/393.full.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1675,
+      "title": "Bone Marrow Microenvironmental Changes Underlie Reduced RAG-mediated Recombination and B Cell Generation in Aged Mice",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://rupress.org/jem/article-pdf/200/4/411/1151749/jem2004411.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1671,
+      "title": "Maximizing RAG efficiency: A comparative analysis of RAG methods",
+      "status": "indexed",
+      "page_count": 25,
+      "chunk_count": 103
+    },
+    {
+      "paper_id": 1677,
+      "title": "QA-RAG: Exploring LLM Reliance on External Knowledge",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1679,
+      "title": "A complex of RAG-1 and RAG-2 proteins persists on DNA after single- strand cleavage at V(D)J recombination signal sequences",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://academic.oup.com/nar/article-pdf/25/7/1375/6224303/25-7-1375.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1676,
+      "title": "RAG vs Fine-tuning: Pipelines, Tradeoffs, and a Case Study on Agriculture",
+      "status": "indexed",
+      "page_count": 33,
+      "chunk_count": 149
+    },
+    {
+      "paper_id": 1666,
+      "title": "What makes a RAG regeneration associated?",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 106
+    },
+    {
+      "paper_id": 1681,
+      "title": "C9orf72 associates with inactive Rag GTPases and regulates mTORC1‐mediated autophagosomal and lysosomal biogenesis",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/acel.13126'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1680,
+      "title": "Generation of RAG 1- and 2-deficient rabbits by embryo microinjection of TALENs",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=\"utf-8\""
+    },
+    {
+      "paper_id": 1687,
+      "title": "RAFT: Adapting Language Model to Domain Specific RAG",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 52
+    },
+    {
+      "paper_id": 1684,
+      "title": "Emerging trends: a gentle introduction to RAG",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 51
+    },
+    {
+      "paper_id": 1691,
+      "title": "Gfi1b negatively regulates <i>Rag</i> expression directly and via the repression of <i>FoxO1</i>",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'http://jem.rupress.org/content/jem/209/1/187.full.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1688,
+      "title": "The Cleavage Efficiency of the Human Immunoglobulin Heavy Chain VH Elements by the RAG Complex",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1683,
+      "title": "A RAG Chatbot for Precision Medicine of Multiple Myeloma",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 61
+    },
+    {
+      "paper_id": 1692,
+      "title": "Driving sustainable energy transitions with a multi-source RAG-LLM system",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1695,
+      "title": "MK5 activates <i>Rag</i> transcription via Foxo1 in developing B cells",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1694,
+      "title": "Vul-RAG: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 96
+    },
+    {
+      "paper_id": 1698,
+      "title": "Reinforcement Learning for Optimizing RAG for Domain Chatbots",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 42
+    },
+    {
+      "paper_id": 1702,
+      "title": "The Chronicles of RAG: The Retriever, the Chunk and the Generator",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 56
+    },
+    {
+      "paper_id": 1703,
+      "title": "IR-RAG @ SIGIR24: Information Retrieval's Role in RAG Systems",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3626772.3657984?download=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1700,
+      "title": "Conditional RAG-1 Mutants Block the Hairpin Formation Step of V(D)J Recombination",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1705,
+      "title": "Transposon mutagenesis in Acinetobacter calcoaceticus RAG-1",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1704,
+      "title": "Efficiency-Driven Custom Chatbot Development: Unleashing LangChain, RAG, and Performance-Optimized LLM Fusion",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 74
+    },
+    {
+      "paper_id": 1697,
+      "title": "A fine-tuning enhanced RAG system with quantized influence measure as AI judge",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 114
+    },
+    {
+      "paper_id": 1707,
+      "title": "Legal Query RAG",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1706,
+      "title": "Modular RAG: Transforming RAG Systems into LEGO-like Reconfigurable Frameworks",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 101
+    },
+    {
+      "paper_id": 1709,
+      "title": "Summary of a Haystack: A Challenge to Long-Context LLMs and RAG Systems",
+      "status": "indexed",
+      "page_count": 19,
+      "chunk_count": 105
+    },
+    {
+      "paper_id": 1711,
+      "title": "The Interplay Between Chromatin Architecture and Lineage-Specific Transcription Factors and the Regulation of Rag Gene Expression",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 81
+    },
+    {
+      "paper_id": 1714,
+      "title": "RQ-RAG: Learning to Refine Queries for Retrieval Augmented Generation",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 59
+    },
+    {
+      "paper_id": 1713,
+      "title": "PubMed Retrieval with RAG Techniques",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1716,
+      "title": "Different developmental arrest points in RAG-2 -/- and SCID thymocytes on two genetic backgrounds: developmental choices and cell death mechanisms before TCR gene rearrangement",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1715,
+      "title": "A Comprehensive Survey of Retrieval-Augmented Generation (RAG): Evolution, Current Landscape and Future Directions",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 65
+    },
+    {
+      "paper_id": 1710,
+      "title": "IDAS: Intelligent Driving Assistance System Using RAG",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1719,
+      "title": "Financial Analysis: Intelligent Financial Data Analysis System Based on LLM-RAG",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 32
+    },
+    {
+      "paper_id": 1720,
+      "title": "Stochastic RAG: End-to-End Retrieval-Augmented Generation through Expected Utility Maximization",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3626772.3657923?download=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1722,
+      "title": "KG-RAG: Bridging the Gap Between Knowledge and Creativity",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 61
+    },
+    {
+      "paper_id": 1721,
+      "title": "Exploring generative AI in higher education: a RAG system to enhance student engagement with scientific literature",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1724,
+      "title": "From RAG to QA-RAG: Integrating Generative AI for Pharmaceutical Regulatory Compliance Process",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 59
+    },
+    {
+      "paper_id": 1725,
+      "title": "Don't Do RAG: When Cache-Augmented Generation is All You Need for Knowledge Tasks",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3701716.3715490'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1723,
+      "title": "Biochemical activity of RAGs is impeded by Dolutegravir, an HIV integrase inhibitor",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 49
+    },
+    {
+      "paper_id": 1727,
+      "title": "CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/10.1145/3689031.3696098'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1718,
+      "title": "A survey on retrieval-augmentation generation (RAG) models for healthcare applications",
+      "status": "indexed",
+      "page_count": 77,
+      "chunk_count": 372
+    },
+    {
+      "paper_id": 1726,
+      "title": "M-RAG: Reinforcing Large Language Model Performance through Retrieval-Augmented Generation with Multiple Partitions",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 70
+    },
+    {
+      "paper_id": 1730,
+      "title": "Chimeric IgH-TCRα/δ translocations in T lymphocytes mediated by RAG",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.tandfonline.com/doi/pdf/10.4161/cc.8.15.9085?needAccess=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1729,
+      "title": "Rag Defects and Thymic Stroma: Lessons from Animal Models",
+      "status": "indexed",
+      "page_count": 6,
+      "chunk_count": 39
+    },
+    {
+      "paper_id": 1728,
+      "title": "Nonamer dependent RAG cleavage at CpGs can explain mechanism of chromosomal translocations associated to lymphoid cancers",
+      "status": "indexed",
+      "page_count": 42,
+      "chunk_count": 184
+    },
+    {
+      "paper_id": 1731,
+      "title": "MultiHop-RAG: Benchmarking Retrieval-Augmented Generation for Multi-Hop Queries",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 60
+    },
+    {
+      "paper_id": 1734,
+      "title": "RAGs and BUGS: An alliance for autoimmunity",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.tandfonline.com/doi/pdf/10.1080/19490976.2016.1228517?needAccess=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1736,
+      "title": "Decoding the mind: A RAG-LLM on ICD-11 for decision support in psychology",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1733,
+      "title": "Enhancing RAG Performance Through Chunking and Text Splitting Techniques",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 25
+    },
+    {
+      "paper_id": 1737,
+      "title": "Business-RAG: Information Extraction for Business Insights",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1740,
+      "title": "Enhancing LLM Factual Accuracy with RAG to Counter Hallucinations: A Case Study on Domain-Specific Queries in Private Knowledge-Bases",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 46
+    },
+    {
+      "paper_id": 1732,
+      "title": "Enhancing Health Information Retrieval with RAG by prioritizing topical relevance and factual accuracy",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 81
+    },
+    {
+      "paper_id": 1738,
+      "title": "Clinical, Immunological, and Molecular Variability of RAG Deficiency: A Retrospective Analysis of 22 RAG Patients",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 66
+    },
+    {
+      "paper_id": 1744,
+      "title": "Old IR Methods Meet RAG",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/10.1145/3626772.3657935'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1743,
+      "title": "Innovative Cell-Based Therapies and Conditioning to Cure RAG Deficiency",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 65
+    },
+    {
+      "paper_id": 1746,
+      "title": "Evaluating Adherence to Canadian Radiology Guidelines for Incidental Hepatobiliary Findings Using RAG-Enabled LLMs",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://journals.sagepub.com/doi/pdf/10.1177/08465371251323124'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1758,
+      "title": "Single cell multi-omics analysis reveals novel roles for DNA methylation in sensory neuron injury responses",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.biorxiv.org/content/biorxiv/early/2019/03/18/572446.full.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1742,
+      "title": "Astute RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models",
+      "status": "indexed",
+      "page_count": 19,
+      "chunk_count": 69
+    },
+    {
+      "paper_id": 1764,
+      "title": "Low-Rank Adaptation of Large Language Model Rescoring for Parameter-Efficient Speech Recognition",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 41
+    },
+    {
+      "paper_id": 1765,
+      "title": "Differentially Private Low-Rank Adaptation of Large Language Model Using Federated Learning",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3682068'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1767,
+      "title": "Mix-of-Show: Decentralized Low-Rank Adaptation for Multi-Concept Customization of Diffusion Models",
+      "status": "failed",
+      "error": "PDF 파일이 너무 커서 가져올 수 없습니다."
+    },
+    {
+      "paper_id": 1768,
+      "title": "LoRA+: Efficient Low Rank Adaptation of Large Models",
+      "status": "indexed",
+      "page_count": 24,
+      "chunk_count": 95
+    },
+    {
+      "paper_id": 1771,
+      "title": "Transfer Learning in Physics‐Informed Neurals Networks: Full Fine‐Tuning, Lightweight Fine‐Tuning, and Low‐Rank Adaptation",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/msd2.70030'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1745,
+      "title": "RaFe: Ranking Feedback Improves Query Rewriting for RAG",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 87
+    },
+    {
+      "paper_id": 1772,
+      "title": "QA-LoRA: Quantization-Aware Low-Rank Adaptation of Large Language Models",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 71
+    },
+    {
+      "paper_id": 1766,
+      "title": "MiLoRA: Efficient Mixture of Low-Rank Adaptation for Large Language Models Fine-tuning",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 63
+    },
+    {
+      "paper_id": 1776,
+      "title": "Structure-Aware Low-Rank Adaptation for Parameter-Efficient Fine-Tuning",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1775,
+      "title": "Mixture-of-Subspaces in Low-Rank Adaptation",
+      "status": "failed",
+      "error": "Server disconnected without sending a response."
+    },
+    {
+      "paper_id": 1779,
+      "title": "Lightweight Low-Rank Adaptation Vision Transformer Framework for Cervical Cancer Detection and Cervix Type Classification",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1774,
+      "title": "ALoRA: Allocating Low-Rank Adaptation for Fine-tuning Large Language Models",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 92
+    },
+    {
+      "paper_id": 1781,
+      "title": "AI-Assisted Inheritance of Qinghua Porcelain Cultural Genes and Sustainable Design Using Low-Rank Adaptation and Stable Diffusion",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1782,
+      "title": "Modify Mistral Large Performance with Low-Rank Adaptation (LoRA) on the BIG-Bench Dataset",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 59
+    },
+    {
+      "paper_id": 1789,
+      "title": "The Expressive Power of Low-Rank Adaptation",
+      "status": "indexed",
+      "page_count": 46,
+      "chunk_count": 163
+    },
+    {
+      "paper_id": 1790,
+      "title": "Channel-Aware Low-Rank Adaptation in Time Series Forecasting",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/10.1145/3627673.3679884'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1786,
+      "title": "MTL-LoRA: Low-Rank Adaptation for Multi-Task Learning",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 50
+    },
+    {
+      "paper_id": 1792,
+      "title": "Low-Rank Adaptation for Foundation Models: A Comprehensive Review",
+      "status": "indexed",
+      "page_count": 23,
+      "chunk_count": 171
+    },
+    {
+      "paper_id": 1793,
+      "title": "FLoCoRA: Federated Learning Compression with Low-Rank Adaptation",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 34
+    },
+    {
+      "paper_id": 1794,
+      "title": "AutoLoRA: Automatically Tuning Matrix Ranks in Low-Rank Adaptation Based on Meta Learning",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 58
+    },
+    {
+      "paper_id": 1795,
+      "title": "QDyLoRA: Quantized Dynamic Low-Rank Adaptation for Efficient Large Language Model Tuning",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 32
+    },
+    {
+      "paper_id": 1788,
+      "title": "LoRA-NIR: Low-Rank Adaptation of Vision Transformers for Remote Sensing With Near-Infrared Imagery",
+      "status": "failed",
+      "error": "Server error '500 Internal Server Error' for url 'https://hdl.handle.net/11511/111679'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+    },
+    {
+      "paper_id": 1796,
+      "title": "LoRA-GA: Low-Rank Adaptation with Gradient Approximation",
+      "status": "indexed",
+      "page_count": 19,
+      "chunk_count": 63
+    },
+    {
+      "paper_id": 1791,
+      "title": "Low-Rank Adaptation for Multilingual Summarization: An Empirical Study",
+      "status": "indexed",
+      "page_count": 27,
+      "chunk_count": 139
+    },
+    {
+      "paper_id": 1798,
+      "title": "Enhanced Retrieval-Augmented Generation Using Low-Rank Adaptation",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1803,
+      "title": "Bactrian-X: Multilingual Replicable Instruction-Following Models with Low-Rank Adaptation",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 90
+    },
+    {
+      "paper_id": 1799,
+      "title": "Low-Rank Adaptation of Pre-Trained Large Vision Models for Improved Lung Nodule Malignancy Classification",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1804,
+      "title": "Low-rank Adaptation Method for Wav2vec2-based Fake Audio Detection",
+      "status": "failed",
+      "error": "'utf-8' codec can't encode character '\\ud835' in position 243: surrogates not allowed"
+    },
+    {
+      "paper_id": 1805,
+      "title": "Federated Low-Rank Adaptation for Foundation Models: A Survey",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 66
+    },
+    {
+      "paper_id": 1808,
+      "title": "AFLoRA: Adaptive Freezing of Low Rank Adaptation in Parameter Efficient Fine-Tuning of Large Models",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 34
+    },
+    {
+      "paper_id": 1816,
+      "title": "Implementation of a Whisper Architecture-Based Turkish Automatic Speech Recognition (ASR) System and Evaluation of the Effect of Fine-Tuning with a Low-Rank Adaptation (LoRA) Adapter on Its Performance",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1814,
+      "title": "CoLA: Collaborative Low-Rank Adaptation",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 89
+    },
+    {
+      "paper_id": 1819,
+      "title": "Continual Learning with Low Rank Adaptation",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 38
+    },
+    {
+      "paper_id": 1817,
+      "title": "LoRA-XS: Low-Rank Adaptation with Extremely Small Number of Parameters",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 1823,
+      "title": "Batched Low-Rank Adaptation of Foundation Models",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 71
+    },
+    {
+      "paper_id": 1828,
+      "title": "PepDoRA: A Unified Peptide Language Model via Weight-Decomposed Low-Rank Adaptation",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 39
+    },
+    {
+      "paper_id": 1830,
+      "title": "FLoRA: Federated Fine-Tuning Large Language Models with Heterogeneous Low-Rank Adaptations",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 59
+    },
+    {
+      "paper_id": 1797,
+      "title": "Low-rank adaptation for edge AI",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 69
+    },
+    {
+      "paper_id": 1829,
+      "title": "RoseLoRA: Row and Column-wise Sparse Low-rank Adaptation of Pre-trained Language Model for Knowledge Editing and Fine-tuning",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 59
+    },
+    {
+      "paper_id": 1831,
+      "title": "Motion Style Transfer: Modular Low-Rank Adaptation for Deep Motion Forecasting",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 66
+    },
+    {
+      "paper_id": 1833,
+      "title": "Low-Rank Adaptation for Multilingual Summarization: An Empirical Study",
+      "status": "indexed",
+      "page_count": 27,
+      "chunk_count": 139
+    },
+    {
+      "paper_id": 1832,
+      "title": "A concise analysis of low-rank adaptation",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 31
+    },
+    {
+      "paper_id": 1834,
+      "title": "Flexora: Flexible Low-Rank Adaptation for Large Language Models",
+      "status": "indexed",
+      "page_count": 40,
+      "chunk_count": 159
+    },
+    {
+      "paper_id": 1840,
+      "title": "BiLoRA: A Bi-level Optimization Framework for Overfitting-Resilient Low-Rank Adaptation of Large Pre-trained Models",
+      "status": "failed",
+      "error": "'utf-8' codec can't encode character '\\ud835' in position 657: surrogates not allowed"
+    },
+    {
+      "paper_id": 1837,
+      "title": "Zero-Shot Cross-Domain Dialogue State Tracking via Dual Low-Rank Adaptation",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 98
+    },
+    {
+      "paper_id": 1843,
+      "title": "Towards Robust and Efficient Federated Low-Rank Adaptation with Heterogeneous Clients",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 60
+    },
+    {
+      "paper_id": 1844,
+      "title": "OLoRA: Orthonormal Low-Rank Adaptation of Large Language Models",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 43
+    },
+    {
+      "paper_id": 1846,
+      "title": "Physics-Guided Language Model Via Low-Rank Adaptation for Path Loss Prediction",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1842,
+      "title": "LoRA-Adv: Boosting Text Classification in Large Language Models Through Adversarial Low-Rank Adaptations",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 1835,
+      "title": "Enhancing Low-Rank Adaptation with Recoverability-Based Reinforcement Pruning for Object Counting",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 48
+    },
+    {
+      "paper_id": 1850,
+      "title": "INT2.1: Towards Fine-Tunable Quantized Large Language Models with Error Correction through Low-Rank Adaptation",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 83
+    },
+    {
+      "paper_id": 1848,
+      "title": "PRILoRA: Pruned and Rank-Increasing Low-Rank Adaptation",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 53
+    },
+    {
+      "paper_id": 1852,
+      "title": "Time-LlaMA: Adapting Large Language Models for Time Series Modeling via Dynamic Low-rank Adaptation",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 56
+    },
+    {
+      "paper_id": 1854,
+      "title": "LoRA-XS: Low-Rank Adaptation with Extremely Small Number of Parameters",
+      "status": "indexed",
+      "page_count": 29,
+      "chunk_count": 115
+    },
+    {
+      "paper_id": 1855,
+      "title": "Knit-FLUX: Simulation of Knitted Fabric Images Based on Low-Rank Adaptation of Diffusion Models",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1856,
+      "title": "CoLoRA: Continuous low-rank adaptation for reduced implicit neural modeling of parameterized partial differential equations",
+      "status": "indexed",
+      "page_count": 19,
+      "chunk_count": 97
+    },
+    {
+      "paper_id": 1859,
+      "title": "NoRA: Nested Low-Rank Adaptation for Efficient Fine-Tuning Large Models",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 46
+    },
+    {
+      "paper_id": 1861,
+      "title": "Computational Limits of Low-Rank Adaptation (LoRA) Fine-Tuning for Transformer Models",
+      "status": "indexed",
+      "page_count": 37,
+      "chunk_count": 116
+    },
+    {
+      "paper_id": 1862,
+      "title": "Enhancing Adversarial Robustness of Vision-Language Models through Low-Rank Adaptation",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/10.1145/3731715.3733324'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1866,
+      "title": "FinLoRA: Finetuning Quantized Financial Large Language Models Using Low-Rank Adaptation",
+      "status": "indexed",
+      "page_count": 6,
+      "chunk_count": 29
+    },
+    {
+      "paper_id": 1867,
+      "title": "SaLoRA: Safety-Alignment Preserved Low-Rank Adaptation",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 60
+    },
+    {
+      "paper_id": 1870,
+      "title": "Efficient Fine-Tuning with Low-Rank Adaptation for Large-Scale AI Models",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.ssrn.com/abstract=5173161'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1868,
+      "title": "DyLoRA: Parameter Efficient Tuning of Pre-trained Models using Dynamic Search-Free Low-Rank Adaptation",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 58
+    },
+    {
+      "paper_id": 1878,
+      "title": "A Generative Artificial Intelligence Using Multilingual Large Language Models for ChatGPT Applications",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1915,
+      "title": "TAIL: Task-specific Adapters for Imitation Learning with Large Pretrained Models",
+      "status": "indexed",
+      "page_count": 24,
+      "chunk_count": 113
+    },
+    {
+      "paper_id": 1932,
+      "title": "Better Question-Answering Models on a Budget",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 18
+    },
+    {
+      "paper_id": 1883,
+      "title": "UniTSA: A Universal Reinforcement Learning Framework for V2X Traffic Signal Control",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 82
+    },
+    {
+      "paper_id": 1960,
+      "title": "Customising General Large Language Models for Specialised Emotion Recognition Tasks",
+      "status": "failed",
+      "error": "'utf-8' codec can't encode character '\\ud835' in position 332: surrogates not allowed"
+    },
+    {
+      "paper_id": 1853,
+      "title": "RST-LoRA: A Discourse-Aware Low-Rank Adaptation for Long Document Abstractive Summarization",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 105
+    },
+    {
+      "paper_id": 1980,
+      "title": "HeLoRA: LoRA-heterogeneous Federated Fine-tuning for Foundation Models",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/10.1145/3723877'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1937,
+      "title": "TriplePlay: Enhancing Federated Learning with CLIP for Non-IID Data and Resource Efficiency",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 49
+    },
+    {
+      "paper_id": 1982,
+      "title": "Accurate LoRA-Finetuning Quantization of LLMs via Information Retention",
+      "status": "indexed",
+      "page_count": 19,
+      "chunk_count": 83
+    },
+    {
+      "paper_id": 1983,
+      "title": "Heterogeneous LoRA for Federated Fine-tuning of On-Device Foundation Models",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 98
+    },
+    {
+      "paper_id": 1988,
+      "title": "One-for-All: Generalized LoRA for Parameter-Efficient Fine-tuning",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 69
+    },
+    {
+      "paper_id": 1986,
+      "title": "Longitudinal determination of resilience in humans to identify mechanisms of resilience to modern-life stressors: the longitudinal resilience assessment (LORA) study",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 96
+    },
+    {
+      "paper_id": 1989,
+      "title": "LCM-LoRA: A Universal Stable-Diffusion Acceleration Module",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 26
+    },
+    {
+      "paper_id": 1984,
+      "title": "Grape Leaf Diseases Identification System Using Convolutional Neural Networks and LoRa Technology",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 72
+    },
+    {
+      "paper_id": 1992,
+      "title": "Enhancing the Digital Inheritance and Development of Chinese Intangible Cultural Heritage Paper-Cutting Through Stable Diffusion LoRA Models",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1993,
+      "title": "X-LoRA: Mixture of low-rank adapter experts, a flexible framework for large language models with applications in protein mechanics and molecular design",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://pubs.aip.org/aip/aml/article-pdf/doi/10.1063/5.0203126/19964043/026119_1_5.0203126.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1994,
+      "title": "OrchLoc: In-Orchard Localization via a Single LoRa Gateway and Generative Diffusion Model-based Fingerprinting",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3643832.3661876'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1995,
+      "title": "ChirpTransformer: Versatile LoRa Encoding for Low-power Wide-area IoT",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3643832.3661861'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 1997,
+      "title": "AI-Assisted Restoration of Yangshao Painted Pottery Using LoRA and Stable Diffusion",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 1991,
+      "title": "LoRA Learns Less and Forgets Less",
+      "status": "indexed",
+      "page_count": 39,
+      "chunk_count": 119
+    },
+    {
+      "paper_id": 2000,
+      "title": "S-LoRA: Serving Thousands of Concurrent LoRA Adapters",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 88
+    },
+    {
+      "paper_id": 2003,
+      "title": "jina-embeddings-v3: Multilingual Embeddings With Task LoRA",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 88
+    },
+    {
+      "paper_id": 2004,
+      "title": "A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 43
+    },
+    {
+      "paper_id": 1999,
+      "title": "Continual Diffusion: Continual Customization of Text-to-Image Diffusion with C-LoRA",
+      "status": "indexed",
+      "page_count": 23,
+      "chunk_count": 99
+    },
+    {
+      "paper_id": 2008,
+      "title": "Combining LoRA to GPT-Neo to Reduce Large Language Model Hallucination",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 46
+    },
+    {
+      "paper_id": 2005,
+      "title": "MELO: Enhancing Model Editing with Neuron-Indexed Dynamic LoRA",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 49
+    },
+    {
+      "paper_id": 2006,
+      "title": "Multimodal Instruction Tuning with Conditional Mixture of LoRA",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 65
+    },
+    {
+      "paper_id": 2009,
+      "title": "GPT-Neo with LoRA for Better Medical Knowledge Performance on MultiMedQA Dataset",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 57
+    },
+    {
+      "paper_id": 2013,
+      "title": "Convolution Meets LoRA: Parameter Efficient Finetuning for Segment Anything Model",
+      "status": "indexed",
+      "page_count": 25,
+      "chunk_count": 97
+    },
+    {
+      "paper_id": 2016,
+      "title": "ESMBind and QBind: LoRA, QLoRA, and ESM-2 for Predicting Binding Sites and Post Translational Modification",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.biorxiv.org/content/biorxiv/early/2023/11/14/2023.11.13.566930.full.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2018,
+      "title": "Domain Targeted Synthetic Plant Style Transfer using Stable Diffusion, LoRA and ControlNet",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://nottingham-repository.worktribe.com/preview/46470024/CVPR_Workshop_Paper___Smaller_filesize.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2015,
+      "title": "LoRA-FA: Efficient and Effective Low Rank Representation Fine-tuning",
+      "status": "indexed",
+      "page_count": 25,
+      "chunk_count": 92
+    },
+    {
+      "paper_id": 2014,
+      "title": "LoRA Meets Dropout under a Unified Framework",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 65
+    },
+    {
+      "paper_id": 2022,
+      "title": "LoRA Dropout as a Sparsity Regularizer for Overfitting Control",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 72
+    },
+    {
+      "paper_id": 2023,
+      "title": "LoRA Fusion: Enhancing Image Generation",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2019,
+      "title": "LoRA-Flow: Dynamic LoRA Fusion for Large Language Models in Generative Tasks",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 56
+    },
+    {
+      "paper_id": 2026,
+      "title": "Bi‐ <scp>LORA</scp> : A Vision‐Language Approach for Synthetic Image Detection",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/exsy.13829'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2024,
+      "title": "HydraLoRA: An Asymmetric LoRA Architecture for Efficient Fine-Tuning",
+      "status": "failed",
+      "error": "'utf-8' codec can't encode characters in position 310-311: surrogates not allowed"
+    },
+    {
+      "paper_id": 2027,
+      "title": "Optimizing Large Language Models with an Enhanced LoRA Fine-Tuning Algorithm for Efficiency and Robustness in NLP Tasks",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 31
+    },
+    {
+      "paper_id": 2029,
+      "title": "Improving LoRA in Privacy-preserving Federated Learning",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 77
+    },
+    {
+      "paper_id": 2030,
+      "title": "LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition",
+      "status": "indexed",
+      "page_count": 22,
+      "chunk_count": 82
+    },
+    {
+      "paper_id": 2028,
+      "title": "Personalized LoRA for Human-Centered Text Understanding",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 49
+    },
+    {
+      "paper_id": 2031,
+      "title": "A Low-Density Parity-Check Coding Scheme for LoRa Networking",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3665928'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2032,
+      "title": "LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 48
+    },
+    {
+      "paper_id": 2033,
+      "title": "Output Manipulation via LoRA for Generative AI",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 2034,
+      "title": "LoRA-drop: Efficient LoRA Parameter Pruning based on Output Evaluation",
+      "status": "failed",
+      "error": "'utf-8' codec can't encode character '\\ud835' in position 686: surrogates not allowed"
+    },
+    {
+      "paper_id": 2035,
+      "title": "LoRA Land: 310 Fine-tuned LLMs that Rival GPT-4, A Technical Report",
+      "status": "indexed",
+      "page_count": 27,
+      "chunk_count": 96
+    },
+    {
+      "paper_id": 2036,
+      "title": "Punica: Multi-Tenant LoRA Serving",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 70
+    },
+    {
+      "paper_id": 2039,
+      "title": "LoRA-SP: streamlined partial parameter adaptation for resource efficient fine-tuning of large language models",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 40
+    },
+    {
+      "paper_id": 2040,
+      "title": "Dynamic Adaptation of LoRA Fine-Tuning for Efficient and Task-Specific Optimization of Large Language Models",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/10.1145/3730436.3730456'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2041,
+      "title": "LoRA ensembles for large language model fine-tuning",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 63
+    },
+    {
+      "paper_id": 2042,
+      "title": "LoRA-LiteE: A Computationally Efficient Framework for Chatbot Preference-Tuning",
+      "status": "indexed",
+      "page_count": 6,
+      "chunk_count": 43
+    },
+    {
+      "paper_id": 2044,
+      "title": "A Note on LoRA",
+      "status": "indexed",
+      "page_count": 6,
+      "chunk_count": 27
+    },
+    {
+      "paper_id": 2045,
+      "title": "Enhanced BLIP-2 Optimization Using LoRA for Generating Dashcam Captions",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2037,
+      "title": "LoraRetriever: Input-Aware LoRA Retrieval and Composition for Mixed Tasks in the Wild",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 82
+    },
+    {
+      "paper_id": 2046,
+      "title": "Analyzing LLAMA3 Performance on Classification Task Using LoRA and QLoRA Techniques",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2047,
+      "title": "Research on indoor multi-floor positioning method based on LoRa",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 2050,
+      "title": "LoRA fine-tuning of Llama3 large model for intelligent fishery field",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 63
+    },
+    {
+      "paper_id": 2051,
+      "title": "ZipLoRA: Any Subject in Any Style by Effectively Merging LoRAs",
+      "status": "failed",
+      "error": "PDF 파일이 너무 커서 가져올 수 없습니다."
+    },
+    {
+      "paper_id": 2048,
+      "title": "MLAS-LoRA: Language-Aware Parameters Detection and LoRA-Based Knowledge Transfer for Multilingual Machine Translation",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 75
+    },
+    {
+      "paper_id": 2053,
+      "title": "Chain of LoRA: Efficient Fine-tuning of Language Models via Residual Learning",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 45
+    },
+    {
+      "paper_id": 2055,
+      "title": "LLaVA-MoLE: Sparse Mixture of LoRA Experts for Mitigating Data Conflicts in Instruction Finetuning MLLMs",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 57
+    },
+    {
+      "paper_id": 2057,
+      "title": "CE-LoRA: Computation-Efficient LoRA Fine-Tuning for Language Models",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 59
+    },
+    {
+      "paper_id": 2059,
+      "title": "Fine-Tuning Transformers Efficiently: A Survey on LoRA and Its Impact",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 79
+    },
+    {
+      "paper_id": 2060,
+      "title": "Mixture of LoRA Experts",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 57
+    },
+    {
+      "paper_id": 2062,
+      "title": "AI-Driven Biophilic Façade Design for Senior Multi-Family Housing Using LoRA and Stable Diffusion",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2063,
+      "title": "Higher Layers Need More LoRA Experts",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 57
+    },
+    {
+      "paper_id": 2064,
+      "title": "Token-Level Adaptation of LoRA Adapters for Downstream Task Generalization",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3639592.3639615'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2065,
+      "title": "In-Context Meta LoRA Generation",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 54
+    },
+    {
+      "paper_id": 2066,
+      "title": "Toward Low-Resource Languages Machine Translation: A Language-Specific Fine-Tuning With LoRA for Specialized Large Language Models",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 2054,
+      "title": "Boosting Rare Scenario Perception in Autonomous Driving: An Adaptive Approach With MoEs and LoRA",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 102
+    },
+    {
+      "paper_id": 2068,
+      "title": "LoRA-Based Pattern Generation for Yi Ethnic Embroidery Heritage Preservation",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3698061.3726964'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2069,
+      "title": "LLaMA-LoRA Neural Prompt Engineering: A Deep Tuning Framework for Automatically Generating Chinese Text Logical Reasoning Thinking Chains",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://direct.mit.edu/dint/article-pdf/doi/10.1162/dint_a_00251/2362108/dint_a_00251.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2071,
+      "title": "Improving Quality-of-Service in LoRa Low-Power Wide-Area Networks through Optimized Radio Resource Management",
+      "status": "indexed",
+      "page_count": 24,
+      "chunk_count": 77
+    },
+    {
+      "paper_id": 2072,
+      "title": "pFedLoRA: Model-Heterogeneous Personalized Federated Learning with LoRA Tuning",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 67
+    },
+    {
+      "paper_id": 2067,
+      "title": "Investigating translation for Indic languages with BLOOMZ-3b through prompting and LoRA fine-tuning",
+      "status": "indexed",
+      "page_count": 22,
+      "chunk_count": 113
+    },
+    {
+      "paper_id": 2073,
+      "title": "Multi-LoRA Composition for Image Generation",
+      "status": "indexed",
+      "page_count": 22,
+      "chunk_count": 88
+    },
+    {
+      "paper_id": 2076,
+      "title": "MoLoRa: Intelligent Mobile Antenna System for Enhanced LoRa Reception in Urban Environments",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/10.1145/3715014.3722075'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2077,
+      "title": "Enhancing LoRa Reception with Generative Models: Channel-Aware Denoising of LoRaPHY Signals",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3666025.3699354'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2074,
+      "title": "LoRA vs Full Fine-tuning: An Illusion of Equivalence",
+      "status": "indexed",
+      "page_count": 29,
+      "chunk_count": 109
+    },
+    {
+      "paper_id": 2088,
+      "title": "DiffusionLight: Light Probes for Free by Painting a Chrome Ball",
+      "status": "failed",
+      "error": "PDF 파일이 너무 커서 가져올 수 없습니다."
+    },
+    {
+      "paper_id": 2085,
+      "title": "LLM-Pruner: On the Structural Pruning of Large Language Models",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 91
+    },
+    {
+      "paper_id": 2089,
+      "title": "Gradient Weight-normalized Low-rank Projection for Efficient LLM Training",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2113,
+      "title": "Customizing Text-to-Image Models with a Single Image Pair",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3680528.3687642'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2126,
+      "title": "DiffTransfer: A Person Portrait Style Transfer Method Based on Stable Diffusion",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2134,
+      "title": "E-commerce Sentiment Analysis Using Fine-tuned LLaMA3 Models: A QLoRA - based Approach",
+      "status": "indexed",
+      "page_count": 6,
+      "chunk_count": 23
+    },
+    {
+      "paper_id": 2110,
+      "title": "SISTEM MONITORING UJI KONDISI MOTOR AC 3 FASA MENGGUNAKAN LoRa",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 23
+    },
+    {
+      "paper_id": 2137,
+      "title": "Can Post-Training Quantization Benefit from an Additional QLoRA Integration?",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 45
+    },
+    {
+      "paper_id": 2136,
+      "title": "ABSTRACTIVE SUMMARIZATION OF INDIAN LEGAL DOCUMENTS USING T5 &amp; QLoRA",
+      "status": "indexed",
+      "page_count": 3,
+      "chunk_count": 16
+    },
+    {
+      "paper_id": 2138,
+      "title": "Fine-Tuning a Local LLM for Thermoelectric Generators with QLoRA: From Generalist to Specialist",
+      "status": "indexed",
+      "page_count": 26,
+      "chunk_count": 91
+    },
+    {
+      "paper_id": 2141,
+      "title": "Generating from AMRs into High and Low-Resource Languages using Phylogenetic Knowledge and Hierarchical QLoRA Training (HQL)",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 57
+    },
+    {
+      "paper_id": 2139,
+      "title": "Speaker Attribution in German Parliamentary Debates with QLoRA-adapted Large Language Models",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 41
+    },
+    {
+      "paper_id": 2145,
+      "title": "Clinical Camel: An Open Expert-Level Medical Language Model with Dialogue-Based Knowledge Encoding",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 44
+    },
+    {
+      "paper_id": 2146,
+      "title": "Generative AI in cybersecurity: A comprehensive review of LLM applications and vulnerabilities",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 2144,
+      "title": "AutoRE: Document-Level Relation Extraction with Large Language Models",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 44
+    },
+    {
+      "paper_id": 2147,
+      "title": "GeoCode-GPT: A large language model for geospatial code generation",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 2020,
+      "title": "AlignTrack: Push the SNR Limit of LoRa Collision Decoding",
+      "status": "failed",
+      "error": "PDF 파일이 너무 커서 가져올 수 없습니다."
+    },
+    {
+      "paper_id": 2150,
+      "title": "An Empirical Study of Scaling Instruct-Tuned Large Multimodal Models",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 30
+    },
+    {
+      "paper_id": 2148,
+      "title": "Fine-tuning a local LLaMA-3 large language model for automated privacy-preserving physician letter generation in radiation oncology",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 2149,
+      "title": "FinGPT: Democratizing Internet-scale Data for Financial Large Language Models",
+      "status": "indexed",
+      "page_count": 43,
+      "chunk_count": 184
+    },
+    {
+      "paper_id": 2152,
+      "title": "PiSSA: Principal Singular Values and Singular Vectors Adaptation of Large Language Models",
+      "status": "indexed",
+      "page_count": 34,
+      "chunk_count": 135
+    },
+    {
+      "paper_id": 2151,
+      "title": "Evaluating Large Language Models in Echocardiography Reporting: Opportunities and Challenges",
+      "status": "indexed",
+      "page_count": 25,
+      "chunk_count": 69
+    },
+    {
+      "paper_id": 2154,
+      "title": "A Comparison of LLM Finetuning Methods &amp; Evaluation Metrics with Travel Chatbot Use Case",
+      "status": "indexed",
+      "page_count": 28,
+      "chunk_count": 156
+    },
+    {
+      "paper_id": 2155,
+      "title": "Prosecutorial Outcome Predication with LoRA and QLoRA",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2159,
+      "title": "Dental Loop Chatbot: A Prototype Large Language Model Framework for Dentistry",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2157,
+      "title": "Resource-Efficient &amp; Effective Code Summarization",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 87
+    },
+    {
+      "paper_id": 2161,
+      "title": "LORD: Low Rank Decomposition Of Monolingual Code LLMs For One-Shot Compression",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 62
+    },
+    {
+      "paper_id": 2162,
+      "title": "Viz: A QLoRA-based Copyright Marketplace for Legally Compliant Generative AI",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 40
+    },
+    {
+      "paper_id": 2165,
+      "title": "Motor Fault Diagnosis and Predictive Maintenance Based on a Fine-Tuned Qwen2.5-7B Model",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2164,
+      "title": "MIRA-ChatGLM: A Fine-Tuned Large Language Model for Intelligent Risk Assessment in Coal Mining",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2163,
+      "title": "IvyGPT: InteractiVe Chinese pathwaY language model in medical domain",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 19
+    },
+    {
+      "paper_id": 2166,
+      "title": "Revolutionizing Dementia Care: Enhancing Talk Therapy with Fine‐Tuned Large Language Models Using GPT Self‐Generated Data",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.093496'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2169,
+      "title": "Parameter-Efficient Fine-Tuning for HAR: Integrating LoRA and QLoRA into Transformer Models",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 67
+    },
+    {
+      "paper_id": 2168,
+      "title": "RFX: High-Performance Random Forests with GPU Acceleration and QLORA Compression",
+      "status": "indexed",
+      "page_count": 39,
+      "chunk_count": 80
+    },
+    {
+      "paper_id": 2167,
+      "title": "Fine-tuning large language models for improved health communication in low-resource languages",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 2170,
+      "title": "The Unreasonable Ineffectiveness of the Deeper Layers",
+      "status": "indexed",
+      "page_count": 24,
+      "chunk_count": 105
+    },
+    {
+      "paper_id": 2175,
+      "title": "Efficient Medical Question Answering Through QLoRA Fine-Tuning and Knowledge Distillation",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 2176,
+      "title": "Harnessing Large Language Models for Automated Software Testing: A Leap Towards Scalable Test Case Generation",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2180,
+      "title": "Speaker attribution in German parliamentary debates with QLoRA-adapted large language models",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 41
+    },
+    {
+      "paper_id": 2178,
+      "title": "Bailong: Bilingual Transfer Learning based on QLoRA and Zip-tie Embedding",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 80
+    },
+    {
+      "paper_id": 2182,
+      "title": "Extending Llama-3's Context Ten-Fold Overnight",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 16
+    },
+    {
+      "paper_id": 2181,
+      "title": "Adapting Large Language Models to a Low-Resource Agglutinative Language: A Comparative Study of LoRA and QLoRA for Bashkir",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 49
+    },
+    {
+      "paper_id": 2183,
+      "title": "Internalizing Tool Knowledge in Small Language Models via QLoRA Fine-Tuning",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 54
+    },
+    {
+      "paper_id": 2184,
+      "title": "Hybrid Optimization of NLP and Vision Transformers using Recursive Knowledge Distillation and QLoRA",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 25
+    },
+    {
+      "paper_id": 2185,
+      "title": "An Integrative Approach to LLM Literature with the Combination of QLoRa, SFT and Agentic RAG",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 82
+    },
+    {
+      "paper_id": 2187,
+      "title": "CrysText: A Generative AI Approach for Text-Conditioned Crystal Structure Generation using LLM",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/6753874c7be152b1d02eecb5/original/crys-text-a-generative-ai-approach-for-text-conditioned-crystal-structure-generation-using-llm.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2186,
+      "title": "RoQLlama: A Lightweight Romanian Adapted Language Model",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 47
+    },
+    {
+      "paper_id": 2190,
+      "title": "Misbar_STEM-NER-Llama-3.1-8B-QLoRA",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2191,
+      "title": "For clinical data extraction, QLoRA attains accuracy close to LoRA while requiring lower compute resources",
+      "status": "indexed",
+      "page_count": 23,
+      "chunk_count": 42
+    },
+    {
+      "paper_id": 2188,
+      "title": "Evaluating the performance of state-of-the-art esg domain-specific pre-trained large language models in text classification against existing models and traditional machine learning techniques",
+      "status": "indexed",
+      "page_count": 58,
+      "chunk_count": 141
+    },
+    {
+      "paper_id": 2193,
+      "title": "Exploring Fact Memorization and Style Imitation in LLMs Using QLoRA: An Experimental Study and Quality Assessment Methods",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 35
+    },
+    {
+      "paper_id": 2195,
+      "title": "Output Composability of QLoRA PEFT Modules for Plug-and-Play Attribute-Controlled Text Generation",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2196,
+      "title": "human-value-detection-gemma2-9b-qlora",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2197,
+      "title": "Lightweight Clinical Decision Support System using QLoRA-Fine-Tuned LLMs and Retrieval-Augmented Generation",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 43
+    },
+    {
+      "paper_id": 2173,
+      "title": "Research on the application of LLaVA model based on QLoRA fine-tuning in medical teaching",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2201,
+      "title": "LLM QLoRA Fine-Tuning of Llama, DeepSeek, and Qwen: A Skyrim Case Study",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 2202,
+      "title": "Fine-Tuning LLaMA-2-Chat untuk ChatBot Penerjemah Bahasa Gaul menggunakan LoRA dan QLoRA",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 33
+    },
+    {
+      "paper_id": 2204,
+      "title": "Advanced Natural-based interaction for the ITAlian language: LLaMAntino-3-ANITA",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 61
+    },
+    {
+      "paper_id": 2200,
+      "title": "Calibrated Abstention in Clinical LLMs: Fusing QLoRA Selective Gating with Conformal Prediction Sets",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2206,
+      "title": "Efficient Differentially Private Fine-Tuning with QLoRA and Prefix Tuning for Large Language Models",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 28
+    },
+    {
+      "paper_id": 2209,
+      "title": "Fine-Tuning Lightweight LLMs for Telugu Question Answering Using LoRA and QLoRA: An Experimental Study on a Pilot Dataset",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2210,
+      "title": "Multi-Modal System for Walking Safety for the Visually Impaired: Multi-Object Detection and Natural Language Generation",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2212,
+      "title": "Llama3-QLoRA-GeoWeather: A Spatiotemporal Feature Fusion and Two-Stage Fine-Tuning Framework for Power Load Forecasting",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2198,
+      "title": "venuvankaraghuvardhan-arch/Domain-Fine-Tune-API: Production LLM Fine-Tuning Platform (LoRA/QLoRA)",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2216,
+      "title": "Profiling LoRA/QLoRA Fine-Tuning Efficiency on Consumer GPUs: An RTX 4060 Case Study",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 26
+    },
+    {
+      "paper_id": 2215,
+      "title": "Enhancing Clinical Decision Support with LLMs: A Feasibility Study Integrating CoT, RAG, and QLoRA",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 2213,
+      "title": "ECHOVIUM QPS V1.5: Efficient Reasoning in Compact Local LLMs via QLoRA Optimization",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2219,
+      "title": "An Explainable Transformer-Based Framework for Software Defect Prediction Using QLoRA and Semantic Evaluation",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2218,
+      "title": "A Comparative Evaluation of QLoRA and AdaLoRA for Parameter-Efficient Fine-Tuning of Large Language Models on Medical Textbook Question Answering",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 28
+    },
+    {
+      "paper_id": 2221,
+      "title": "Optimizing Large Language Models for Resource-Constrained Environments: A Parameter-Efficient Approach Using QLoRA and Prompt Tuning",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 38
+    },
+    {
+      "paper_id": 2222,
+      "title": "NPC Agentic 7B: A Single-GPU QLoRA Recipe for a Laptop-Scale Conversational Model",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2217,
+      "title": "Benchmarking QLoRA-Fine-Tuned LLaMA and DeepSeek Models for Sentiment Analysis on Movie Reviews and Twitter Data",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 31
+    },
+    {
+      "paper_id": 2220,
+      "title": "Performance and Reproducibility of Large Language Models in Named Entity Recognition: Considerations for the Use in Controlled Environments",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 87
+    },
+    {
+      "paper_id": 2256,
+      "title": "Methods for Optimizing the Training and Fine-Tuning Large Language Models",
+      "status": "failed",
+      "error": "[Errno 11001] getaddrinfo failed"
+    },
+    {
+      "paper_id": 2225,
+      "title": "Synthetic Time Series Generation for Decision Intelligence Using Large Language Models",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2257,
+      "title": "Large Language Models in Consumer Electronic Retail Industry: An AI Product Advisor",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2317,
+      "title": "Personalized Fine-Tuning with Controllable Synthetic Speech from LLM-Generated Transcripts for Dysarthric Speech Recognition",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 44
+    },
+    {
+      "paper_id": 2252,
+      "title": "Tűzvédelmi szakértői rendszer létrehozása nagy nyelvi modellek segítségével",
+      "status": "failed",
+      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1020)"
+    },
+    {
+      "paper_id": 2321,
+      "title": "ARD-LoRA: Dynamic Rank Allocation for Parameter-Efficient Fine-Tuning of Foundation Models With Heterogeneous Adaptation Needs",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 64
+    },
+    {
+      "paper_id": 2318,
+      "title": "Enhancing Aspect-based Sentiment Analysis in Tourism Using Large Language Models and Positional Information",
+      "status": "indexed",
+      "page_count": 19,
+      "chunk_count": 96
+    },
+    {
+      "paper_id": 2326,
+      "title": "IncreLoRA: Incremental Parameter Allocation Method for Parameter-Efficient Fine-tuning",
+      "status": "failed",
+      "error": "'utf-8' codec can't encode character '\\ud835' in position 748: surrogates not allowed"
+    },
+    {
+      "paper_id": 2327,
+      "title": "A Bayesian Interpretation of Adaptive Low-Rank Adaptation",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 35
+    },
+    {
+      "paper_id": 2324,
+      "title": "DoRA: Enhancing Parameter-Efficient Fine-Tuning with Dynamic Rank Distribution",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 63
+    },
+    {
+      "paper_id": 2319,
+      "title": "Fine-Tuning Large Language Models with Domain-Specific Data: A Comprehensive Analysis of Parameter-Efficient Methods and Performance Optimization",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 49
+    },
+    {
+      "paper_id": 2330,
+      "title": "Lightweight Model Editing for LLMs to Correct Deprecated API Recommendations",
+      "status": "indexed",
+      "page_count": 22,
+      "chunk_count": 105
+    },
+    {
+      "paper_id": 2331,
+      "title": "GeoLoRA: Geometric integration for parameter efficient fine-tuning",
+      "status": "indexed",
+      "page_count": 29,
+      "chunk_count": 113
+    },
+    {
+      "paper_id": 2332,
+      "title": "Exploring a New Architecture for Efficient Parameter Fine-Tuning in SLoRA Multitasking Scenarios",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2329,
+      "title": "Fisher Information-based Efficient Curriculum Federated Learning with Large Language Models",
+      "status": "indexed",
+      "page_count": 27,
+      "chunk_count": 129
+    },
+    {
+      "paper_id": 2333,
+      "title": "DP-DyLoRA: Fine-Tuning Transformer-Based Models On-Device under Differentially Private Federated Learning using Dynamic Low-Rank Adaptation",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 95
+    },
+    {
+      "paper_id": 2334,
+      "title": "RankAdaptor: Hierarchical Rank Allocation for Efficient Fine-Tuning Pruned LLMs via Performance Model",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 68
+    },
+    {
+      "paper_id": 2337,
+      "title": "HyperAdaLoRA: Accelerating LoRA Rank Allocation During Training via Hypernetworks without Sacrificing Performance",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 62
+    },
+    {
+      "paper_id": 2338,
+      "title": "Open EEG Bench: Benchmarking parameter-efficient fine-tuning of EEG foundation models",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2328,
+      "title": "Sensitivity-LoRA : Low-Load Sensitivity-Based Fine-Tuning for Large Language Models",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 72
+    },
+    {
+      "paper_id": 2335,
+      "title": "FanLoRA: Fantastic LoRAs and Where to Find Them in Large Language Model Fine-tuning",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 56
+    },
+    {
+      "paper_id": 2339,
+      "title": "Safety-Constrained Real-Time Decision Making for Autonomous Vehicles via NEURAL-QWEN",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 31
+    },
+    {
+      "paper_id": 2341,
+      "title": "SOLAR: Communication-Efficient Model Adaptation via Subspace-Oriented Latent Adapter Reparametrization",
+      "status": "indexed",
+      "page_count": 20,
+      "chunk_count": 88
+    },
+    {
+      "paper_id": 2343,
+      "title": "Evaluating Parameter Efficient Methods for RLVR",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 56
+    },
+    {
+      "paper_id": 2345,
+      "title": "Adaptive Low Rank Adaptation of Segment Anything to Salient Object Detection",
+      "status": "indexed",
+      "page_count": 13,
+      "chunk_count": 43
+    },
+    {
+      "paper_id": 2342,
+      "title": "Astraios: Parameter-Efficient Instruction Tuning Code Large Language Models",
+      "status": "indexed",
+      "page_count": 25,
+      "chunk_count": 95
+    },
+    {
+      "paper_id": 2347,
+      "title": "Enhancing Diffusion-Based Music Generation Performance with LoRA",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2348,
+      "title": "LoRA$^2$ : Multi-Scale Low-Rank Approximations for Fine-Tuning Large Language Models",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 44
+    },
+    {
+      "paper_id": 2346,
+      "title": "LaMDA: Large Model Fine-Tuning via Spectrally Decomposed Low-Dimensional Adaptation",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 63
+    },
+    {
+      "paper_id": 2349,
+      "title": "DL-QAT: Weight-Decomposed Low-Rank Quantization-Aware Training for Large Language Models",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 36
+    },
+    {
+      "paper_id": 2351,
+      "title": "PEDRO: Parameter-Efficient Fine-tuning with Prompt DEpenDent Representation MOdification",
+      "status": "indexed",
+      "page_count": 16,
+      "chunk_count": 51
+    },
+    {
+      "paper_id": 2350,
+      "title": "LoRA-MGPO: Mitigating Double Descent in Low-Rank Adaptation via Momentum-Guided Perturbation Optimization",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 57
+    },
+    {
+      "paper_id": 2340,
+      "title": "Enhancing Aspect-Based Sentiment Analysis in Tourism Using Large Language Models and Positional Information",
+      "status": "failed",
+      "error": "Server error '502 Bad Gateway' for url 'https://www.sciopen.com/article_pdf/1839187334073524225.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+    },
+    {
+      "paper_id": 2354,
+      "title": "An Application Programming Interface (API) Sensitive Data Identification Method Based on the Federated Large Language Model",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2352,
+      "title": "CE-SSL: Computation-Efficient Semi-Supervised Learning for ECG-based Cardiovascular Diseases Detection",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 155
+    },
+    {
+      "paper_id": 2353,
+      "title": "Retrieval Augmented Generation (RAG) and Beyond: A Comprehensive Survey on How to Make your LLMs use External Data More Wisely",
+      "status": "indexed",
+      "page_count": 27,
+      "chunk_count": 137
+    },
+    {
+      "paper_id": 2356,
+      "title": "IGU-LoRA: Adaptive Rank Allocation via Integrated Gradients and Uncertainty-Aware Scoring",
+      "status": "indexed",
+      "page_count": 26,
+      "chunk_count": 111
+    },
+    {
+      "paper_id": 2358,
+      "title": "PEANuT: Parameter-Efficient Adaptation with Weight-aware Neural Tweakers",
+      "status": "indexed",
+      "page_count": 29,
+      "chunk_count": 88
+    },
+    {
+      "paper_id": 2359,
+      "title": "SVFit: Parameter-Efficient Fine-Tuning of Large Pre-Trained Models Using Singular Values",
+      "status": "failed",
+      "error": "'utf-8' codec can't encode character '\\ud835' in position 240: surrogates not allowed"
+    },
+    {
+      "paper_id": 2361,
+      "title": "SPD-CFL: Stepwise Parameter Dropout for Efficient Continual Federated Learning",
+      "status": "indexed",
+      "page_count": 11,
+      "chunk_count": 68
+    },
+    {
+      "paper_id": 2360,
+      "title": "IAPT: Instruction-Aware Prompt Tuning for Large Language Models",
+      "status": "indexed",
+      "page_count": 23,
+      "chunk_count": 109
+    },
+    {
+      "paper_id": 2363,
+      "title": "FedTLRec: Federated Recommendation with Transformer-based Parameter Aggregation and LoRA Compression",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.icck.org/filebob/uploads/storage/TMI_9TjW8a3s4jTw4QgbL.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2355,
+      "title": "FedEx-LoRA: Exact Aggregation for Federated and Efficient Fine-Tuning of Large Language Models",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 72
+    },
+    {
+      "paper_id": 2367,
+      "title": "A Single Linear Layer Yields Task-Adapted Low-Rank Matrices",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 29
+    },
+    {
+      "paper_id": 2369,
+      "title": "Improving Quality and Domain-Relevancy of Paraphrase Generation with Graph-Based Retrieval Augmented Generation",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://rgu-repository.worktribe.com/preview/2929229/JAYAWARDENA%202025%20Improving%20quality%20and%20domain%20%28VOR%20v2%29.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2362,
+      "title": "Large language model’s capsule: A research analysis of In-Context Learning (ICL) and Parameter-Efficient Fine-Tuning (PEFT) methods",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 20
+    },
+    {
+      "paper_id": 2371,
+      "title": "LoRA-INT8 Whisper: A Low-Cost Cantonese Speech Recognition Framework for Edge Devices",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2364,
+      "title": "PEFTGuard: Detecting Backdoor Attacks Against Parameter-Efficient Fine-Tuning",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 121
+    },
+    {
+      "paper_id": 2372,
+      "title": "Dynamic Sparse LoRA: Adaptive Low-Rank Finetuning for Nuanced Offensive Language Detection",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 58
+    },
+    {
+      "paper_id": 2373,
+      "title": "GeLoRA: Geometric Adaptive Ranks For Efficient LoRA Fine-tuning",
+      "status": "indexed",
+      "page_count": 23,
+      "chunk_count": 87
+    },
+    {
+      "paper_id": 2374,
+      "title": "VeRA: Vector-based Random Matrix Adaptation",
+      "status": "indexed",
+      "page_count": 21,
+      "chunk_count": 76
+    },
+    {
+      "paper_id": 2370,
+      "title": "Analysis of fine-tuning techniques in text classification",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2375,
+      "title": "Vertical LoRA: Dense Expectation-Maximization Interpretation of Transformers",
+      "status": "indexed",
+      "page_count": 7,
+      "chunk_count": 24
+    },
+    {
+      "paper_id": 2377,
+      "title": "Low-rank Adaptation Method for Fine-tuning Plant Disease Recognition Models",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2376,
+      "title": "Efficient Deployment of Large Language Models on Resource-constrained Devices",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 89
+    },
+    {
+      "paper_id": 2379,
+      "title": "MTL-LoRA: Low-Rank Adaptation for Multi-Task Learning",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 61
+    },
+    {
+      "paper_id": 2380,
+      "title": "Automatic Rank Determination for Low-Rank Adaptation via Submodular Function Maximization",
+      "status": "indexed",
+      "page_count": 28,
+      "chunk_count": 97
+    },
+    {
+      "paper_id": 2378,
+      "title": "Random Masking Finds Winning Tickets for Parameter Efficient Fine-tuning",
+      "status": "indexed",
+      "page_count": 24,
+      "chunk_count": 85
+    },
+    {
+      "paper_id": 2381,
+      "title": "Automatic Rank Determination for Low-Rank Adaptation via Submodular Function Maximization",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2384,
+      "title": "Bridging Building Information Systems: A Parameter-Efficient Semantic Approach to Construction Data Interoperability",
+      "status": "failed",
+      "error": "Client error '404 Not Found' for url 'https://uruae.org/siteadmin/upload/UR0625304.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+    },
+    {
+      "paper_id": 2390,
+      "title": "Intelligent Recommendation Systems Using Multi-Scale LoRA Fine-Tuning and Large Language Models",
+      "status": "indexed",
+      "page_count": 10,
+      "chunk_count": 38
+    },
+    {
+      "paper_id": 2392,
+      "title": "Enhancing Large Language Models for Specialized Domains: A Two-Stage Framework with Parameter-Sensitive LoRA Fine-Tuning and Chain-of-Thought RAG",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2394,
+      "title": "Online Scheduling and Pricing for Multi-LoRA Fine-Tuning Tasks",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3673038.3673083'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2397,
+      "title": "Assertion Detection Large Language Model In-context Learning LoRA Fine-tuning",
+      "status": "indexed",
+      "page_count": 6,
+      "chunk_count": 39
+    },
+    {
+      "paper_id": 2400,
+      "title": "A Study to Evaluate the Impact of LoRA Fine-tuning on the Performance of Non-functional Requirements Classification",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.ssrn.com/abstract=5166360'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2401,
+      "title": "LoRA-Fine-Tuned Latent Diffusion for High-Fidelity Digitization of Classic Mongolian Patterns",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2385,
+      "title": "From Transformers to LLMs: A Systematic Survey of Efficiency Considerations in NLP",
+      "status": "indexed",
+      "page_count": 63,
+      "chunk_count": 327
+    },
+    {
+      "paper_id": 2393,
+      "title": "YNU-HPCC at WASSA-2023 Shared Task 1: Large-scale Language Model with LoRA Fine-Tuning for Empathy Detection and Emotion Classification",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 27
+    },
+    {
+      "paper_id": 2405,
+      "title": "Towards Multi-Level Transcript Segmentation: LoRA Fine-Tuning for Table-of-Contents Generation",
+      "status": "indexed",
+      "page_count": 5,
+      "chunk_count": 35
+    },
+    {
+      "paper_id": 2402,
+      "title": "LoRA-FAIR: Federated LoRA Fine-Tuning with Aggregation and Initialization Refinement",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 83
+    },
+    {
+      "paper_id": 2408,
+      "title": "Enhancing Gender-Neutral Language with LoRA Fine-Tuning of DeepSeek-R1 for Offline AI Applications",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.ssrn.com/abstract=5225651'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2406,
+      "title": "GLR: Graph Chain-of-Thought with LoRA Fine-Tuning and Confidence Ranking for Knowledge Graph Completion",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2412,
+      "title": "EvalYaks: Instruction tuning datasets and LoRA fine-tuned models for automated scoring of CEFR B2 speaking assessment transcripts",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html;charset=utf-8"
+    },
+    {
+      "paper_id": 2415,
+      "title": "News Topic Classification Base on Fine-Tuning of ChatGLM3-6B using NEFTune and LORA",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/pdf/10.1145/3675249.3675339?download=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2410,
+      "title": "EvalYaks: Instruction Tuning Datasets and LoRA Fine-tuned Models for Automated Scoring of CEFR B2 Speaking Assessment Transcripts",
+      "status": "indexed",
+      "page_count": 27,
+      "chunk_count": 90
+    },
+    {
+      "paper_id": 2404,
+      "title": "Enhancing privacy-preserving deployable large language models for perioperative complication detection: a targeted strategy with LoRA fine-tuning",
+      "status": "indexed",
+      "page_count": 47,
+      "chunk_count": 103
+    },
+    {
+      "paper_id": 2419,
+      "title": "mLoRA: Fine-Tuning LoRA Adapters via Highly-Efficient Pipeline Parallelism in Multiple GPUs",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 119
+    },
+    {
+      "paper_id": 2421,
+      "title": "Enhancing Plant Protection Knowledge with Large Language Models: A Fine-Tuned Question-Answering System Using LoRA",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2420,
+      "title": "FedALT: Federated Fine-Tuning Through Adaptive Local Training with Rest-of-World LoRA",
+      "status": "indexed",
+      "page_count": 9,
+      "chunk_count": 58
+    },
+    {
+      "paper_id": 2422,
+      "title": "RA-LoRA: Rank-Adaptive Parameter-Efficient Fine-Tuning for Accurate 2-bit Quantized Large Language Models",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 66
+    },
+    {
+      "paper_id": 2424,
+      "title": "A Comparative Study between Full-Parameter and LoRA-based Fine-Tuning on Chinese Instruction Data for Instruction Following Large Language Model",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 29
+    },
+    {
+      "paper_id": 2426,
+      "title": "LoRA-C: Parameter-Efficient Fine-Tuning of Robust CNN for IoT Devices",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 72
+    },
+    {
+      "paper_id": 2427,
+      "title": "Analogical Reasoning with Multimodal Knowledge Graphs: Fine-Tuning Model Performance Based on LoRA",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2429,
+      "title": "Low-Resource Speech Recognition by Fine-Tuning Whisper with Optuna-LoRA",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html"
+    },
+    {
+      "paper_id": 2423,
+      "title": "LoRA-PAR: A Flexible Dual-System LoRA Partitioning Approach to Efficient LLM Fine-Tuning",
+      "status": "indexed",
+      "page_count": 12,
+      "chunk_count": 61
+    },
+    {
+      "paper_id": 2430,
+      "title": "MixLoRA: Enhancing Large Language Models Fine-Tuning with LoRA-based Mixture of Experts",
+      "status": "indexed",
+      "page_count": 18,
+      "chunk_count": 77
+    },
+    {
+      "paper_id": 2431,
+      "title": "Safe LoRA: the Silver Lining of Reducing Safety Risks when Fine-tuning Large Language Models",
+      "status": "indexed",
+      "page_count": 23,
+      "chunk_count": 95
+    },
+    {
+      "paper_id": 2435,
+      "title": "SC-LoRA: Balancing Efficient Fine-tuning and Knowledge Preservation via Subspace-Constrained LoRA",
+      "status": "indexed",
+      "page_count": 17,
+      "chunk_count": 67
+    },
+    {
+      "paper_id": 2434,
+      "title": "Antahkarana in the Age of Transformers: Continual Fine-Tuning of Large Language Models via Vedantic Neuromodulatory Mechanisms",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2436,
+      "title": "Skip2-LoRA: A Lightweight On-device DNN Fine-tuning Method for Low-cost Edge Devices",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://dl.acm.org/doi/10.1145/3658617.3697589'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2437,
+      "title": "Parameter-efficient fine-tuning for low-resource text classification: a comparative study of LoRA, IA3, and ReFT",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 47
+    },
+    {
+      "paper_id": 2440,
+      "title": "VB-LoRA: Extreme Parameter Efficient Fine-Tuning with Vector Banks",
+      "status": "indexed",
+      "page_count": 22,
+      "chunk_count": 87
+    },
+    {
+      "paper_id": 2441,
+      "title": "Revolutionizing Large Model Fine-Tuning: The Role of LoRA in Parameter-Efficient Adaptation",
+      "status": "failed",
+      "error": "Client error '403 Forbidden' for url 'https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.174015835.57150536'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "paper_id": 2444,
+      "title": "Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning",
+      "status": "indexed",
+      "page_count": 57,
+      "chunk_count": 188
+    },
+    {
+      "paper_id": 2445,
+      "title": "Federated Sketching LoRA: A Flexible Framework for Heterogeneous Collaborative Fine-Tuning of LLMs",
+      "status": "indexed",
+      "page_count": 33,
+      "chunk_count": 134
+    },
+    {
+      "paper_id": 2448,
+      "title": "FT-CSMA: A Fine-Tuned CSMA Protocol for LoRa-Based Networks",
+      "status": "failed",
+      "error": "PDF가 아닌 응답을 받았습니다. content-type=text/html; charset=utf-8"
+    },
+    {
+      "paper_id": 2449,
+      "title": "Exploring the Potential of Large Language Models in Personalized Diabetes Treatment Strategies",
+      "status": "indexed",
+      "page_count": 15,
+      "chunk_count": 46
+    },
+    {
+      "paper_id": 2451,
+      "title": "JORA: JAX Tensor-Parallel LoRA Library for Retrieval Augmented Fine-Tuning",
+      "status": "indexed",
+      "page_count": 8,
+      "chunk_count": 38
+    },
+    {
+      "paper_id": 2456,
+      "title": "STAR: Constraint LoRA with Dynamic Active Learning for Data-Efficient Fine-Tuning of Large Language Models",
+      "status": "indexed",
+      "page_count": 14,
+      "chunk_count": 65
+    },
+    {
+      "paper_id": 2416,
+      "title": "Scientific Claim Recognition via Staged Fine-Tuning with LoRA",
+      "status": "indexed",
+      "page_count": 33,
+      "chunk_count": 109
+    }
+  ]
+}

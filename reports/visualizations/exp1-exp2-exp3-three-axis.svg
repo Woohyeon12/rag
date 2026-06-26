@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="460" viewBox="0 0 980 460">
+<style>
+.title{font:700 24px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.subtitle{font:600 14px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+.label{font:600 13px 'Segoe UI','Malgun Gothic',sans-serif;fill:#10233a;}
+.axis{font:12px 'Segoe UI','Malgun Gothic',sans-serif;fill:#5e748d;}
+</style>
+<rect width="980" height="460" fill="white"/>
+<text x="28" y="38" class="title">EXP1 vs EXP2 vs EXP3: three-axis quality comparison</text>
+<text x="28" y="62" class="subtitle">Higher is better on summary quality, application quality, and hallucination-free rate</text>
+<rect x="120" y="90" width="800" height="300" rx="18" fill="#f8fafc" stroke="#d7e1ea"/>
+<line x1="120" y1="390.0" x2="920" y2="390.0" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="108" y="394.0" text-anchor="end" class="axis">0.0</text>
+<line x1="120" y1="330.0" x2="920" y2="330.0" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="108" y="334.0" text-anchor="end" class="axis">0.2</text>
+<line x1="120" y1="270.0" x2="920" y2="270.0" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="108" y="274.0" text-anchor="end" class="axis">0.4</text>
+<line x1="120" y1="210.0" x2="920" y2="210.0" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="108" y="214.0" text-anchor="end" class="axis">0.6</text>
+<line x1="120" y1="150.0" x2="920" y2="150.0" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="108" y="154.0" text-anchor="end" class="axis">0.8</text>
+<line x1="120" y1="90.0" x2="920" y2="90.0" stroke="#dfe7ef" stroke-dasharray="3 4"/>
+<text x="108" y="94.0" text-anchor="end" class="axis">1.0</text>
+<rect x="171.3" y="124.8" width="48.0" height="265.2" rx="8" fill="#2563eb"/>
+<text x="195.3" y="116.8" text-anchor="middle" class="axis">88.4%</text>
+<rect x="229.3" y="140.4" width="48.0" height="249.6" rx="8" fill="#7c3aed"/>
+<text x="253.3" y="132.4" text-anchor="middle" class="axis">83.2%</text>
+<rect x="287.3" y="127.2" width="48.0" height="262.8" rx="8" fill="#0f766e"/>
+<text x="311.3" y="119.2" text-anchor="middle" class="axis">87.6%</text>
+<text x="253.3" y="418" text-anchor="middle" class="label">Summary quality</text>
+<rect x="438.0" y="183.6" width="48.0" height="206.4" rx="8" fill="#2563eb"/>
+<text x="462.0" y="175.6" text-anchor="middle" class="axis">68.8%</text>
+<rect x="496.0" y="253.2" width="48.0" height="136.8" rx="8" fill="#7c3aed"/>
+<text x="520.0" y="245.2" text-anchor="middle" class="axis">45.6%</text>
+<rect x="554.0" y="182.4" width="48.0" height="207.6" rx="8" fill="#0f766e"/>
+<text x="578.0" y="174.4" text-anchor="middle" class="axis">69.2%</text>
+<text x="520.0" y="418" text-anchor="middle" class="label">Application quality</text>
+<rect x="704.7" y="193.2" width="48.0" height="196.8" rx="8" fill="#2563eb"/>
+<text x="728.7" y="185.2" text-anchor="middle" class="axis">65.6%</text>
+<rect x="762.7" y="134.4" width="48.0" height="255.6" rx="8" fill="#7c3aed"/>
+<text x="786.7" y="126.4" text-anchor="middle" class="axis">85.2%</text>
+<rect x="820.7" y="188.4" width="48.0" height="201.6" rx="8" fill="#0f766e"/>
+<text x="844.7" y="180.4" text-anchor="middle" class="axis">67.2%</text>
+<text x="786.7" y="418" text-anchor="middle" class="label">Hallucination-free</text>
+<rect x="670" y="74" width="14" height="14" rx="4" fill="#2563eb"/>
+<text x="690" y="86" class="axis">EXP1</text>
+<rect x="770" y="74" width="14" height="14" rx="4" fill="#7c3aed"/>
+<text x="790" y="86" class="axis">EXP2</text>
+<rect x="870" y="74" width="14" height="14" rx="4" fill="#0f766e"/>
+<text x="890" y="86" class="axis">EXP3</text>
+</svg>
